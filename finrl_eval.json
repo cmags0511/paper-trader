@@ -1,0 +1,18 @@
+{
+ "trained_through": "2026-12-04",
+ "steps": 150000,
+ "holdout_period": [
+  "2025-12-04",
+  "2026-12-04"
+ ],
+ "holdout": {
+  "return_pct": 0.5,
+  "worst_drop_pct": -12.2,
+  "sharpe": 0.11
+ },
+ "equal_weight_same_period": {
+  "return_pct": 14.2,
+  "worst_drop_pct": -8.9,
+  "sharpe": 1.12
+ }
+}
