@@ -83,3 +83,9 @@ One-time setup on github.com:
 - `research.py` tests many rule versions on about 5 years of past prices, scored on two separate halves of the period (`research_results.json`, `research_log.txt`). Picker B (`state_pickerb.json`) is the leading idea from that test, running as a separate portfolio so it is proven on new days, not just old ones. The past-price test uses today's S&P 500 list, which flatters stock pickers.
 
 `research_rotation.py` tested the active-rotation idea on past prices (`research_rotation.json`). Fewer stocks scored higher in the past test, but that is partly luck and today's-members bias, so picker A holds 20.
+
+## The AI agent (reinforcement learning)
+
+`finrl_agent.py` is a fourth fake-money portfolio. A reinforcement-learning program (PPO, the method the FinRL project uses, built with stable-baselines3) learns on past prices how to split money between 30 big US stocks and cash. GitHub trains it (`finrl_train.yml`, monthly or when the file changes) and saves `finrl_policy.npz`; the daily run then uses it without needing heavy software. `finrl_eval.json` shows how it did on the last year it was not trained on. In the first test it made about 0.5% against 14.2% for simply holding all 30 stocks, so treat it as an experiment.
+
+If a daily run happens before the market closes, the bots use the previous day's close instead of skipping the day.

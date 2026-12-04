@@ -186,12 +186,12 @@ def daily(demo):
     pol = np.load(POLICY_FILE)
     tickers = [str(t) for t in pol["tickers"]]
     close = get_prices(1.5, demo)[tickers]
-    date, px = close.index[-1], close.iloc[-1]
     if not demo:
         now = datetime.now(ZoneInfo("America/New_York"))
-        if str(date.date()) == str(now.date()) and (now.hour, now.minute) < (16, 30):
-            print("Market not closed yet; skipping.")
-            return
+        if str(close.index[-1].date()) == str(now.date()) and (now.hour, now.minute) < (16, 30):
+            print("Market not closed yet; using yesterday's close instead.")
+            close = close.iloc[:-1]
+    date, px = close.index[-1], close.iloc[-1]
     state = json.load(open(STATE_FILE)) if os.path.exists(STATE_FILE) else \
         {"cash": 10000.0, "shares": {}, "last_date": None, "trades": [], "equity": []}
     if state["last_date"] == str(date.date()):

@@ -275,8 +275,9 @@ def main():
     i = len(close) - 1
     date = close.index[i]
     if not a.demo and market_open_guard(date):
-        print("Today's market is not closed yet; skipping.")
-        return
+        print("Today's market is not closed yet; using yesterday's close instead.")
+        i -= 1
+        date = close.index[i]
     if state["last_date"] == str(date.date()):
         print(f"Already ran for {date.date()}.")
         return
