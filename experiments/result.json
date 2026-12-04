@@ -1,0 +1,65 @@
+{
+ "portfolio": "picker_a",
+ "why": "smoke test: identical to current, must show no difference",
+ "changes": {
+  "margin": 0.25
+ },
+ "current": {
+  "all": {
+   "ret": 684.6,
+   "per_year": 51.7,
+   "worst_drop": -38.2,
+   "sharpe": 1.24
+  },
+  "first_half": {
+   "ret": 93.4,
+   "per_year": 30.6,
+   "worst_drop": -26.8,
+   "sharpe": 1.09
+  },
+  "second_half": {
+   "ret": 298.4,
+   "per_year": 75.1,
+   "worst_drop": -38.2,
+   "sharpe": 1.39
+  },
+  "last_60_days": {
+   "ret": -7.6,
+   "per_year": -28.8,
+   "worst_drop": -29.9,
+   "sharpe": -0.46
+  }
+ },
+ "candidate": {
+  "all": {
+   "ret": 684.6,
+   "per_year": 51.7,
+   "worst_drop": -38.2,
+   "sharpe": 1.24
+  },
+  "first_half": {
+   "ret": 93.4,
+   "per_year": 30.6,
+   "worst_drop": -26.8,
+   "sharpe": 1.09
+  },
+  "second_half": {
+   "ret": 298.4,
+   "per_year": 75.1,
+   "worst_drop": -38.2,
+   "sharpe": 1.39
+  },
+  "last_60_days": {
+   "ret": -7.6,
+   "per_year": -28.8,
+   "worst_drop": -29.9,
+   "sharpe": -0.46
+  }
+ },
+ "passes_bar": false,
+ "bar": "candidate beats current by 3+ pts/yr overall, is not worse than current in either half (2 pt slack), and its worst drop is no more than 5 pts deeper",
+ "period": [
+  "2021-12-17",
+  "2026-12-04"
+ ]
+}
