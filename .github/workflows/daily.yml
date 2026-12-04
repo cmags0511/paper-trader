@@ -37,6 +37,9 @@ jobs:
         run: python sp500_picker.py daily --state state_picker.json --config strategy_config.json --portfolio picker_a
       - name: Run picker B (momentum version, fake money)
         run: python sp500_picker.py daily --state state_pickerb.json --config strategy_config.json --portfolio picker_b
+      - name: Run the reinforcement-learning agent (fake money)
+        continue-on-error: true
+        run: python finrl_agent.py daily
       - name: Run the buy-and-hold bot (the original 10 stocks)
         run: python paper_trader.py daily --tickers $TICKERS --strategy hold --state state_hold.json
       - name: Review the picker's trades (report only)
@@ -63,7 +66,7 @@ jobs:
         run: |
           mkdir site
           cp index.html site/
-          cp state_hold.json state_picker.json state_pickerb.json review.json site/ || true
+          cp state_hold.json state_picker.json state_pickerb.json state_finrl.json finrl_eval.json review.json site/ || true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
