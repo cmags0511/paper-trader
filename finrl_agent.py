@@ -42,9 +42,22 @@ def get_prices(years, demo):
         data = {t: 100 * np.exp(np.cumsum(rng.normal(rng.uniform(0, 0.0006), rng.uniform(0.01, 0.025), len(idx))))
                 for t in TICKERS}
         return pd.DataFrame(data, index=idx)
+    import time
+
     import yfinance as yf
-    df = yf.download(TICKERS, period=f"{years}y", auto_adjust=True, progress=False)["Close"]
-    df = df.ffill().dropna(how="all")
+    df = pd.DataFrame()
+    for attempt in range(4):
+        # first try all together, then re-ask only for the stocks that failed
+        want = [t for t in TICKERS if t not in df.columns or df[t].isna().iloc[-1]]
+        if not want:
+            break
+        part = yf.download(want, period=f"{years}y", auto_adjust=True, progress=False, threads=False)["Close"]
+        if isinstance(part, pd.Series):
+            part = part.to_frame(want[0])
+        part = part.ffill().dropna(how="all")
+        df = part if df.empty else df.drop(columns=[c for c in part.columns if c in df.columns]).join(part, how="outer")
+        time.sleep(5 * (attempt + 1))
+    df = df.sort_index().ffill()
     missing = [t for t in TICKERS if t not in df.columns or df[t].isna().iloc[-1]]
     if missing:
         raise SystemExit(f"Missing prices for {missing}")
