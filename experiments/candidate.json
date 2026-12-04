@@ -1,1 +1,1 @@
-{"portfolio":"picker_a","changes":{"margin":0.25},"why":"smoke test: identical to current, must show no difference"}
+{"portfolio": "picker_a", "changes": {"look": 252}, "why": "Live: 15 of picker A's 18 swaps closed at a loss, many on stocks bought after a sharp 6-month run-up. Test whether ranking on a 12-month gain (less chasing of short bursts) does better on past prices."}
