@@ -1,4 +1,3 @@
-
-1 Failed download:
-['GS']: OperationalError('database is locked')
-Missing prices for ['GS']
+30 stocks, 1442 usable days, 2021-03-11 to 2026-12-04
+Holdout (last year, never seen in training): {'return_pct': np.float64(1.0), 'worst_drop_pct': -11.6, 'sharpe': 0.14} | equal-weight 30 stocks: {'return_pct': np.float64(14.2), 'worst_drop_pct': -8.9, 'sharpe': 1.12}
+numpy policy matches the trained model
