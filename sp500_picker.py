@@ -40,6 +40,7 @@ BUY_POOL = 20
 KEEP_RANK = 40
 MA_DAYS = 100         # "trend" average length
 RANK_MODE = "risk"    # "risk": gain / bumpiness   "plain": gain only
+LOOK, SKIP, NEED_UP = 126, 21, True   # gain window in days, days skipped, only buy rising stocks
 LIST_FILE = "sp500.txt"
 STATE_FILE = "state_picker.json"
 
@@ -105,7 +106,7 @@ def demo_data(n=120, days=700):
 # ---------- ranking ----------
 def indicators(close, vol):
     ma100 = close.rolling(MA_DAYS).mean()
-    mom = close.shift(21) / close.shift(126) - 1
+    mom = close.shift(SKIP) / close.shift(LOOK) - 1
     risk = close.pct_change().rolling(60).std() * np.sqrt(252)
     dvol = (close * vol).rolling(20).mean()
     return ma100, mom, risk, dvol
@@ -188,7 +189,7 @@ def step_rotate(state, date, i, close, ind, slots, margin):
     ma100, mom, risk, dvol = ind
     px = close.iloc[i]
     s = mom.iloc[i]
-    elig = (px > MIN_PRICE) & (dvol.iloc[i] > MIN_DOLLAR_VOL) & s.notna() & (s > 0)
+    elig = (px > MIN_PRICE) & (dvol.iloc[i] > MIN_DOLLAR_VOL) & s.notna() & ((s > 0) if NEED_UP else True)
     cand = [t for t in s[elig].sort_values(ascending=False).index if t not in state["shares"]]
     sc = lambda t: float(s[t]) if t in s.index and np.isfinite(s[t]) else -9.0
     state.setdefault("peaks", {})
@@ -243,8 +244,17 @@ def main():
     ap.add_argument("--rotate", action="store_true", help="active rotation instead of sell-when-bad")
     ap.add_argument("--slots", type=int, default=20)
     ap.add_argument("--margin", type=float, default=0.25)
+    ap.add_argument("--config", help="strategy_config.json (overrides the options above)")
+    ap.add_argument("--portfolio", help="which entry of the config to use, e.g. picker_a")
     a = ap.parse_args()
-    global MA_DAYS, RANK_MODE, STOP
+    global MA_DAYS, RANK_MODE, STOP, LOOK, SKIP, NEED_UP
+    if a.config:
+        c = json.load(open(a.config))[a.portfolio]
+        a.rotate = c.get("type") == "rotate"
+        a.ma, a.rank, a.stop = c.get("ma", a.ma), c.get("rank", a.rank), c.get("stop", a.stop)
+        a.slots, a.margin = c.get("slots", a.slots), c.get("margin", a.margin)
+        LOOK, SKIP, NEED_UP = c.get("look", LOOK), c.get("skip", SKIP), c.get("need_up", NEED_UP)
+        print("Using", a.portfolio, c)
     MA_DAYS, RANK_MODE, STOP = a.ma, a.rank, a.stop
 
     close, vol = demo_data() if a.demo else download(get_sp500(), a.years + 1)

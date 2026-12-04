@@ -34,9 +34,9 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - name: Run picker A (fake money, holds 10 at a time)
-        run: python sp500_picker.py daily --state state_picker.json --rotate --slots 20 --margin 0.25
+        run: python sp500_picker.py daily --state state_picker.json --config strategy_config.json --portfolio picker_a
       - name: Run picker B (momentum version, fake money)
-        run: python sp500_picker.py daily --state state_pickerb.json --rank plain --ma 200 --stop 0.25
+        run: python sp500_picker.py daily --state state_pickerb.json --config strategy_config.json --portfolio picker_b
       - name: Run the buy-and-hold bot (the original 10 stocks)
         run: python paper_trader.py daily --tickers $TICKERS --strategy hold --state state_hold.json
       - name: Review the picker's trades (report only)

@@ -1,0 +1,19 @@
+{
+ "picker_a": {
+  "type": "rotate",
+  "slots": 20,
+  "margin": 0.25,
+  "look": 126,
+  "skip": 21,
+  "need_up": true,
+  "rank": "plain"
+ },
+ "picker_b": {
+  "type": "classic",
+  "ma": 200,
+  "rank": "plain",
+  "stop": 0.25,
+  "look": 126,
+  "skip": 21
+ }
+}
