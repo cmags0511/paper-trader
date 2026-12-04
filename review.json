@@ -1,7 +1,7 @@
 {
- "date": "2026-11-30",
- "closed": 14,
- "wins": 1,
+ "date": "2026-12-03",
+ "closed": 18,
+ "wins": 3,
  "rules": [
   {
    "rule": "swapped for RVTY",
@@ -72,94 +72,114 @@
    "rule": "swapped for MTD",
    "count": 1,
    "avg_pnl_pct": -31.3
+  },
+  {
+   "rule": "swapped for REGN",
+   "count": 1,
+   "avg_pnl_pct": 0.3
+  },
+  {
+   "rule": "swapped for ALLE",
+   "count": 1,
+   "avg_pnl_pct": -14.4
+  },
+  {
+   "rule": "swapped for GPN",
+   "count": 1,
+   "avg_pnl_pct": -16.6
+  },
+  {
+   "rule": "swapped for ACN",
+   "count": 1,
+   "avg_pnl_pct": 1.0
   }
  ],
  "whipsaws": [],
  "open": [
   {
    "ticker": "MRNA",
-   "pnl_pct": 0.7
+   "pnl_pct": 1.6
   },
   {
    "ticker": "CRWD",
-   "pnl_pct": 3.5
-  },
-  {
-   "ticker": "HPE",
-   "pnl_pct": -20.4
+   "pnl_pct": 19.5
   },
   {
    "ticker": "MPC",
-   "pnl_pct": -21.8
+   "pnl_pct": -20.9
   },
   {
    "ticker": "ILMN",
-   "pnl_pct": -20.5
-  },
-  {
-   "ticker": "NTAP",
-   "pnl_pct": -19.4
-  },
-  {
-   "ticker": "HUM",
-   "pnl_pct": -3.3
+   "pnl_pct": -18.8
   },
   {
    "ticker": "RVTY",
-   "pnl_pct": -3.1
+   "pnl_pct": -1.8
   },
   {
    "ticker": "VEEV",
-   "pnl_pct": -16.8
+   "pnl_pct": -15.9
   },
   {
    "ticker": "P",
-   "pnl_pct": -23.5
+   "pnl_pct": -14.0
   },
   {
    "ticker": "CRL",
-   "pnl_pct": -7.3
+   "pnl_pct": -3.9
   },
   {
    "ticker": "ZBRA",
-   "pnl_pct": -8.7
+   "pnl_pct": -8.9
   },
   {
    "ticker": "OKTA",
-   "pnl_pct": 13.2
+   "pnl_pct": 21.5
   },
   {
    "ticker": "VLO",
-   "pnl_pct": -3.3
+   "pnl_pct": 1.6
   },
   {
    "ticker": "PSX",
-   "pnl_pct": -0.5
-  },
-  {
-   "ticker": "TECH",
-   "pnl_pct": 0.1
+   "pnl_pct": 1.7
   },
   {
    "ticker": "BBY",
-   "pnl_pct": -2.3
+   "pnl_pct": -0.7
   },
   {
    "ticker": "WDAY",
-   "pnl_pct": 0.1
+   "pnl_pct": -3.9
   },
   {
    "ticker": "IQV",
-   "pnl_pct": -1.2
+   "pnl_pct": 1.1
   },
   {
    "ticker": "MTD",
-   "pnl_pct": 1.4
+   "pnl_pct": 1.0
+  },
+  {
+   "ticker": "REGN",
+   "pnl_pct": -0.0
+  },
+  {
+   "ticker": "ALLE",
+   "pnl_pct": 0.0
+  },
+  {
+   "ticker": "GPN",
+   "pnl_pct": -0.0
+  },
+  {
+   "ticker": "ACN",
+   "pnl_pct": -0.0
   }
  ],
  "lines": [
-  "Since the start: picker A -17.3%, original 10 -6.0%, picker B -10.3%.",
-  "14 trades closed so far, 1 made money.",
+  "Since the start: picker A -14.4%, original 10 -7.0%, picker B -5.7%.",
+  "18 trades closed so far, 3 made money.",
   "Sells for \"swapped for RVTY\": 1 so far, average -0.9%.",
   "Sells for \"swapped for VEEV\": 1 so far, average -1.3%.",
   "Sells for \"swapped for P\": 1 so far, average -7.7%.",
@@ -174,8 +194,12 @@
   "Sells for \"swapped for WDAY\": 1 so far, average -22.9%.",
   "Sells for \"swapped for IQV\": 1 so far, average -0.1%.",
   "Sells for \"swapped for MTD\": 1 so far, average -31.3%.",
-  "Open positions down 10% or more: HPE -20.4%, MPC -21.8%, ILMN -20.5%, NTAP -19.4%, VEEV -16.8%, P -23.5%.",
-  "Only 14 closed trades, so this is too little to change rules on. The review waits for 30."
+  "Sells for \"swapped for REGN\": 1 so far, average +0.3%.",
+  "Sells for \"swapped for ALLE\": 1 so far, average -14.4%.",
+  "Sells for \"swapped for GPN\": 1 so far, average -16.6%.",
+  "Sells for \"swapped for ACN\": 1 so far, average +1.0%.",
+  "Open positions down 10% or more: MPC -20.9%, ILMN -18.8%, VEEV -15.9%, P -14.0%.",
+  "Only 18 closed trades, so this is too little to change rules on. The review waits for 30."
  ],
  "enough_data": false
 }
