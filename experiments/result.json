@@ -1,8 +1,8 @@
 {
  "portfolio": "picker_a",
- "why": "smoke test: identical to current, must show no difference",
+ "why": "Live: 15 of picker A's 18 swaps closed at a loss, many on stocks bought after a sharp 6-month run-up. Test whether ranking on a 12-month gain (less chasing of short bursts) does better on past prices.",
  "changes": {
-  "margin": 0.25
+  "look": 252
  },
  "current": {
   "all": {
@@ -32,28 +32,28 @@
  },
  "candidate": {
   "all": {
-   "ret": 684.6,
-   "per_year": 51.7,
-   "worst_drop": -38.2,
-   "sharpe": 1.24
+   "ret": 369.9,
+   "per_year": 36.8,
+   "worst_drop": -52.7,
+   "sharpe": 0.94
   },
   "first_half": {
-   "ret": 93.4,
-   "per_year": 30.6,
-   "worst_drop": -26.8,
-   "sharpe": 1.09
+   "ret": 119.8,
+   "per_year": 37.6,
+   "worst_drop": -25.6,
+   "sharpe": 1.15
   },
   "second_half": {
-   "ret": 298.4,
-   "per_year": 75.1,
-   "worst_drop": -38.2,
-   "sharpe": 1.39
+   "ret": 110.6,
+   "per_year": 35.2,
+   "worst_drop": -52.7,
+   "sharpe": 0.84
   },
   "last_60_days": {
-   "ret": -7.6,
-   "per_year": -28.8,
-   "worst_drop": -29.9,
-   "sharpe": -0.46
+   "ret": -26.9,
+   "per_year": -73.7,
+   "worst_drop": -45.0,
+   "sharpe": -1.39
   }
  },
  "passes_bar": false,
