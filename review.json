@@ -4,94 +4,9 @@
  "wins": 3,
  "rules": [
   {
-   "rule": "swapped for RVTY",
-   "count": 1,
-   "avg_pnl_pct": -0.9
-  },
-  {
-   "rule": "swapped for VEEV",
-   "count": 1,
-   "avg_pnl_pct": -1.3
-  },
-  {
-   "rule": "swapped for P",
-   "count": 1,
-   "avg_pnl_pct": -7.7
-  },
-  {
-   "rule": "swapped for CRL",
-   "count": 1,
-   "avg_pnl_pct": -10.4
-  },
-  {
-   "rule": "swapped for ZBRA",
-   "count": 1,
-   "avg_pnl_pct": -21.3
-  },
-  {
-   "rule": "swapped for OKTA",
-   "count": 1,
-   "avg_pnl_pct": -17.5
-  },
-  {
-   "rule": "swapped for VLO",
-   "count": 1,
-   "avg_pnl_pct": -31.9
-  },
-  {
-   "rule": "swapped for PSX",
-   "count": 1,
-   "avg_pnl_pct": -24.4
-  },
-  {
-   "rule": "swapped for ANET",
-   "count": 1,
-   "avg_pnl_pct": -18.2
-  },
-  {
-   "rule": "swapped for TECH",
-   "count": 1,
-   "avg_pnl_pct": 5.6
-  },
-  {
-   "rule": "swapped for BBY",
-   "count": 1,
-   "avg_pnl_pct": -29.8
-  },
-  {
-   "rule": "swapped for WDAY",
-   "count": 1,
-   "avg_pnl_pct": -22.9
-  },
-  {
-   "rule": "swapped for IQV",
-   "count": 1,
-   "avg_pnl_pct": -0.1
-  },
-  {
-   "rule": "swapped for MTD",
-   "count": 1,
-   "avg_pnl_pct": -31.3
-  },
-  {
-   "rule": "swapped for REGN",
-   "count": 1,
-   "avg_pnl_pct": 0.3
-  },
-  {
-   "rule": "swapped for ALLE",
-   "count": 1,
-   "avg_pnl_pct": -14.4
-  },
-  {
-   "rule": "swapped for GPN",
-   "count": 1,
-   "avg_pnl_pct": -16.6
-  },
-  {
-   "rule": "swapped for ACN",
-   "count": 1,
-   "avg_pnl_pct": 1.0
+   "rule": "swapped for a stronger stock",
+   "count": 18,
+   "avg_pnl_pct": -13.4
   }
  ],
  "whipsaws": [],
@@ -180,24 +95,7 @@
  "lines": [
   "Since the start: picker A -14.4%, original 10 -7.0%, picker B -5.7%.",
   "18 trades closed so far, 3 made money.",
-  "Sells for \"swapped for RVTY\": 1 so far, average -0.9%.",
-  "Sells for \"swapped for VEEV\": 1 so far, average -1.3%.",
-  "Sells for \"swapped for P\": 1 so far, average -7.7%.",
-  "Sells for \"swapped for CRL\": 1 so far, average -10.4%.",
-  "Sells for \"swapped for ZBRA\": 1 so far, average -21.3%.",
-  "Sells for \"swapped for OKTA\": 1 so far, average -17.5%.",
-  "Sells for \"swapped for VLO\": 1 so far, average -31.9%.",
-  "Sells for \"swapped for PSX\": 1 so far, average -24.4%.",
-  "Sells for \"swapped for ANET\": 1 so far, average -18.2%.",
-  "Sells for \"swapped for TECH\": 1 so far, average +5.6%.",
-  "Sells for \"swapped for BBY\": 1 so far, average -29.8%.",
-  "Sells for \"swapped for WDAY\": 1 so far, average -22.9%.",
-  "Sells for \"swapped for IQV\": 1 so far, average -0.1%.",
-  "Sells for \"swapped for MTD\": 1 so far, average -31.3%.",
-  "Sells for \"swapped for REGN\": 1 so far, average +0.3%.",
-  "Sells for \"swapped for ALLE\": 1 so far, average -14.4%.",
-  "Sells for \"swapped for GPN\": 1 so far, average -16.6%.",
-  "Sells for \"swapped for ACN\": 1 so far, average +1.0%.",
+  "Sells for \"swapped for a stronger stock\": 18 so far, average -13.4%.",
   "Open positions down 10% or more: MPC -20.9%, ILMN -18.8%, VEEV -15.9%, P -14.0%.",
   "Only 18 closed trades, so this is too little to change rules on. The review waits for 30."
  ],
