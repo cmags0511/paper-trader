@@ -2,4 +2,10 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2026-12-04 (evening, prices through Dec 3): Since each started, picker A is -14.4%, picker B -5.7%, original 10 -7.0%. Since Oct 20 (same window): A -14.3%, B -7.5%, original 10 -7.1%, so both pickers are behind or level with just holding. Both have bounced since Nov 20 (A +10.7%, B +16.5%, original 10 +4.4%), too short to trust.
+  - A: 18 closed swaps, only 3 made money (worst DDOG -31.9%, DELL -31.3%, MRVL -29.8%). Open: best OKTA +21.5%, CRWD +19.5%; worst MPC -20.9%, ILMN -18.8%.
+  - B: 12 closed trades, 2 made money; 8 were 25% stop sales. Best PANW +18.1% closed, P +27.7% and MRNA +25.0% open.
+  - Tested: A ranking on a 12-month gain instead of 6-month (`look` 252). FAILED: 36.8%/yr vs 51.7%/yr now, second half 35.2 vs 75.1, worst drop -52.7% vs -38.2%. Not adopted. Lesson: the recent losses are not a good reason to slow A down.
+  - Noticed (bot code, not mine to edit): on Dec 3 A sold TECH because it had no 6-month figure (the "-900%" in the reason is a placeholder for missing data), not because REGN was clearly stronger. Worth a human look. The pickers' value records also have no Dec 1-2 entries.
+  - Decision: no rule change.
 - 2026-12-04: Self-learning started. Picker A (active rotation) is -14.4% after 30 days, picker B -5.7%, original 10 -7.0%. Too early to change rules; waiting for 30 closed trades and past-price evidence. Pipeline test: an identical candidate showed no difference, as it should.
