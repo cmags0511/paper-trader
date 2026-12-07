@@ -2,6 +2,13 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2026-12-07 (prices through Fri Dec 4; today's price run had not landed when this was written): Since each started, picker A is -14.2%, picker B -6.2%, original 10 -8.4%. Over the same window (since Oct 20): A -14.1%, B -8.0%, original 10 -8.5%, so B is about level with just holding and A is well behind. On Dec 4 alone: A +0.3%, B -0.5%, original 10 -1.5%. One day means nothing.
+  - A: no new closed swaps (still 18, 3 made money). Open: best OKTA +19.6%, CRWD +17.6%; worst ILMN -21.3%, MPC -20.8%, P -19.0%.
+  - B: no new closed trades (12, 2 made money). Open: best MRNA +28.7%, P +20.3%; worst ILMN -7.0%.
+  - The 30-stock buy-and-hold portfolio started Dec 4 ($9,990 after costs). Nothing to compare yet.
+  - Needs a human (bot code, not mine to edit): the AI agent portfolio has no saved results. In the Dec 4 evening run its step crashed because `finrl_agent.py` asks Yahoo for a "1.5y" period, which Yahoo rejects. The run still shows as successful because that step is allowed to fail.
+  - No rule changed yesterday, and the one test so far (12-month ranking for A) failed. Nothing new to justify another test.
+  - Decision: no rule change.
 - 2026-12-04 (evening, prices through Dec 3): Since each started, picker A is -14.4%, picker B -5.7%, original 10 -7.0%. Since Oct 20 (same window): A -14.3%, B -7.5%, original 10 -7.1%, so both pickers are behind or level with just holding. Both have bounced since Nov 20 (A +10.7%, B +16.5%, original 10 +4.4%), too short to trust.
   - A: 18 closed swaps, only 3 made money (worst DDOG -31.9%, DELL -31.3%, MRVL -29.8%). Open: best OKTA +21.5%, CRWD +19.5%; worst MPC -20.9%, ILMN -18.8%.
   - B: 12 closed trades, 2 made money; 8 were 25% stop sales. Best PANW +18.1% closed, P +27.7% and MRNA +25.0% open.
