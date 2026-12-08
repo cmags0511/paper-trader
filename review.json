@@ -1,103 +1,103 @@
 {
- "date": "2026-12-04",
- "closed": 18,
+ "date": "2026-12-07",
+ "closed": 19,
  "wins": 3,
  "rules": [
   {
    "rule": "swapped for a stronger stock",
-   "count": 18,
-   "avg_pnl_pct": -13.4
+   "count": 19,
+   "avg_pnl_pct": -13.9
   }
  ],
  "whipsaws": [],
  "open": [
   {
    "ticker": "MRNA",
-   "pnl_pct": 4.7
+   "pnl_pct": 6.7
   },
   {
    "ticker": "CRWD",
-   "pnl_pct": 17.6
+   "pnl_pct": 8.0
   },
   {
    "ticker": "MPC",
-   "pnl_pct": -20.8
+   "pnl_pct": -22.0
   },
   {
    "ticker": "ILMN",
-   "pnl_pct": -21.3
+   "pnl_pct": -20.8
   },
   {
    "ticker": "RVTY",
-   "pnl_pct": -0.8
+   "pnl_pct": -1.0
   },
   {
    "ticker": "VEEV",
-   "pnl_pct": -13.7
-  },
-  {
-   "ticker": "P",
-   "pnl_pct": -19.0
+   "pnl_pct": -11.7
   },
   {
    "ticker": "CRL",
-   "pnl_pct": -2.8
-  },
-  {
-   "ticker": "ZBRA",
    "pnl_pct": -8.0
   },
   {
+   "ticker": "ZBRA",
+   "pnl_pct": -9.8
+  },
+  {
    "ticker": "OKTA",
-   "pnl_pct": 19.6
+   "pnl_pct": 9.3
   },
   {
    "ticker": "VLO",
-   "pnl_pct": 1.5
+   "pnl_pct": -0.1
   },
   {
    "ticker": "PSX",
-   "pnl_pct": 1.9
+   "pnl_pct": 1.3
   },
   {
    "ticker": "BBY",
-   "pnl_pct": 0.4
+   "pnl_pct": -2.4
   },
   {
    "ticker": "WDAY",
-   "pnl_pct": -2.2
+   "pnl_pct": -3.5
   },
   {
    "ticker": "IQV",
-   "pnl_pct": 2.8
+   "pnl_pct": 2.3
   },
   {
    "ticker": "MTD",
-   "pnl_pct": 1.8
+   "pnl_pct": 1.4
   },
   {
    "ticker": "REGN",
-   "pnl_pct": 1.7
+   "pnl_pct": 3.4
   },
   {
    "ticker": "ALLE",
-   "pnl_pct": -0.2
+   "pnl_pct": -1.2
   },
   {
    "ticker": "GPN",
-   "pnl_pct": -1.1
+   "pnl_pct": -1.9
   },
   {
    "ticker": "ACN",
-   "pnl_pct": 2.8
+   "pnl_pct": -0.7
+  },
+  {
+   "ticker": "SN",
+   "pnl_pct": 0.0
   }
  ],
  "lines": [
-  "Since the start: picker A -14.2%, original 10 -8.4%, picker B -6.2%.",
-  "18 trades closed so far, 3 made money.",
-  "Sells for \"swapped for a stronger stock\": 18 so far, average -13.4%.",
-  "Open positions down 10% or more: MPC -20.8%, ILMN -21.3%, VEEV -13.7%, P -19.0%.",
-  "Only 18 closed trades, so this is too little to change rules on. The review waits for 30."
+  "Since the start: picker A -15.8%, original 10 -8.4%, picker B -8.7%.",
+  "19 trades closed so far, 3 made money.",
+  "Sells for \"swapped for a stronger stock\": 19 so far, average -13.9%.",
+  "Open positions down 10% or more: MPC -22.0%, ILMN -20.8%, VEEV -11.7%.",
+  "Only 19 closed trades, so this is too little to change rules on. The review waits for 30."
  ],
  "enough_data": false
 }
