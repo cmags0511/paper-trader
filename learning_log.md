@@ -2,6 +2,14 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2026-12-08 (prices through Mon Dec 7; today's price run had not landed when this was written): A bad day for the pickers. On Dec 7: A -1.9%, B -2.7%, original 10 0.0%, 30-stock hold -0.6%. Since each started: A -15.8%, B -8.7%, original 10 -8.4%. Since Oct 20 (same window): A -15.7%, B -10.5%, original 10 -8.5%, so both pickers are now behind just holding.
+  - A: 19 closed swaps, 3 made money. New: sold P -22.0% for SN. Open: best OKTA +9.3%, CRWD +8.0%, MRNA +6.7%; worst MPC -22.0%, ILMN -20.8%, VEEV -11.7%.
+  - B: 15 closed trades, 4 made money. New: sold P +15.8%, CRWD +8.0%, ILMN -6.3% (all fell out of the top 40), bought SN, ACN, GDDY. Open: best MRNA +31.3%; nothing down more than 0.1%.
+  - Learned: 9 of B's 10 stocks are also in A, so the two tend to rise and fall together and are not really two separate bets.
+  - The 30-stock hold is -0.7% since Dec 4. Too short to compare.
+  - Still needs a human: the AI agent portfolio crashed again in the latest run (same "1.5y" period error in `finrl_agent.py`), and still has no saved results.
+  - No rule changed yesterday. The only test so far (12-month ranking for A) failed, and one weak day is not a reason for a new one.
+  - Decision: no rule change.
 - 2026-12-07 (prices through Fri Dec 4; today's price run had not landed when this was written): Since each started, picker A is -14.2%, picker B -6.2%, original 10 -8.4%. Over the same window (since Oct 20): A -14.1%, B -8.0%, original 10 -8.5%, so B is about level with just holding and A is well behind. On Dec 4 alone: A +0.3%, B -0.5%, original 10 -1.5%. One day means nothing.
   - A: no new closed swaps (still 18, 3 made money). Open: best OKTA +19.6%, CRWD +17.6%; worst ILMN -21.3%, MPC -20.8%, P -19.0%.
   - B: no new closed trades (12, 2 made money). Open: best MRNA +28.7%, P +20.3%; worst ILMN -7.0%.
