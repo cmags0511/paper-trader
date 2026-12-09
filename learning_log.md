@@ -2,6 +2,14 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2026-12-09 (prices through Tue Dec 8): A quiet day. On Dec 8: A +0.5%, B -0.1%, original 10 +0.6%, 30-stock hold +0.8%. Since each started: A -15.4%, B -8.8%, original 10 -7.9%. Since Oct 20 (same window): A -15.3%, B -10.6%, original 10 -8.0%, so both pickers are still behind just holding, A by about 7 points.
+  - A: no new swaps (still 19 closed, 3 made money, average -13.9%). Open: best OKTA +17.0%, CRWD +13.1%; worst MPC -23.8%, ILMN -19.6%, VEEV -12.2%.
+  - B: no new trades (15 closed, 4 made money). Open: best MRNA +30.4%, OKTA +17.0%, CRL +8.7%; worst SN -3.5% (bought Dec 7).
+  - The 30-stock hold is +0.1% since Dec 4. Still too short to compare.
+  - Still needs a human: the AI agent step failed again in the Dec 9 run (`finrl_agent.py` asks Yahoo for a "1.5y" period, which Yahoo rejects). The run still shows green because that step is allowed to fail.
+  - Learned: nothing new. One flat day after a bad one tells us nothing, and A still has only 19 closed trades (the review waits for 30). I have no idea with real evidence behind it to test.
+  - Decision: no rule change.
+
 - 2026-12-08 (prices through Mon Dec 7; today's price run had not landed when this was written): A bad day for the pickers. On Dec 7: A -1.9%, B -2.7%, original 10 0.0%, 30-stock hold -0.6%. Since each started: A -15.8%, B -8.7%, original 10 -8.4%. Since Oct 20 (same window): A -15.7%, B -10.5%, original 10 -8.5%, so both pickers are now behind just holding.
   - A: 19 closed swaps, 3 made money. New: sold P -22.0% for SN. Open: best OKTA +9.3%, CRWD +8.0%, MRNA +6.7%; worst MPC -22.0%, ILMN -20.8%, VEEV -11.7%.
   - B: 15 closed trades, 4 made money. New: sold P +15.8%, CRWD +8.0%, ILMN -6.3% (all fell out of the top 40), bought SN, ACN, GDDY. Open: best MRNA +31.3%; nothing down more than 0.1%.
