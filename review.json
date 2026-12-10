@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "closed": 19,
  "wins": 3,
  "rules": [
@@ -13,90 +13,90 @@
  "open": [
   {
    "ticker": "MRNA",
-   "pnl_pct": 6.0
+   "pnl_pct": 3.4
   },
   {
    "ticker": "CRWD",
-   "pnl_pct": 13.1
+   "pnl_pct": 8.4
   },
   {
    "ticker": "MPC",
-   "pnl_pct": -23.8
+   "pnl_pct": -23.0
   },
   {
    "ticker": "ILMN",
-   "pnl_pct": -19.6
+   "pnl_pct": -20.9
   },
   {
    "ticker": "RVTY",
-   "pnl_pct": -2.3
+   "pnl_pct": -4.6
   },
   {
    "ticker": "VEEV",
-   "pnl_pct": -12.2
+   "pnl_pct": -13.2
   },
   {
    "ticker": "CRL",
-   "pnl_pct": -8.6
+   "pnl_pct": -8.7
   },
   {
    "ticker": "ZBRA",
-   "pnl_pct": -9.8
+   "pnl_pct": -10.4
   },
   {
    "ticker": "OKTA",
-   "pnl_pct": 17.0
+   "pnl_pct": 9.2
   },
   {
    "ticker": "VLO",
-   "pnl_pct": -1.4
+   "pnl_pct": -1.0
   },
   {
    "ticker": "PSX",
-   "pnl_pct": 0.0
+   "pnl_pct": 1.1
   },
   {
    "ticker": "BBY",
-   "pnl_pct": -3.2
+   "pnl_pct": -4.0
   },
   {
    "ticker": "WDAY",
-   "pnl_pct": -0.6
+   "pnl_pct": -2.9
   },
   {
    "ticker": "IQV",
-   "pnl_pct": 3.2
+   "pnl_pct": 1.1
   },
   {
    "ticker": "MTD",
-   "pnl_pct": 2.3
+   "pnl_pct": 1.9
   },
   {
    "ticker": "REGN",
-   "pnl_pct": 5.9
+   "pnl_pct": 5.1
   },
   {
    "ticker": "ALLE",
-   "pnl_pct": -2.4
+   "pnl_pct": -2.1
   },
   {
    "ticker": "GPN",
-   "pnl_pct": -2.4
+   "pnl_pct": -3.3
   },
   {
    "ticker": "ACN",
-   "pnl_pct": 0.9
+   "pnl_pct": -2.4
   },
   {
    "ticker": "SN",
-   "pnl_pct": -3.5
+   "pnl_pct": -5.8
   }
  ],
  "lines": [
-  "Since the start: picker A -15.4%, original 10 -7.9%, picker B -8.8%.",
+  "Since the start: picker A -16.8%, original 10 -8.3%, picker B -10.3%.",
   "19 trades closed so far, 3 made money.",
   "Sells for \"swapped for a stronger stock\": 19 so far, average -13.9%.",
-  "Open positions down 10% or more: MPC -23.8%, ILMN -19.6%, VEEV -12.2%.",
+  "Open positions down 10% or more: MPC -23.0%, ILMN -20.9%, VEEV -13.2%, ZBRA -10.4%.",
   "Only 19 closed trades, so this is too little to change rules on. The review waits for 30."
  ],
  "enough_data": false
