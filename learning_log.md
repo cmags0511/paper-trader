@@ -2,6 +2,14 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2026-12-11 (prices through Thu Dec 10; today's price run had not landed when this was written): A bad day for everything. On Dec 10: A -3.2%, B -2.7%, original 10 -2.6%, 30-stock hold -2.8%. Since each started: A -19.4% (value $8,059), B -12.8%, original 10 -10.7%. Since Oct 20 (same window): A -19.3%, B -14.5%, original 10 -10.8%, so A is about 8.5 points behind just holding and B about 4.
+  - A: one new swap, sold ILMN -24.8% for PTC. Now 20 closed swaps, 3 made money, average -14.4%. Open: best REGN +3.4%, CRWD +3.2%, OKTA +2.7%; worst MPC -24.6%, ZBRA -15.3%, VEEV -15.0%, CRL -12.4%.
+  - B: no new trades (15 closed, 4 made money). Open: best MRNA +21.3%, CRL +4.2%; worst SN -6.6%.
+  - Since Dec 4, when the 30-stock hold started: A -6.1%, B -7.0%, original 10 -2.6%, 30-stock hold -2.6%. Only four trading days, too short to judge.
+  - Still needs a human: the AI agent portfolio is still not running. In the Dec 11 morning run `finrl_agent.py` failed on the same Yahoo "1.5y" period error (Yahoo accepts 1y or 2y). The run shows green anyway.
+  - Learned: little new. Holding everything also fell about as much on Dec 10, so that day looks like a market-wide drop more than a picking mistake. The pickers' longer gap is real, but 20 closed trades and one failed test are not evidence for a rule.
+  - Decision: no rule change.
+
 - 2026-12-10 (prices through Wed Dec 9): Another bad day for the pickers. On Dec 9: A -1.6%, B -1.6%, original 10 -0.4%, 30-stock hold 0.0%. Since each started: A -16.8% (a new low), B -10.3%, original 10 -8.3%. Since Oct 20 (same window): A -16.7%, B -12.1%, original 10 -8.4%, so A is now about 8 points behind just holding and B about 4.
   - A: no new swaps (still 19 closed, 3 made money, average -13.9%). Open, measured from A's buy price: best OKTA +9.2%, CRWD +8.4%, REGN +5.1%; worst MPC -23.0%, ILMN -20.9%, VEEV -13.2%, ZBRA -10.4%. (Earlier entries quoted some open gains from a different starting price, so OKTA's "+17%" yesterday is not comparable.)
   - B: no new trades (15 closed, 4 made money). Open: best MRNA +27.2%, OKTA +9.2%, CRL +8.6%; worst SN -5.8%.
