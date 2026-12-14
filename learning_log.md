@@ -2,6 +2,14 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2026-12-14 (prices through Fri Dec 11; today's price run had not landed when this was written): A small down day. On Dec 11: A -0.9%, B -0.9%, original 10 -0.2%, 30-stock hold -0.3%. Since each started: A -20.1% (value $7,990, a new low), B -13.5%, original 10 -10.9%. Since Oct 20 (same window): A -20.0%, B -15.2%, original 10 -11.0%, so A is about 9 points behind just holding and B about 4. Since Dec 4: A -6.9%, B -7.9%, original 10 -2.8%, 30-stock hold -2.9% (one week, too short to judge).
+  - A: 20 closed swaps, 3 made money, average -14.4%. Open: best REGN +4.0%, OKTA +2.3%, CRWD +1.8%; worst MPC -26.8%, VEEV -16.8%, ZBRA -14.8%, CRL -12.6%.
+  - Tested: A needing a much stronger replacement before it swaps (`margin` 0.5 instead of 0.25). FAILED: 50.0%/yr vs 55.6%/yr now, second half 65.0 vs 85.5, worst drop -49.7% vs -41.5%. It was better only in the first half (36.8 vs 30.9). Not adopted.
+  - Learned: swapping less would not have helped on past prices. Also, A's "3 of 20 made money" overstates the problem, because A sells its weakest stocks and keeps the stronger ones, so sold trades lean toward losers. The gap in total value against just holding is the fairer measure, and it is real.
+  - Caution: today's rules also lost 24.8% over the last 60 trading days of the past-price test, but made money over both halves of the 5 years. That fits a rough patch, though it does not prove it is only that. The test figures also move when the dates shift by a week (51.7%/yr on Dec 4, 55.6% today), so treat them as rough.
+  - Still needs a human: the AI agent portfolio still fails each day (`finrl_agent.py` asks Yahoo for a "1.5y" period, which Yahoo rejects).
+  - Decision: no rule change.
+
 - 2026-12-11 (prices through Thu Dec 10; today's price run had not landed when this was written): A bad day for everything. On Dec 10: A -3.2%, B -2.7%, original 10 -2.6%, 30-stock hold -2.8%. Since each started: A -19.4% (value $8,059), B -12.8%, original 10 -10.7%. Since Oct 20 (same window): A -19.3%, B -14.5%, original 10 -10.8%, so A is about 8.5 points behind just holding and B about 4.
   - A: one new swap, sold ILMN -24.8% for PTC. Now 20 closed swaps, 3 made money, average -14.4%. Open: best REGN +3.4%, CRWD +3.2%, OKTA +2.7%; worst MPC -24.6%, ZBRA -15.3%, VEEV -15.0%, CRL -12.4%.
   - B: no new trades (15 closed, 4 made money). Open: best MRNA +21.3%, CRL +4.2%; worst SN -6.6%.
