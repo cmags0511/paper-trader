@@ -2,6 +2,13 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2026-12-15 (prices through Mon Dec 14, from today's run): Everything fell, and holding fell most. On Dec 14: A -1.0%, B -1.0%, original 10 -1.8%, 30-stock hold -0.9%. Since each started: A -20.9% (value $7,908, a new low), B -14.4%, original 10 -12.5%. Since Oct 20 (same window): A -20.8%, B -16.1%, original 10 -12.6%, so A is about 8 points behind just holding and B about 3.5. Since Dec 4: A -7.9%, B -8.8%, original 10 -4.5%, 30-stock hold -3.7% (six trading days, too short to judge).
+  - A: no new swaps (still 20 closed, 3 made money, average -14.4%). Open: best REGN +3.3%, OKTA +2.8%; worst MPC -27.5%, VEEV -16.7%, ZBRA -15.8%, CRL -14.0%.
+  - B: no new trades (15 closed, 4 made money). Open: best MRNA +15.4%, OKTA +2.8%; worst SN -9.5%.
+  - Learned: little new. One day of losing less than the original 10 does not close the gap. Yesterday I changed no rule, and the only recent test (A swapping less) failed, so I have no new idea with real evidence behind it.
+  - Still needs a human: the AI agent portfolio still gets no prices. Today's run shows green, but every download failed because `finrl_agent.py` asks Yahoo for a "1.5y" period (Yahoo accepts 1y or 2y).
+  - Decision: no rule change.
+
 - 2026-12-14 (prices through Fri Dec 11; today's price run had not landed when this was written): A small down day. On Dec 11: A -0.9%, B -0.9%, original 10 -0.2%, 30-stock hold -0.3%. Since each started: A -20.1% (value $7,990, a new low), B -13.5%, original 10 -10.9%. Since Oct 20 (same window): A -20.0%, B -15.2%, original 10 -11.0%, so A is about 9 points behind just holding and B about 4. Since Dec 4: A -6.9%, B -7.9%, original 10 -2.8%, 30-stock hold -2.9% (one week, too short to judge).
   - A: 20 closed swaps, 3 made money, average -14.4%. Open: best REGN +4.0%, OKTA +2.3%, CRWD +1.8%; worst MPC -26.8%, VEEV -16.8%, ZBRA -14.8%, CRL -12.6%.
   - Tested: A needing a much stronger replacement before it swaps (`margin` 0.5 instead of 0.25). FAILED: 50.0%/yr vs 55.6%/yr now, second half 65.0 vs 85.5, worst drop -49.7% vs -41.5%. It was better only in the first half (36.8 vs 30.9). Not adopted.
