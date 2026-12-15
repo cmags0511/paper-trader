@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "closed": 20,
  "wins": 3,
  "rules": [
@@ -13,90 +13,90 @@
  "open": [
   {
    "ticker": "MRNA",
-   "pnl_pct": -2.9
+   "pnl_pct": -6.2
   },
   {
    "ticker": "CRWD",
-   "pnl_pct": 1.8
+   "pnl_pct": -0.0
   },
   {
    "ticker": "MPC",
-   "pnl_pct": -26.8
+   "pnl_pct": -27.5
   },
   {
    "ticker": "RVTY",
-   "pnl_pct": -7.1
+   "pnl_pct": -7.7
   },
   {
    "ticker": "VEEV",
-   "pnl_pct": -16.8
+   "pnl_pct": -16.7
   },
   {
    "ticker": "CRL",
-   "pnl_pct": -12.6
+   "pnl_pct": -14.0
   },
   {
    "ticker": "ZBRA",
-   "pnl_pct": -14.8
+   "pnl_pct": -15.8
   },
   {
    "ticker": "OKTA",
-   "pnl_pct": 2.3
+   "pnl_pct": 2.8
   },
   {
    "ticker": "VLO",
-   "pnl_pct": -5.3
+   "pnl_pct": -5.7
   },
   {
    "ticker": "PSX",
-   "pnl_pct": -4.3
+   "pnl_pct": -5.1
   },
   {
    "ticker": "BBY",
-   "pnl_pct": -7.2
+   "pnl_pct": -10.4
   },
   {
    "ticker": "WDAY",
-   "pnl_pct": -7.6
+   "pnl_pct": -8.1
   },
   {
    "ticker": "IQV",
-   "pnl_pct": -0.8
+   "pnl_pct": -0.5
   },
   {
    "ticker": "MTD",
-   "pnl_pct": -0.7
+   "pnl_pct": -1.0
   },
   {
    "ticker": "REGN",
-   "pnl_pct": 4.0
+   "pnl_pct": 3.3
   },
   {
    "ticker": "ALLE",
-   "pnl_pct": -3.4
+   "pnl_pct": -5.3
   },
   {
    "ticker": "GPN",
-   "pnl_pct": -9.2
+   "pnl_pct": -9.7
   },
   {
    "ticker": "ACN",
-   "pnl_pct": -4.3
+   "pnl_pct": -6.3
   },
   {
    "ticker": "SN",
-   "pnl_pct": -8.7
+   "pnl_pct": -9.5
   },
   {
    "ticker": "PTC",
-   "pnl_pct": 0.0
+   "pnl_pct": 0.1
   }
  ],
  "lines": [
-  "Since the start: picker A -20.1%, original 10 -10.9%, picker B -13.5%.",
+  "Since the start: picker A -20.9%, original 10 -12.5%, picker B -14.4%.",
   "20 trades closed so far, 3 made money.",
   "Sells for \"swapped for a stronger stock\": 20 so far, average -14.4%.",
-  "Open positions down 10% or more: MPC -26.8%, VEEV -16.8%, CRL -12.6%, ZBRA -14.8%.",
+  "Open positions down 10% or more: MPC -27.5%, VEEV -16.7%, CRL -14.0%, ZBRA -15.8%, BBY -10.4%.",
   "Only 20 closed trades, so this is too little to change rules on. The review waits for 30."
  ],
  "enough_data": false
