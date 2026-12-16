@@ -2,6 +2,14 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2026-12-16 (today's price run had not landed when this was written): No new price information. The run this morning added a Dec 15 line, but every saved price is exactly the same as Dec 14, so all four portfolios show the same value as before: A $7,908 (-20.9% since start), B $8,556 (-14.4%), original 10 $8,748 (-12.5%), 30-stock hold $9,620 (-3.8%). Do not read this as a flat day.
+  - Likely cause (an inference, not confirmed): Yahoo had no closing prices for Dec 15 yet, and the bots filled the gap with Dec 14 prices. No trades were made on those copied prices.
+  - Needs a human (bot code, not mine to edit): a day with copied prices is saved as real. Because Dec 15 is now marked done, its true close will probably never be recorded. The bots should skip a day whose prices are missing.
+  - Still needs a human: the AI agent portfolio still gets no prices (30 failed downloads; `finrl_agent.py` asks Yahoo for "1.5y", Yahoo accepts 1y or 2y).
+  - A: still 20 closed swaps, 3 made money, average -14.4%. B: still 15 closed, 4 made money.
+  - Learned: nothing about the strategies. With no new data and no new idea, there is nothing to test.
+  - Decision: no rule change.
+
 - 2026-12-15 (prices through Mon Dec 14, from today's run): Everything fell, and holding fell most. On Dec 14: A -1.0%, B -1.0%, original 10 -1.8%, 30-stock hold -0.9%. Since each started: A -20.9% (value $7,908, a new low), B -14.4%, original 10 -12.5%. Since Oct 20 (same window): A -20.8%, B -16.1%, original 10 -12.6%, so A is about 8 points behind just holding and B about 3.5. Since Dec 4: A -7.9%, B -8.8%, original 10 -4.5%, 30-stock hold -3.7% (six trading days, too short to judge).
   - A: no new swaps (still 20 closed, 3 made money, average -14.4%). Open: best REGN +3.3%, OKTA +2.8%; worst MPC -27.5%, VEEV -16.7%, ZBRA -15.8%, CRL -14.0%.
   - B: no new trades (15 closed, 4 made money). Open: best MRNA +15.4%, OKTA +2.8%; worst SN -9.5%.
