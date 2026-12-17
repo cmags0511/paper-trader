@@ -2,6 +2,13 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2026-12-17 (prices through Wed Dec 16): A real price day landed, covering two days of movement since Dec 15 is still a copy of Dec 14 (see the Dec 16 entry). Dec 14 to Dec 16: A -0.9%, B -0.6%, original 10 -1.6%, 30-stock hold -1.7%. Since each started: A -21.6% (value $7,838, a new low), B -14.9% ($8,506), original 10 -13.9% ($8,611), 30-stock hold -5.3% ($9,457 since Dec 4). So A is about 8 points behind just holding the original 10, and B is about 1 point behind.
+  - A: no new swaps (still 20 closed, 3 made money, average -14.4%). Open: best OKTA +8.1%, CRWD +1.9%, REGN +0.9%; worst MPC -29.4%, VEEV -17.3%, ZBRA -16.4%, CRL -14.1%, BBY -13.5%.
+  - B: no new trades (15 closed, 4 made money).
+  - Still needs a human (bot code, not mine to edit): the Dec 15 price copy is still saved as a real day, and the AI agent portfolio still gets no prices (`finrl_agent.py` asks Yahoo for "1.5y", which it rejects).
+  - Learned: little new. A's gap against just holding is real but only 20 closed trades exist (the review waits for 30), and the only recent test of a slower A (margin 0.5) failed on past prices. Holding fell more than the pickers over these two days, which says nothing about a rule.
+  - Decision: no rule change.
+
 - 2026-12-16 (today's price run had not landed when this was written): No new price information. The run this morning added a Dec 15 line, but every saved price is exactly the same as Dec 14, so all four portfolios show the same value as before: A $7,908 (-20.9% since start), B $8,556 (-14.4%), original 10 $8,748 (-12.5%), 30-stock hold $9,620 (-3.8%). Do not read this as a flat day.
   - Likely cause (an inference, not confirmed): Yahoo had no closing prices for Dec 15 yet, and the bots filled the gap with Dec 14 prices. No trades were made on those copied prices.
   - Needs a human (bot code, not mine to edit): a day with copied prices is saved as real. Because Dec 15 is now marked done, its true close will probably never be recorded. The bots should skip a day whose prices are missing.
