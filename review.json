@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "closed": 20,
  "wins": 3,
  "rules": [
@@ -13,90 +13,90 @@
  "open": [
   {
    "ticker": "MRNA",
-   "pnl_pct": -9.7
+   "pnl_pct": -0.0
   },
   {
    "ticker": "CRWD",
-   "pnl_pct": 1.9
+   "pnl_pct": 6.0
   },
   {
    "ticker": "MPC",
-   "pnl_pct": -29.4
+   "pnl_pct": -25.7
   },
   {
    "ticker": "RVTY",
-   "pnl_pct": -7.5
-  },
-  {
-   "ticker": "VEEV",
-   "pnl_pct": -17.3
-  },
-  {
-   "ticker": "CRL",
-   "pnl_pct": -14.1
-  },
-  {
-   "ticker": "ZBRA",
-   "pnl_pct": -16.4
-  },
-  {
-   "ticker": "OKTA",
-   "pnl_pct": 8.1
-  },
-  {
-   "ticker": "VLO",
-   "pnl_pct": -6.8
-  },
-  {
-   "ticker": "PSX",
-   "pnl_pct": -6.9
-  },
-  {
-   "ticker": "BBY",
-   "pnl_pct": -13.5
-  },
-  {
-   "ticker": "WDAY",
-   "pnl_pct": -9.1
-  },
-  {
-   "ticker": "IQV",
    "pnl_pct": -0.7
   },
   {
-   "ticker": "MTD",
-   "pnl_pct": -4.8
+   "ticker": "VEEV",
+   "pnl_pct": -16.6
   },
   {
-   "ticker": "REGN",
-   "pnl_pct": 0.9
-  },
-  {
-   "ticker": "ALLE",
-   "pnl_pct": -7.2
-  },
-  {
-   "ticker": "GPN",
-   "pnl_pct": -10.9
-  },
-  {
-   "ticker": "ACN",
+   "ticker": "CRL",
    "pnl_pct": -8.8
   },
   {
+   "ticker": "ZBRA",
+   "pnl_pct": -10.5
+  },
+  {
+   "ticker": "OKTA",
+   "pnl_pct": 11.4
+  },
+  {
+   "ticker": "VLO",
+   "pnl_pct": -1.1
+  },
+  {
+   "ticker": "PSX",
+   "pnl_pct": -2.3
+  },
+  {
+   "ticker": "BBY",
+   "pnl_pct": -11.1
+  },
+  {
+   "ticker": "WDAY",
+   "pnl_pct": -8.4
+  },
+  {
+   "ticker": "IQV",
+   "pnl_pct": 4.3
+  },
+  {
+   "ticker": "MTD",
+   "pnl_pct": -1.2
+  },
+  {
+   "ticker": "REGN",
+   "pnl_pct": 2.2
+  },
+  {
+   "ticker": "ALLE",
+   "pnl_pct": -6.6
+  },
+  {
+   "ticker": "GPN",
+   "pnl_pct": -10.4
+  },
+  {
+   "ticker": "ACN",
+   "pnl_pct": -14.3
+  },
+  {
    "ticker": "SN",
-   "pnl_pct": -7.9
+   "pnl_pct": -6.0
   },
   {
    "ticker": "PTC",
-   "pnl_pct": 0.1
+   "pnl_pct": 0.3
   }
  ],
  "lines": [
-  "Since the start: picker A -21.6%, original 10 -13.9%, picker B -14.9%.",
+  "Since the start: picker A -19.0%, original 10 -10.2%, picker B -12.2%.",
   "20 trades closed so far, 3 made money.",
   "Sells for \"swapped for a stronger stock\": 20 so far, average -14.4%.",
-  "Open positions down 10% or more: MPC -29.4%, VEEV -17.3%, CRL -14.1%, ZBRA -16.4%, BBY -13.5%, GPN -10.9%.",
+  "Open positions down 10% or more: MPC -25.7%, VEEV -16.6%, ZBRA -10.5%, BBY -11.1%, GPN -10.4%, ACN -14.3%.",
   "Only 20 closed trades, so this is too little to change rules on. The review waits for 30."
  ],
  "enough_data": false
