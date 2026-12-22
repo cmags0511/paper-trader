@@ -1,0 +1,48 @@
+hourly_2y     orb or=1 rr=None trend=False                  3bps   -73.0%/yr (1st  -72.6 2nd  -73.4)  10bps   -81.0%  trades  5360 avg -51.8bps win 21%
+hourly_2y     orb or=1 rr=None trend=True                   3bps   -43.0%/yr (1st  -44.2 2nd  -41.7)  10bps   -59.7%  trades  5270 avg -22.6bps win 36%
+hourly_2y     orb or=1 rr=2.0 trend=False                   3bps   -73.0%/yr (1st  -72.6 2nd  -73.4)  10bps   -81.1%  trades  5360 avg -51.8bps win 21%
+hourly_2y     orb or=1 rr=2.0 trend=True                    3bps   -42.9%/yr (1st  -44.1 2nd  -41.7)  10bps   -59.7%  trades  5270 avg -22.5bps win 36%
+hourly_2y     orb or=2 rr=None trend=False                  3bps   -53.1%/yr (1st  -54.2 2nd  -51.9)  10bps   -67.0%  trades  5354 avg -29.9bps win 30%
+hourly_2y     orb or=2 rr=None trend=True                   3bps   -29.5%/yr (1st  -31.8 2nd  -27.0)  10bps   -48.8%  trades  4871 avg -15.2bps win 39%
+hourly_2y     orb or=2 rr=2.0 trend=False                   3bps   -53.2%/yr (1st  -54.5 2nd  -51.8)  10bps   -67.1%  trades  5354 avg -30.0bps win 30%
+hourly_2y     orb or=2 rr=2.0 trend=True                    3bps   -29.4%/yr (1st  -31.8 2nd  -27.1)  10bps   -48.8%  trades  4871 avg -15.2bps win 39%
+hourly_2y     orb long-only or=1 trend                      3bps   -27.4%/yr (1st  -29.4 2nd  -25.4)  10bps   -44.9%  trades  4182 avg -16.2bps win 40%
+hourly_2y     gap continue 1%                               3bps   -42.7%/yr (1st  -33.3 2nd  -50.8)  10bps   -53.7%  trades  3244 avg -35.8bps win 40%
+hourly_2y     gap continue 1% with trend                    3bps   -22.6%/yr (1st  -19.4 2nd  -25.6)  10bps   -31.7%  trades  1896 avg -28.1bps win 43%
+hourly_2y     gap fade 1%                                   3bps   -80.6%/yr (1st  -68.9 2nd  -87.8)  10bps   -85.7%  trades  4613 avg -74.7bps win 29%
+hourly_2y     gap continue 2%                               3bps    -8.7%/yr (1st   -9.4 2nd   -8.0)  10bps   -16.8%  trades  1413 avg -12.7bps win 49%
+hourly_2y     gap continue 2% with trend                    3bps    -4.5%/yr (1st   -4.8 2nd   -4.3)  10bps    -9.1%  trades   736 avg -12.6bps win 50%
+hourly_2y     gap fade 2%                                   3bps   -39.3%/yr (1st  -27.2 2nd  -49.4)  10bps   -48.7%  trades  2539 avg -41.0bps win 40%
+hourly_2y     last bar follows day move 0.5%                3bps   -75.5%/yr (1st  -72.5 2nd  -78.1)  10bps   -82.8%  trades  5368 avg -55.6bps win 0%
+hourly_2y     last bar fades day move 0.5%                  3bps   -74.4%/yr (1st  -72.0 2nd  -76.6)  10bps   -82.0%  trades  5368 avg -53.9bps win 1%
+hourly_2y     last bar follows day move 1.5%                3bps   -55.4%/yr (1st  -46.6 2nd  -62.8)  10bps   -68.1%  trades  5083 avg -33.7bps win 19%
+hourly_2y     last bar fades day move 1.5%                  3bps   -52.2%/yr (1st  -45.4 2nd  -58.2)  10bps   -65.9%  trades  5083 avg -30.9bps win 20%
+hourly_2y     last bar follows day move 1% with trend       3bps   -42.2%/yr (1st  -36.4 2nd  -47.4)  10bps   -57.7%  trades  4759 avg -24.4bps win 25%
+hourly_2y     buy dip 1.5% in uptrend                       3bps    -8.2%/yr (1st   -5.9 2nd  -10.5)  10bps   -20.9%  trades  2253 avg  -8.0bps win 46%
+hourly_2y     buy dip / short rip 1.5% against trend        3bps   -26.5%/yr (1st  -21.3 2nd  -31.3)  10bps   -42.6%  trades  3743 avg -17.4bps win 40%
+hourly_2y     buy dip 3.0% in uptrend                       3bps    -0.2%/yr (1st   -1.5 2nd    1.1)  10bps    -4.5%  trades   673 avg  -0.5bps win 51%
+hourly_2y     buy dip / short rip 3.0% against trend        3bps    -2.7%/yr (1st   -5.3 2nd   -0.1)  10bps   -10.2%  trades  1221 avg  -4.7bps win 49%
+five_min_60d  orb or=1 rr=None trend=False                  3bps   -73.6%/yr (1st    0.0 2nd    0.0)  10bps   -81.5%  trades    80 avg -52.3bps win 34%
+five_min_60d  orb or=1 rr=None trend=True                   3bps    -8.6%/yr (1st    0.0 2nd    0.0)  10bps   -35.8%  trades    80 avg  -3.1bps win 46%
+five_min_60d  orb or=1 rr=2.0 trend=False                   3bps   -73.5%/yr (1st    0.0 2nd    0.0)  10bps   -81.4%  trades    80 avg -52.2bps win 34%
+five_min_60d  orb or=1 rr=2.0 trend=True                    3bps    -8.6%/yr (1st    0.0 2nd    0.0)  10bps   -35.8%  trades    80 avg  -3.1bps win 46%
+five_min_60d  orb or=2 rr=None trend=False                  3bps    48.9%/yr (1st    0.0 2nd    0.0)  10bps     4.6%  trades    80 avg  16.0bps win 56%
+five_min_60d  orb or=2 rr=None trend=True                   3bps    77.8%/yr (1st    0.0 2nd    0.0)  10bps    25.0%  trades    80 avg  23.1bps win 59%
+five_min_60d  orb or=2 rr=2.0 trend=False                   3bps    48.9%/yr (1st    0.0 2nd    0.0)  10bps     4.6%  trades    80 avg  16.0bps win 56%
+five_min_60d  orb or=2 rr=2.0 trend=True                    3bps    90.1%/yr (1st    0.0 2nd    0.0)  10bps    33.7%  trades    80 avg  25.8bps win 59%
+five_min_60d  orb long-only or=1 trend                      3bps   -10.4%/yr (1st    0.0 2nd    0.0)  10bps   -30.6%  trades    58 avg  -5.8bps win 52%
+five_min_60d  gap continue 1%                               3bps   -75.5%/yr (1st    0.0 2nd    0.0)  10bps   -81.9%  trades    68 avg -64.9bps win 38%
+five_min_60d  gap continue 1% with trend                    3bps   -34.4%/yr (1st    0.0 2nd    0.0)  10bps   -45.3%  trades    41 avg -32.2bps win 49%
+five_min_60d  gap fade 1%                                   3bps   -98.3%/yr (1st    0.0 2nd    0.0)  10bps   -98.8%  trades    79 avg -160.3bps win 19%
+five_min_60d  gap continue 2%                               3bps    -4.4%/yr (1st    0.0 2nd    0.0)  10bps   -21.6%  trades    45 avg  -2.6bps win 44%
+five_min_60d  gap continue 2% with trend                    3bps    20.7%/yr (1st    0.0 2nd    0.0)  10bps    11.5%  trades    18 avg  33.8bps win 56%
+five_min_60d  gap fade 2%                                   3bps   -74.6%/yr (1st    0.0 2nd    0.0)  10bps   -80.3%  trades    57 avg -74.2bps win 46%
+five_min_60d  last bar follows day move 0.5%                3bps   -83.1%/yr (1st    0.0 2nd    0.0)  10bps   -88.1%  trades    80 avg -70.1bps win 4%
+five_min_60d  last bar fades day move 0.5%                  3bps   -93.5%/yr (1st    0.0 2nd    0.0)  10bps   -95.4%  trades    80 avg -107.6bps win 0%
+five_min_60d  last bar follows day move 1.5%                3bps   -58.4%/yr (1st    0.0 2nd    0.0)  10bps   -70.2%  trades    75 avg -37.0bps win 20%
+five_min_60d  last bar fades day move 1.5%                  3bps   -85.2%/yr (1st    0.0 2nd    0.0)  10bps   -89.4%  trades    75 avg -80.4bps win 11%
+five_min_60d  last bar follows day move 1% with trend       3bps   -44.9%/yr (1st    0.0 2nd    0.0)  10bps   -59.7%  trades    71 avg -26.4bps win 41%
+five_min_60d  buy dip 1.5% in uptrend                       3bps    -5.9%/yr (1st    0.0 2nd    0.0)  10bps   -15.7%  trades    25 avg  -7.7bps win 48%
+five_min_60d  buy dip / short rip 1.5% against trend        3bps   -63.3%/yr (1st    0.0 2nd    0.0)  10bps   -72.2%  trades    62 avg -51.1bps win 31%
+five_min_60d  buy dip 3.0% in uptrend                       3bps     1.4%/yr (1st    0.0 2nd    0.0)  10bps     0.5%  trades     2 avg  21.8bps win 50%
+five_min_60d  buy dip / short rip 3.0% against trend        3bps    -7.4%/yr (1st    0.0 2nd    0.0)  10bps   -14.1%  trades    17 avg -14.4bps win 53%
