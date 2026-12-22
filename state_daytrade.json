@@ -1,0 +1,182 @@
+{
+ "cash": 9974.859093942501,
+ "shares": {},
+ "last_date": "2026-12-22",
+ "trades": [
+  {
+   "date": "2026-12-22",
+   "side": "SHORT",
+   "ticker": "PCAR",
+   "shares": 4.82,
+   "price": 103.84,
+   "why": "relative volume 8.7x; closed out at 105.29 (-145 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "LONG",
+   "ticker": "PAYX",
+   "shares": 4.48,
+   "price": 111.71,
+   "why": "relative volume 8.6x; closed out at 110.22 (-139 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "SHORT",
+   "ticker": "KKR",
+   "shares": 5.37,
+   "price": 93.14,
+   "why": "relative volume 7.7x; closed out at 92.63 (+49 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "LONG",
+   "ticker": "JCI",
+   "shares": 3.56,
+   "price": 140.29,
+   "why": "relative volume 4.2x; closed out at 140.88 (+36 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "LONG",
+   "ticker": "SWKS",
+   "shares": 6.38,
+   "price": 78.34,
+   "why": "relative volume 3.6x; closed out at 78.83 (+57 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "LONG",
+   "ticker": "GILD",
+   "shares": 3.08,
+   "price": 162.34,
+   "why": "relative volume 3.0x; closed out at 160.36 (-128 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "SHORT",
+   "ticker": "NRG",
+   "shares": 4.68,
+   "price": 106.79,
+   "why": "relative volume 2.9x; closed out at 107.78 (-98 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "SHORT",
+   "ticker": "FLEX",
+   "shares": 5.98,
+   "price": 83.68,
+   "why": "relative volume 2.9x; closed out at 84.52 (-106 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "SHORT",
+   "ticker": "COHR",
+   "shares": 2.01,
+   "price": 248.27,
+   "why": "relative volume 2.5x; closed out at 248.65 (-21 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "LONG",
+   "ticker": "AKAM",
+   "shares": 4.22,
+   "price": 118.37,
+   "why": "relative volume 2.3x; closed out at 118.61 (+14 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "LONG",
+   "ticker": "P",
+   "shares": 3.75,
+   "price": 133.23,
+   "why": "relative volume 2.3x; closed out at 136.57 (+245 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "SHORT",
+   "ticker": "JKHY",
+   "shares": 3.25,
+   "price": 153.71,
+   "why": "relative volume 2.3x; closed out at 154.29 (-44 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "SHORT",
+   "ticker": "QCOM",
+   "shares": 3.12,
+   "price": 160.04,
+   "why": "relative volume 2.2x; closed out at 161.79 (-116 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "SHORT",
+   "ticker": "NCLH",
+   "shares": 26.47,
+   "price": 18.89,
+   "why": "relative volume 2.0x; closed out at 18.40 (+253 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "LONG",
+   "ticker": "COR",
+   "shares": 1.41,
+   "price": 353.81,
+   "why": "relative volume 1.9x; closed out at 359.44 (+153 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "LONG",
+   "ticker": "NFLX",
+   "shares": 7.81,
+   "price": 64.03,
+   "why": "relative volume 1.9x; closed out at 63.02 (-164 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "LONG",
+   "ticker": "HPQ",
+   "shares": 15.48,
+   "price": 32.29,
+   "why": "relative volume 1.8x; closed out at 31.63 (-211 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "SHORT",
+   "ticker": "AMAT",
+   "shares": 1.7,
+   "price": 294.83,
+   "why": "relative volume 1.8x; closed out at 300.09 (-184 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "SHORT",
+   "ticker": "CRM",
+   "shares": 3.23,
+   "price": 154.96,
+   "why": "relative volume 1.6x; closed out at 154.65 (+14 bps after costs)"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "LONG",
+   "ticker": "ADSK",
+   "shares": 2.28,
+   "price": 219.28,
+   "why": "relative volume 1.6x; closed out at 220.12 (+32 bps after costs)"
+  }
+ ],
+ "equity": [
+  [
+   "2026-12-22",
+   9974.86
+  ]
+ ],
+ "prices": {},
+ "days": [
+  {
+   "date": "2026-12-22",
+   "trades": 20,
+   "return_pct": -0.251,
+   "win_rate": 0.45
+  }
+ ]
+}

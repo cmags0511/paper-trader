@@ -1,0 +1,5 @@
+$VYLR: 5m data not available for startTime=1790861400 and endTime=1797976622. The requested range must be within the last 60 days.
+
+1 Failed download:
+['VYLR']: 5m data not available for startTime=1790861400 and endTime=1797976622. The requested range must be within the last 60 days.
+2026-12-22: 20 trades, day return -0.25%, account $9,974.86
