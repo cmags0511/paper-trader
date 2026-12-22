@@ -89,3 +89,7 @@ One-time setup on github.com:
 `finrl_agent.py` is a fourth fake-money portfolio. A reinforcement-learning program (PPO, the method the FinRL project uses, built with stable-baselines3) learns on past prices how to split money between 30 big US stocks and cash. GitHub trains it (`finrl_train.yml`, monthly or when the file changes) and saves `finrl_policy.npz`; the daily run then uses it without needing heavy software. `finrl_eval.json` shows how it did on the last year it was not trained on. In the first test it made about 0.5% against 14.2% for simply holding all 30 stocks, so treat it as an experiment.
 
 If a daily run happens before the market closes, the bots use the previous day's close instead of skipping the day.
+
+## Day-trading research
+
+`research_daytrade.py` tested 25 intraday strategies (opening-range breakouts, gap trades, end-of-day momentum, dip buying; long and short; flat every night) on about 2 years of 1-hour prices for 50 liquid stocks (`research_daytrade.json`, `research_daytrade_log.txt`). After trading costs almost all of them lost money, and the best were about break-even (+1% a year at 0.03% cost per trade, negative at 0.10%). The 5-minute test covers only about 10 usable days, so it proves nothing either way. No day-trading portfolio was added because nothing tested had an edge.
