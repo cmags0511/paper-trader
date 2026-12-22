@@ -14,6 +14,7 @@ halves of the period and only variants positive in BOTH halves at the higher cos
 """
 import json
 import sys
+import zlib
 
 import numpy as np
 import pandas as pd
@@ -168,13 +169,14 @@ def run_variant(sess, fam, p, cost):
                 continue
             side, j, entry, exit_ = r
             net = side * (exit_ / entry - 1) - 2 * cost
-            byday.setdefault(day, []).append((j, net))
+            # ties in entry time are broken by a fixed pseudo-random number, never by the outcome
+            byday.setdefault(day, []).append((j, zlib.crc32(f"{t}{day}".encode()), net))
     days = sorted({d for lst in sess.values() for (d, *_x) in lst})
     daily, per_day = [], []
     for d in days:
-        tr = sorted(byday.get(d, []))[:MAX_TRADES]
-        per_day.append([x[1] for x in tr])
-        daily.append(sum(x[1] for x in tr) / MAX_TRADES)
+        tr = sorted(byday.get(d, []), key=lambda x: (x[0], x[1]))[:MAX_TRADES]
+        per_day.append([x[2] for x in tr])
+        daily.append(sum(x[2] for x in tr) / MAX_TRADES)
     return pd.Series(daily, index=pd.to_datetime(days)), per_day
 
 
