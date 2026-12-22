@@ -198,7 +198,10 @@ def daily(demo):
         return
     pol = np.load(POLICY_FILE)
     tickers = [str(t) for t in pol["tickers"]]
-    close = get_prices(1.5, demo)[tickers]
+    close = get_prices(2, demo)[tickers]
+    while not demo and len(close) > 1 and (close.iloc[-1] == close.iloc[-2]).mean() > 0.9:
+        print(f"Dropping {close.index[-1].date()}: prices are a copy of the day before.")
+        close = close.iloc[:-1]
     if not demo:
         now = datetime.now(ZoneInfo("America/New_York"))
         if str(close.index[-1].date()) == str(now.date()) and (now.hour, now.minute) < (16, 30):

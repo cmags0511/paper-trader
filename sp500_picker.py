@@ -30,7 +30,7 @@ from zoneinfo import ZoneInfo
 import numpy as np
 import pandas as pd
 
-from paper_trader import COST, equity_of, new_state
+from paper_trader import COST, drop_stale_rows, equity_of, new_state
 
 SLOTS = 10
 STOP = 0.15
@@ -258,6 +258,9 @@ def main():
     MA_DAYS, RANK_MODE, STOP = a.ma, a.rank, a.stop
 
     close, vol = demo_data() if a.demo else download(get_sp500(), a.years + 1)
+    if a.mode == "daily" and not a.demo:
+        close = drop_stale_rows(close)
+        vol = vol.loc[close.index]
     ind = indicators(close, vol)
     stepper = (lambda st, d, i, c, n: step_rotate(st, d, i, c, n, a.slots, a.margin)) if a.rotate else step
 

@@ -37,6 +37,16 @@ STATE_FILE = "paper_state.json"
 
 
 # ---------- data ----------
+def drop_stale_rows(df):
+    """Yahoo sometimes returns a new day whose prices are just a copy of the day before
+    (its close is not published yet). A real day never leaves 90% of stocks unchanged, so
+    drop such rows instead of saving them as a real trading day."""
+    while len(df) > 1 and (df.iloc[-1] == df.iloc[-2]).mean() > 0.9:
+        print(f"Dropping {df.index[-1].date()}: prices are a copy of the day before (not published yet).")
+        df = df.iloc[:-1]
+    return df
+
+
 def load_prices(tickers, years, demo):
     if demo:
         rng = np.random.default_rng(7)
@@ -160,6 +170,9 @@ def main():
         eq.to_csv("paper_equity.csv", header=["equity"])
         print("Saved paper_trades.csv and paper_equity.csv")
     else:  # daily
+        if not args.demo:
+            prices = drop_stale_rows(prices)
+            weights = weights.loc[prices.index]
         state = json.load(open(args.state)) if os.path.exists(args.state) else new_state(args.cash)
         # Yahoo shows today's row while the market is still open. Only use finished days.
         try:
