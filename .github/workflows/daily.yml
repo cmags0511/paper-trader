@@ -71,7 +71,7 @@ jobs:
         run: |
           mkdir site
           cp index.html site/
-          cp state_hold.json state_picker.json state_pickerb.json state_finrl.json state_hold30.json state_daytrade.json state_daytrade.json finrl_eval.json review.json site/ || true
+          cp state_hold.json state_picker.json state_pickerb.json state_finrl.json state_hold30.json state_daytrade.json finrl_eval.json review.json site/ || true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
