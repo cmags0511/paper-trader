@@ -1,0 +1,38 @@
+$GEV: 1h data not available for startTime=1711546200 and endTime=1797975908. The requested range must be within the last 730 days.
+
+1 Failed download:
+['GEV']: 1h data not available for startTime=1711546200 and endTime=1797975908. The requested range must be within the last 730 days.
+$RDDT: 1h data not available for startTime=1711027800 and endTime=1797975971. The requested range must be within the last 730 days.
+
+1 Failed download:
+['RDDT']: 1h data not available for startTime=1711027800 and endTime=1797975971. The requested range must be within the last 730 days.
+$SOLV: 1h data not available for startTime=1711459800 and endTime=1797975977. The requested range must be within the last 730 days.
+
+1 Failed download:
+['SOLV']: 1h data not available for startTime=1711459800 and endTime=1797975977. The requested range must be within the last 730 days.
+$VYLR: 5m data not available for startTime=1790861400 and endTime=1797976277. The requested range must be within the last 60 days.
+
+1 Failed download:
+['VYLR']: 5m data not available for startTime=1790861400 and endTime=1797976277. The requested range must be within the last 60 days.
+hourly_2y: 500 stocks with data
+hourly_2y: 277637 eligible stock-sessions on 707 days
+  top 20 by relative volume, stop 0.1 ATR       avg trade   -3.6bps @3bps cost,  -17.6bps @10bps | year    -8.7% /   -35.9% | halves   -2.8 /   -4.4bps | win 15% trades 14140
+  top 20 by relative volume, stop 0.5 ATR       avg trade   -4.3bps @3bps cost,  -18.3bps @10bps | year   -10.5% /   -37.1% | halves   -3.0 /   -5.6bps | win 43% trades 14140
+  top 20 by relative volume, stop none          avg trade   -3.3bps @3bps cost,  -17.3bps @10bps | year    -8.2% /   -35.5% | halves   -2.5 /   -4.1bps | win 48% trades 14140
+  20 random eligible, stop 0.1 ATR              avg trade   -5.6bps @3bps cost,  -19.6bps @10bps | year   -13.2% /   -39.0% | halves   -5.5 /   -5.7bps | win 20% trades 14140
+  20 random eligible, stop 0.5 ATR              avg trade   -6.7bps @3bps cost,  -20.7bps @10bps | year   -15.7% /   -40.8% | halves   -5.9 /   -7.4bps | win 45% trades 14140
+  20 random eligible, stop none                 avg trade   -7.0bps @3bps cost,  -21.0bps @10bps | year   -16.4% /   -41.3% | halves   -6.6 /   -7.4bps | win 46% trades 14140
+  all eligible (max 50), stop 0.1 ATR           avg trade   -5.7bps @3bps cost,  -19.7bps @10bps | year   -13.4% /   -39.2% | halves   -5.5 /   -5.9bps | win 19% trades 35350
+  all eligible (max 50), stop 0.5 ATR           avg trade   -6.4bps @3bps cost,  -20.4bps @10bps | year   -15.1% /   -40.4% | halves   -5.9 /   -7.0bps | win 45% trades 35350
+  all eligible (max 50), stop none              avg trade   -6.8bps @3bps cost,  -20.8bps @10bps | year   -15.9% /   -41.0% | halves   -6.1 /   -7.6bps | win 47% trades 35350
+five_min_60d: 502 stocks with data
+five_min_60d: 19411 eligible stock-sessions on 46 days
+  top 20 by relative volume, stop 0.1 ATR       avg trade   -0.7bps @3bps cost,  -14.7bps @10bps | year    -1.8% /   -31.0% | halves    3.0 /   -4.4bps | win 15% trades 920
+  top 20 by relative volume, stop 0.5 ATR       avg trade   -1.6bps @3bps cost,  -15.6bps @10bps | year    -4.2% /   -32.7% | halves    4.4 /   -7.6bps | win 42% trades 920
+  top 20 by relative volume, stop none          avg trade   -0.0bps @3bps cost,  -14.0bps @10bps | year    -0.6% /   -30.1% | halves   -0.0 /   -0.1bps | win 49% trades 920
+  20 random eligible, stop 0.1 ATR              avg trade   -2.3bps @3bps cost,  -16.3bps @10bps | year    -5.6% /   -33.7% | halves   -1.6 /   -2.9bps | win 18% trades 920
+  20 random eligible, stop 0.5 ATR              avg trade   -3.4bps @3bps cost,  -17.4bps @10bps | year    -8.4% /   -35.6% | halves    6.5 /  -13.2bps | win 46% trades 920
+  20 random eligible, stop none                 avg trade   -3.2bps @3bps cost,  -17.2bps @10bps | year    -8.1% /   -35.5% | halves   12.2 /  -18.6bps | win 49% trades 920
+  all eligible (max 50), stop 0.1 ATR           avg trade   -0.4bps @3bps cost,  -14.4bps @10bps | year    -1.1% /   -30.5% | halves    0.7 /   -1.5bps | win 18% trades 2300
+  all eligible (max 50), stop 0.5 ATR           avg trade   -2.3bps @3bps cost,  -16.3bps @10bps | year    -5.7% /   -33.7% | halves    2.1 /   -6.6bps | win 47% trades 2300
+  all eligible (max 50), stop none              avg trade   -3.6bps @3bps cost,  -17.6bps @10bps | year    -8.8% /   -35.9% | halves    5.3 /  -12.4bps | win 50% trades 2300
