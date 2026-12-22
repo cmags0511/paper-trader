@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "closed": 20,
  "wins": 3,
  "rules": [
@@ -13,59 +13,59 @@
  "open": [
   {
    "ticker": "MRNA",
-   "pnl_pct": -0.5
+   "pnl_pct": 1.5
   },
   {
    "ticker": "CRWD",
-   "pnl_pct": 12.2
+   "pnl_pct": 12.6
   },
   {
    "ticker": "MPC",
-   "pnl_pct": -24.3
+   "pnl_pct": -23.7
   },
   {
    "ticker": "RVTY",
-   "pnl_pct": -0.5
-  },
-  {
-   "ticker": "VEEV",
-   "pnl_pct": -15.0
-  },
-  {
-   "ticker": "CRL",
-   "pnl_pct": -7.6
-  },
-  {
-   "ticker": "ZBRA",
-   "pnl_pct": -9.0
-  },
-  {
-   "ticker": "OKTA",
-   "pnl_pct": 17.2
-  },
-  {
-   "ticker": "VLO",
-   "pnl_pct": 1.7
-  },
-  {
-   "ticker": "PSX",
    "pnl_pct": -0.2
   },
   {
+   "ticker": "VEEV",
+   "pnl_pct": -15.5
+  },
+  {
+   "ticker": "CRL",
+   "pnl_pct": -6.4
+  },
+  {
+   "ticker": "ZBRA",
+   "pnl_pct": -9.3
+  },
+  {
+   "ticker": "OKTA",
+   "pnl_pct": 17.4
+  },
+  {
+   "ticker": "VLO",
+   "pnl_pct": 2.8
+  },
+  {
+   "ticker": "PSX",
+   "pnl_pct": 0.6
+  },
+  {
    "ticker": "BBY",
-   "pnl_pct": -8.8
+   "pnl_pct": -12.6
   },
   {
    "ticker": "WDAY",
-   "pnl_pct": -7.6
+   "pnl_pct": -6.8
   },
   {
    "ticker": "IQV",
-   "pnl_pct": 4.3
+   "pnl_pct": 5.5
   },
   {
    "ticker": "MTD",
-   "pnl_pct": -0.8
+   "pnl_pct": 0.2
   },
   {
    "ticker": "REGN",
@@ -73,7 +73,7 @@
   },
   {
    "ticker": "ALLE",
-   "pnl_pct": -5.9
+   "pnl_pct": -6.4
   },
   {
    "ticker": "GPN",
@@ -81,22 +81,22 @@
   },
   {
    "ticker": "ACN",
-   "pnl_pct": -11.0
+   "pnl_pct": -12.4
   },
   {
    "ticker": "SN",
-   "pnl_pct": -4.2
+   "pnl_pct": -4.1
   },
   {
    "ticker": "PTC",
-   "pnl_pct": -0.1
+   "pnl_pct": 0.2
   }
  ],
  "lines": [
-  "Since the start: picker A -17.6%, original 10 -8.5%, picker B -10.4%.",
+  "Since the start: picker A -17.4%, original 10 -7.7%, picker B -10.1%.",
   "20 trades closed so far, 3 made money.",
   "Sells for \"swapped for a stronger stock\": 20 so far, average -14.4%.",
-  "Open positions down 10% or more: MPC -24.3%, VEEV -15.0%, ACN -11.0%.",
+  "Open positions down 10% or more: MPC -23.7%, VEEV -15.5%, BBY -12.6%, ACN -12.4%.",
   "Only 20 closed trades, so this is too little to change rules on. The review waits for 30."
  ],
  "enough_data": false
