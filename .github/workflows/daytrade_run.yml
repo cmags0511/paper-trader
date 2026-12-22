@@ -1,0 +1,37 @@
+name: Day trader run (on code change)
+
+# Runs the fake-money day trader whenever daytrade_bot.py changes, so changes are tested on real
+# prices right away. The normal daily run also runs it every weekday.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [daytrade_bot.py]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paper-trader
+  cancel-in-progress: false
+
+jobs:
+  daytrade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python daytrade_bot.py daily --state state_daytrade.json 2>&1 | tee daytrade_log.txt
+      - name: Save (even if it failed, so the log can be read)
+        if: always()
+        run: |
+          git config user.name "paper-trader bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add daytrade_log.txt
+          git add state_daytrade.json || true
+          git commit -m "Day trader run" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break || sleep 5; done

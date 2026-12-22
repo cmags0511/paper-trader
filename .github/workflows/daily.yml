@@ -40,6 +40,9 @@ jobs:
       - name: Run the reinforcement-learning agent (fake money)
         continue-on-error: true
         run: python finrl_agent.py daily
+      - name: Run the day trader (fake money, stocks in play)
+        continue-on-error: true
+        run: python daytrade_bot.py daily --state state_daytrade.json
       - name: Run the buy-and-hold bot for 30 stocks
         run: python paper_trader.py daily --tickers AAPL AMGN AMZN AXP BA CAT CRM CSCO CVX DIS GS HD HON IBM JNJ JPM KO MCD MMM MRK MSFT NKE NVDA PG SHW TRV UNH V VZ WMT --strategy hold --state state_hold30.json
       - name: Run the buy-and-hold bot (the original 10 stocks)
@@ -68,7 +71,7 @@ jobs:
         run: |
           mkdir site
           cp index.html site/
-          cp state_hold.json state_picker.json state_pickerb.json state_finrl.json state_hold30.json finrl_eval.json review.json site/ || true
+          cp state_hold.json state_picker.json state_pickerb.json state_finrl.json state_hold30.json state_daytrade.json state_daytrade.json finrl_eval.json review.json site/ || true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
