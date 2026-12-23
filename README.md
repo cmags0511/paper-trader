@@ -93,3 +93,7 @@ If a daily run happens before the market closes, the bots use the previous day's
 ## Day-trading research
 
 `research_daytrade.py` tested 25 intraday strategies (opening-range breakouts, gap trades, end-of-day momentum, dip buying; long and short; flat every night) on about 2 years of 1-hour prices for 50 liquid stocks (`research_daytrade.json`, `research_daytrade_log.txt`). After trading costs almost all of them lost money, and the best were about break-even (+1% a year at 0.03% cost per trade, negative at 0.10%). The 5-minute test covers only about 10 usable days, so it proves nothing either way. No day-trading portfolio was added because nothing tested had an edge.
+
+## Long-history day-trading test (Alpaca data)
+
+`research_sip_long.py` repeated the stocks-in-play test on 3 years of real 5-minute prices (full-market data from Alpaca's free plan, keys stored as GitHub secrets) for the 100 most-traded S&P 500 stocks: about 14,800 trades per variant. After a 0.03% cost per trade the unusual-volume filter was about break-even (-0.8 to -1.8 basis points per trade) and slightly better than random stock picks (-2.4 to -2.7). It lost money in 2024 and 2025 and made money in 2026, and it was clearly negative at a 0.10% cost. No durable edge was found. The Alpaca helper (`alpaca_data.py`) can feed future tests.
