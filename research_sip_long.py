@@ -1,6 +1,6 @@
 """
 Stocks-in-play day trading on YEARS of real 5-minute data (Alpaca free plan, full-market SIP bars).
-Same rules as research_sip.py; see that file. Uses the 200 most-traded stocks of today's S&P 500.
+Same rules as research_sip.py; see that file. Uses the 150 most-traded stocks of today's S&P 500.
 
     python research_sip_long.py [years]
 """
@@ -15,8 +15,9 @@ import alpaca_data as ad
 import research_sip as rs
 import sp500_picker as sp
 
-YEARS = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 5
-UNIVERSE = 200
+YEARS = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 3
+UNIVERSE = 150
+FETCH_BUDGET = 50 * 60      # stop downloading new stocks after 50 minutes and test what we have
 
 
 def by_year(recs, pick, stop, cost):
@@ -51,6 +52,9 @@ def main():
     # 2) intraday bars in small groups; turn each into trade candidates straight away to save memory
     recs, t_start = [], time.time()
     for i in range(0, len(top), 10):
+        if time.time() - t_start > FETCH_BUDGET:
+            print("time budget used; testing the stocks fetched so far", flush=True)
+            break
         group = top[i:i + 10]
         bars = ad.get_bars(group, "5Min", start)
         for t, b in bars.items():
