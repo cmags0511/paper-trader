@@ -36,4 +36,4 @@ jobs:
           git add research_sip_long_log.txt
           git add research_sip_long.json || true
           git commit -m "Stocks-in-play long-history results" || exit 0
-          for i in 1 2 3; do git pull --rebase -q && git push && break || sleep 5; done
+          for i in 1 2 3; do git pull --rebase --autostash -q && git push && break || sleep 5; done

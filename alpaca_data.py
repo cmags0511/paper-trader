@@ -24,6 +24,8 @@ def _headers():
 
 def get_bars(symbols, timeframe, start, end=None, feed="sip", adjustment="split", rth_only=True, pause=0.35):
     """{symbol: DataFrame(Open, High, Low, Close, Volume)} indexed by New York time."""
+    back = {s.replace("-", "."): s for s in symbols}          # Alpaca writes BRK.B where Yahoo writes BRK-B
+    symbols = list(back)
     end = end or (datetime.now(timezone.utc) - timedelta(minutes=20)).strftime("%Y-%m-%dT%H:%M:%SZ")
     params = {"symbols": ",".join(symbols), "timeframe": timeframe, "start": start, "end": end,
               "limit": 10000, "adjustment": adjustment, "feed": feed, "sort": "asc"}
@@ -58,4 +60,4 @@ def get_bars(symbols, timeframe, start, end=None, feed="sip", adjustment="split"
         if rth_only and timeframe != "1Day":
             d = d[(d.index.time >= pd.Timestamp("09:30").time()) & (d.index.time < pd.Timestamp("16:00").time())]
         out[s] = d.astype("float32") if timeframe != "1Day" else d
-    return out
+    return {back[k]: v for k, v in out.items()}
