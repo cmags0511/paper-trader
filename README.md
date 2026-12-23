@@ -97,3 +97,7 @@ If a daily run happens before the market closes, the bots use the previous day's
 ## Long-history day-trading test (Alpaca data)
 
 `research_sip_long.py` repeated the stocks-in-play test on 3 years of real 5-minute prices (full-market data from Alpaca's free plan, keys stored as GitHub secrets) for the 100 most-traded S&P 500 stocks: about 14,800 trades per variant. After a 0.03% cost per trade the unusual-volume filter was about break-even (-0.8 to -1.8 basis points per trade) and slightly better than random stock picks (-2.4 to -2.7). It lost money in 2024 and 2025 and made money in 2026, and it was clearly negative at a 0.10% cost. No durable edge was found. The Alpaca helper (`alpaca_data.py`) can feed future tests.
+
+## Earnings-jump portfolio (fake money)
+
+`earnings_bot.py` buys an S&P 500 stock that jumps 6% or more at the open on its earnings report and closes up that day, holds it 20 trading days, then sells. 5% of the account per position, up to 20 at once, 0.05% cost each way. Earnings times come from SEC EDGAR; prices from Alpaca. Past-price tests (`research_events.py`) showed a small edge, but many variations were tried, so this live run is the real test. It starts empty and only trades new jumps from Dec 22, 2026 on.
