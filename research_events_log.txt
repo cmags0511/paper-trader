@@ -1,14 +1,45 @@
-SEC ticker map: 0
+SEC ticker map: 10314
 prices for 504 symbols, 2018-12-03 to 2026-12-23
-Traceback (most recent call last):
-  File "/home/runner/work/paper-trader/paper-trader/research_events.py", line 156, in <module>
-    main()
-  File "/home/runner/work/paper-trader/paper-trader/research_events.py", line 130, in main
-    print(f"{len(ev)} earnings reactions for {ev['t'].nunique()} stocks, {ev['day'].min().date()} to {ev['day'].max().date()}")
-                                              ~~^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py", line 4330, in __getitem__
-    indexer = self.columns.get_loc(key)
-              ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/range.py", line 549, in get_loc
-    raise KeyError(key)
-KeyError: 't'
+  0/503 stocks, 31 events so far
+  50/503 stocks, 1525 events so far
+  100/503 stocks, 3077 events so far
+  150/503 stocks, 4616 events so far
+  200/503 stocks, 6108 events so far
+  250/503 stocks, 7676 events so far
+  300/503 stocks, 9277 events so far
+  350/503 stocks, 10834 events so far
+  400/503 stocks, 12346 events so far
+  450/503 stocks, 13751 events so far
+  500/503 stocks, 15262 events so far
+15322 earnings reactions for 498 stocks, 2019-01-10 to 2026-10-26
+{2019: 1813, 2020: 1944, 2021: 1925, 2022: 1954, 2023: 1973, 2024: 2006, 2025: 2033, 2026: 1674}
+long after gap up      gap>=2% hold  1d  n= 2217 avg    -8.6bps t=-1.60 hit 47%  years {'2019': 9.0, '2020': -53.0, '2021': 25.0, '2022': 11.0, '2023': -1.0, '2024': -7.0, '2025': -30.0, '2026': -13.0}
+short after gap down   gap>=2% hold  1d  n= 1959 avg    -4.8bps t=-0.78 hit 49%  years {'2019': 19.0, '2020': 15.0, '2021': -2.0, '2022': 10.0, '2023': -13.0, '2024': -27.0, '2025': -9.0, '2026': -21.0}
+long after gap up      gap>=2% hold  5d  n= 2217 avg   -21.1bps t=-2.03 hit 47%  years {'2019': 17.0, '2020': -67.0, '2021': 43.0, '2022': -65.0, '2023': 2.0, '2024': 24.0, '2025': -46.0, '2026': -69.0}
+short after gap down   gap>=2% hold  5d  n= 1959 avg    -9.3bps t=-0.80 hit 52%  years {'2019': 81.0, '2020': -19.0, '2021': -1.0, '2022': -34.0, '2023': -22.0, '2024': -42.0, '2025': 16.0, '2026': -37.0}
+long after gap up      gap>=2% hold 10d  n= 2217 avg     6.1bps t= 0.45 hit 49%  years {'2019': 50.0, '2020': -11.0, '2021': 65.0, '2022': -26.0, '2023': 35.0, '2024': 54.0, '2025': -36.0, '2026': -72.0}
+short after gap down   gap>=2% hold 10d  n= 1959 avg    13.4bps t= 0.88 hit 53%  years {'2019': 109.0, '2020': 24.0, '2021': 27.0, '2022': -61.0, '2023': 48.0, '2024': -44.0, '2025': 53.0, '2026': -30.0}
+long after gap up      gap>=2% hold 20d  n= 2217 avg    55.1bps t= 2.80 hit 49%  years {'2019': 43.0, '2020': 158.0, '2021': 60.0, '2022': 41.0, '2023': 48.0, '2024': 82.0, '2025': -1.0, '2026': 20.0}
+short after gap down   gap>=2% hold 20d  n= 1959 avg    -9.3bps t=-0.44 hit 52%  years {'2019': 104.0, '2020': -113.0, '2021': -66.0, '2022': -88.0, '2023': 62.0, '2024': 10.0, '2025': 5.0, '2026': 11.0}
+long after gap up      gap>=2% hold 40d  n= 2217 avg    39.6bps t= 1.48 hit 48%  years {'2019': 29.0, '2020': 190.0, '2021': 106.0, '2022': -1.0, '2023': 48.0, '2024': 44.0, '2025': -3.0, '2026': -59.0}
+short after gap down   gap>=2% hold 40d  n= 1959 avg     1.2bps t= 0.04 hit 53%  years {'2019': 33.0, '2020': -252.0, '2021': -176.0, '2022': -56.0, '2023': 62.0, '2024': 201.0, '2025': 12.0, '2026': 114.0}
+long after gap up      gap>=4% hold  1d  n= 1197 avg    -5.3bps t=-0.67 hit 47%  years {'2019': 4.0, '2020': -56.0, '2021': 15.0, '2022': 17.0, '2023': -9.0, '2024': -4.0, '2025': -15.0, '2026': 13.0}
+short after gap down   gap>=4% hold  1d  n= 1084 avg     0.4bps t= 0.04 hit 52%  years {'2019': 37.0, '2020': 70.0, '2021': 28.0, '2022': 10.0, '2023': -33.0, '2024': -25.0, '2025': -9.0, '2026': -35.0}
+long after gap up      gap>=4% hold  5d  n= 1197 avg   -24.3bps t=-1.70 hit 47%  years {'2019': 31.0, '2020': -70.0, '2021': 7.0, '2022': -67.0, '2023': -28.0, '2024': 24.0, '2025': -32.0, '2026': -66.0}
+short after gap down   gap>=4% hold  5d  n= 1084 avg    -3.2bps t=-0.19 hit 53%  years {'2019': 125.0, '2020': 58.0, '2021': 26.0, '2022': -35.0, '2023': -44.0, '2024': -26.0, '2025': 21.0, '2026': -110.0}
+long after gap up      gap>=4% hold 10d  n= 1197 avg     3.5bps t= 0.19 hit 48%  years {'2019': 33.0, '2020': -36.0, '2021': 2.0, '2022': -41.0, '2023': 49.0, '2024': 58.0, '2025': -18.0, '2026': -41.0}
+short after gap down   gap>=4% hold 10d  n= 1084 avg    19.4bps t= 0.88 hit 54%  years {'2019': 168.0, '2020': 41.0, '2021': 83.0, '2022': -27.0, '2023': 36.0, '2024': -26.0, '2025': 57.0, '2026': -127.0}
+long after gap up      gap>=4% hold 20d  n= 1197 avg    64.3bps t= 2.36 hit 49%  years {'2019': -7.0, '2020': 118.0, '2021': -120.0, '2022': 22.0, '2023': 118.0, '2024': 117.0, '2025': 28.0, '2026': 130.0}
+short after gap down   gap>=4% hold 20d  n= 1084 avg    15.0bps t= 0.49 hit 54%  years {'2019': 111.0, '2020': -93.0, '2021': 2.0, '2022': -14.0, '2023': 87.0, '2024': 43.0, '2025': 34.0, '2026': -78.0}
+long after gap up      gap>=4% hold 40d  n= 1197 avg    60.8bps t= 1.58 hit 48%  years {'2019': -49.0, '2020': 281.0, '2021': -89.0, '2022': -51.0, '2023': 154.0, '2024': 58.0, '2025': 16.0, '2026': 103.0}
+short after gap down   gap>=4% hold 40d  n= 1084 avg    24.6bps t= 0.61 hit 56%  years {'2019': 39.0, '2020': -309.0, '2021': -104.0, '2022': 5.0, '2023': 115.0, '2024': 237.0, '2025': 27.0, '2026': 9.0}
+long after gap up      gap>=6% hold  1d  n=  662 avg    -0.7bps t=-0.06 hit 48%  years {'2019': 31.0, '2020': -43.0, '2021': 8.0, '2022': -1.0, '2023': -14.0, '2024': 14.0, '2025': -27.0, '2026': 20.0}
+short after gap down   gap>=6% hold  1d  n=  603 avg    11.2bps t= 0.80 hit 53%  years {'2019': 71.0, '2020': 123.0, '2021': 89.0, '2022': -2.0, '2023': -40.0, '2024': -41.0, '2025': 15.0, '2026': -20.0}
+long after gap up      gap>=6% hold  5d  n=  662 avg    -4.7bps t=-0.23 hit 50%  years {'2019': 52.0, '2020': 22.0, '2021': -21.0, '2022': -95.0, '2023': -30.0, '2024': 75.0, '2025': -18.0, '2026': -59.0}
+short after gap down   gap>=6% hold  5d  n=  603 avg    -2.7bps t=-0.10 hit 55%  years {'2019': 187.0, '2020': 29.0, '2021': 123.0, '2022': -86.0, '2023': -48.0, '2024': -81.0, '2025': 57.0, '2026': -100.0}
+long after gap up      gap>=6% hold 10d  n=  662 avg    46.9bps t= 1.68 hit 50%  years {'2019': 108.0, '2020': 32.0, '2021': -26.0, '2022': -69.0, '2023': 111.0, '2024': 117.0, '2025': -8.0, '2026': 27.0}
+short after gap down   gap>=6% hold 10d  n=  603 avg    32.0bps t= 0.99 hit 55%  years {'2019': 268.0, '2020': 65.0, '2021': 172.0, '2022': -57.0, '2023': 8.0, '2024': -27.0, '2025': 72.0, '2026': -121.0}
+long after gap up      gap>=6% hold 20d  n=  662 avg   132.2bps t= 3.17 hit 52%  years {'2019': 120.0, '2020': 161.0, '2021': -64.0, '2022': -86.0, '2023': 243.0, '2024': 192.0, '2025': 20.0, '2026': 278.0}
+short after gap down   gap>=6% hold 20d  n=  603 avg    -1.6bps t=-0.04 hit 54%  years {'2019': 148.0, '2020': -118.0, '2021': 113.0, '2022': -88.0, '2023': -20.0, '2024': 31.0, '2025': 52.0, '2026': -140.0}
+long after gap up      gap>=6% hold 40d  n=  662 avg   145.3bps t= 2.52 hit 51%  years {'2019': 67.0, '2020': 397.0, '2021': -31.0, '2022': -237.0, '2023': 326.0, '2024': 120.0, '2025': 126.0, '2026': 233.0}
+short after gap down   gap>=6% hold 40d  n=  603 avg    -3.9bps t=-0.07 hit 53%  years {'2019': 13.0, '2020': -268.0, '2021': 57.0, '2022': -99.0, '2023': -81.0, '2024': 217.0, '2025': 26.0, '2026': -83.0}
