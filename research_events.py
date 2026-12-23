@@ -29,7 +29,7 @@ import requests
 import alpaca_data as ad
 import sp500_picker as sp
 
-UA = {"User-Agent": "paper-trader research cmags0511@users.noreply.github.com"}
+UA = {"User-Agent": "Mozilla/5.0 (paper-trader research project) research@example.com", "Accept-Encoding": "gzip, deflate"}
 START = "2018-12-01"
 COST = 0.0005
 HOLDS = (1, 5, 10, 20, 40)
@@ -39,6 +39,8 @@ GAPS = (0.02, 0.04, 0.06)
 def sec_get(url):
     for attempt in range(4):
         r = requests.get(url, headers=UA, timeout=30)
+        if r.status_code != 200 and attempt == 0:
+            print("SEC status", r.status_code, url[:70], r.text[:120].replace("\n", " "), flush=True)
         if r.status_code == 200:
             time.sleep(0.12)
             return r.json()
