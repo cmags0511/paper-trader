@@ -1,0 +1,18 @@
+smoke test AAPL 5-minute bars: {'AAPL': (425, 5)}
+                                 Open        High  ...       Close    Volume
+t                                                  ...                      
+2026-12-23 12:10:00-05:00  341.859985  341.904999  ...  341.763794  124209.0
+2026-12-23 12:15:00-05:00  341.779999  341.880005  ...  341.650696   90634.0
+2026-12-23 12:20:00-05:00  341.649994  341.850006  ...  341.779999   94363.0
+
+[3 rows x 5 columns]
+daily bars for 503 stocks
+universe: 200 stocks, e.g. ['NVDA', 'MU', 'AAPL', 'AMD', 'TSLA', 'MSFT', 'META', 'SNDK']
+  10/200 stocks done, 11467 candidate sessions, 1065s
+  20/200 stocks done, 23409 candidate sessions, 1824s
+  30/200 stocks done, 35178 candidate sessions, 2291s
+  40/200 stocks done, 47521 candidate sessions, 2842s
+  50/200 stocks done, 59826 candidate sessions, 3753s
+  60/200 stocks done, 71953 candidate sessions, 4219s
+  70/200 stocks done, 84252 candidate sessions, 4738s
+  80/200 stocks done, 94661 candidate sessions, 5240s
