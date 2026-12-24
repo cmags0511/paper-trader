@@ -2,3 +2,4 @@ btc: 2026-12-23 account $9,975.06, 1 coins, 1 trades
 sol: 2026-12-23 account $9,975.06, 1 coins, 1 trades
 hold10: 2026-12-23 account $9,975.06, 10 coins, 10 trades
 trend: 2026-12-23 account $10,000.00, 0 coins, 0 trades
+btc200: 2026-12-23 account $10,000.00, 0 coins, 0 trades
