@@ -1,9 +1,11 @@
 """
-Crypto paper bots (FAKE money, no exchange). Five portfolios start with $10,000 each:
+Crypto paper bots (FAKE money, no exchange). Seven portfolios start with $10,000 each:
 
   btc     buy Bitcoin once and hold
   sol     buy Solana once and hold
   hold10  buy 10 big coins equally once and hold
+  breakout  buys a coin when it makes a 20-day high, sells on a 10-day low (10% each, 10 coins)
+  top1    puts everything in whichever of the 10 coins gained the most over 30 days (high risk)
   btc200  hold Bitcoin only while it is above its 200-day average, otherwise cash
   trend   each day, own a coin only while its price is above its own 50-day average
           (10% of the account per coin, the rest stays in cash). Sells when it falls below.
@@ -24,7 +26,7 @@ import pandas as pd
 import requests
 
 COINS = ["BTC", "ETH", "SOL", "XRP", "DOGE", "AVAX", "LINK", "LTC", "DOT", "BCH"]
-NAMES = ["btc", "sol", "hold10", "trend", "btc200"]
+NAMES = ["btc", "sol", "hold10", "trend", "btc200", "breakout", "top1"]
 COST = 0.0025
 MA = 50
 URL = "https://data.alpaca.markets/v1beta3/crypto/us/bars"
@@ -115,6 +117,22 @@ def step(name, s, day, df, i):
                 buy(s, day, c, equity_of(s) / len(COINS), f"price {row[c]:,.2f} moved above its {MA}-day average {ma[c]:,.2f}")
             elif not above and c in s["shares"]:
                 sell(s, day, c, f"price {row[c]:,.2f} fell below its {MA}-day average {ma[c]:,.2f}")
+    elif name == "breakout" and i >= 21:
+        for c in COINS:
+            if c not in s["prices"] or c not in df.columns:
+                continue
+            hi, lo = df[c].iloc[i - 20:i].max(), df[c].iloc[i - 10:i].min()
+            if row[c] > hi and c not in s["shares"]:
+                buy(s, day, c, equity_of(s) / len(COINS), f"price {row[c]:,.2f} broke above its 20-day high {hi:,.2f}")
+            elif row[c] < lo and c in s["shares"]:
+                sell(s, day, c, f"price {row[c]:,.2f} fell below its 10-day low {lo:,.2f}")
+    elif name == "top1" and i >= 30:
+        gain = (df[COINS].iloc[i] / df[COINS].iloc[i - 30] - 1).dropna()
+        best = gain.idxmax()
+        if list(s["shares"]) != [best]:
+            for c in list(s["shares"]):
+                sell(s, day, c, f"{best} became the biggest 30-day winner ({gain[best] * 100:+.0f}%)")
+            buy(s, day, best, s["cash"], f"biggest 30-day winner of the 10 coins ({gain[best] * 100:+.0f}%); everything goes in this one coin")
     elif name == "btc200" and i >= 200:
         ma = df["BTC"].iloc[i - 199:i + 1].mean()
         if row["BTC"] > ma and "BTC" not in s["shares"]:

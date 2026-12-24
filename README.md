@@ -104,4 +104,6 @@ If a daily run happens before the market closes, the bots use the previous day's
 
 ## Crypto tab (fake money)
 
-`crypto_bot.py` runs five fake-money crypto portfolios on Alpaca daily prices (10 big coins): hold Bitcoin, hold Solana, hold 10 coins equally, and a trend follower that owns a coin only while its price is above its 50-day average. 0.25% cost per trade. They started Dec 23, 2026. Past-price results are in `research_crypto.py`: trend rules on all 10 coins did worse than holding them, but Bitcoin held only above its 200-day average beat holding Bitcoin with a smaller drop (one asset, one cycle, so treat it as a test). That rule is the fifth portfolio.
+`crypto_bot.py` runs seven fake-money crypto portfolios on Alpaca daily prices (10 big coins): hold Bitcoin, hold Solana, hold 10 coins equally, and a trend follower that owns a coin only while its price is above its 50-day average. 0.25% cost per trade. They started Dec 23, 2026. Past-price results are in `research_crypto.py`: trend rules on all 10 coins did worse than holding them, but Bitcoin held only above its 200-day average beat holding Bitcoin with a smaller drop (one asset, one cycle, so treat it as a test). That rule is the fifth portfolio.
+
+Higher-risk past-price tests (`research_crypto2.py`): a breakout rule on 10 coins (about +32%/yr, worst drop 40%) was the best; leverage lost money; all-in on the 30-day winner made about +49%/yr but with a 96% worst drop. The breakout and all-in portfolios were added as live fake-money tests.
