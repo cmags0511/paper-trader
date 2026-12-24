@@ -107,11 +107,11 @@ footer { color: var(--muted); font-size: 12px; }
   </div>
 
   <section id="crypto" class="stack" hidden>
-    <p class="notice">Crypto is much riskier than stocks: coins can lose most of their value, and many small coins are scams. These four portfolios use fake money and only the biggest coins (Bitcoin, Ethereum, Solana and 7 others). Each trade costs 0.25%. They started Dec 23, 2026, so results will take months to mean anything.</p>
+    <p class="notice">Crypto is much riskier than stocks: coins can lose most of their value, and many small coins are scams. These five portfolios use fake money and only the biggest coins (Bitcoin, Ethereum, Solana and 7 others). Each trade costs 0.25%. They started Dec 23, 2026, so results will take months to mean anything.</p>
     <div class="cards" id="cryCards"><p class="empty">Loading portfolios…</p></div>
     <div class="card">
       <h2>Portfolio value since the first day</h2>
-      <div class="legend"><span><i class="dot c1"></i>Hold Bitcoin</span><span><i class="dot c2"></i>Hold Solana</span><span><i class="dot c3"></i>Hold 10 coins</span><span><i class="dot c4"></i>Trend follower</span></div>
+      <div class="legend"><span><i class="dot c1"></i>Hold Bitcoin</span><span><i class="dot c2"></i>Hold Solana</span><span><i class="dot c3"></i>Hold 10 coins</span><span><i class="dot c4"></i>Trend follower</span><span><i class="dot c5"></i>Bitcoin trend (200-day)</span></div>
       <div class="chart" id="cryChart"></div>
       <p class="note" id="cryNote"></p>
     </div>
@@ -339,11 +339,11 @@ footer { color: var(--muted); font-size: 12px; }
 
 
   /* ---------- CRYPTO tab ---------- */
-  var CK = ['btc', 'sol', 'hold10', 'trend'];
-  var CNAMES = { btc: 'Hold Bitcoin', sol: 'Hold Solana', hold10: 'Hold 10 coins', trend: 'Trend follower' };
-  var CRULES = { btc: 'Bought Bitcoin once with all the money and never sells.', sol: 'Bought Solana once with all the money and never sells.', hold10: 'Bought 10 big coins equally (Bitcoin, Ethereum, Solana, XRP, Dogecoin, Avalanche, Chainlink, Litecoin, Polkadot, Bitcoin Cash) and never sells.', trend: 'Owns a coin only while its price is above its own 50-day average, and sells it when the price falls below. Puts 10% of the account in each coin that qualifies. Not tested on past prices yet.' };
-  var CCLS = { btc: 'c1', sol: 'c2', hold10: 'c3', trend: 'c4' };
-  var CVAR = { btc: 'var(--s1)', sol: 'var(--s2)', hold10: 'var(--s3)', trend: 'var(--s4)' };
+  var CK = ['btc', 'sol', 'hold10', 'trend', 'btc200'];
+  var CNAMES = { btc: 'Hold Bitcoin', sol: 'Hold Solana', hold10: 'Hold 10 coins', trend: 'Trend follower', btc200: 'Bitcoin trend (200-day)' };
+  var CRULES = { btc: 'Bought Bitcoin once with all the money and never sells.', sol: 'Bought Solana once with all the money and never sells.', hold10: 'Bought 10 big coins equally (Bitcoin, Ethereum, Solana, XRP, Dogecoin, Avalanche, Chainlink, Litecoin, Polkadot, Bitcoin Cash) and never sells.', trend: 'Owns a coin only while its price is above its own 50-day average, and sells it when the price falls below. Puts 10% of the account in each coin that qualifies. Past prices (2021 on) showed this rule did worse than holding the 10 coins, with a smaller drop.', btc200: 'Holds Bitcoin only while its price is above its 200-day average, otherwise sits in cash. In past prices (2021 on) it beat just holding Bitcoin with a smaller worst drop, but that is one asset and one boom-and-crash cycle, so it is a test, not a proof.' };
+  var CCLS = { btc: 'c1', sol: 'c2', hold10: 'c3', trend: 'c4', btc200: 'c5' };
+  var CVAR = { btc: 'var(--s1)', sol: 'var(--s2)', hold10: 'var(--s3)', trend: 'var(--s4)', btc200: 'var(--s5)' };
   state.cry = {};
   function renderCrypto() {
     var docs = CK.map(function (k) { return state.cry[k]; });

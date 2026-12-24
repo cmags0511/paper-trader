@@ -1,9 +1,10 @@
 """
-Crypto paper bots (FAKE money, no exchange). Four portfolios start with $10,000 each:
+Crypto paper bots (FAKE money, no exchange). Five portfolios start with $10,000 each:
 
   btc     buy Bitcoin once and hold
   sol     buy Solana once and hold
   hold10  buy 10 big coins equally once and hold
+  btc200  hold Bitcoin only while it is above its 200-day average, otherwise cash
   trend   each day, own a coin only while its price is above its own 50-day average
           (10% of the account per coin, the rest stays in cash). Sells when it falls below.
 
@@ -23,13 +24,13 @@ import pandas as pd
 import requests
 
 COINS = ["BTC", "ETH", "SOL", "XRP", "DOGE", "AVAX", "LINK", "LTC", "DOT", "BCH"]
-NAMES = ["btc", "sol", "hold10", "trend"]
+NAMES = ["btc", "sol", "hold10", "trend", "btc200"]
 COST = 0.0025
 MA = 50
 URL = "https://data.alpaca.markets/v1beta3/crypto/us/bars"
 
 
-def fetch(days=170):
+def fetch(days=270):
     headers = {}
     if os.environ.get("APCA_API_KEY_ID") and os.environ.get("APCA_API_SECRET_KEY"):
         headers = {"APCA-API-KEY-ID": os.environ["APCA_API_KEY_ID"], "APCA-API-SECRET-KEY": os.environ["APCA_API_SECRET_KEY"]}
@@ -62,8 +63,8 @@ def fetch(days=170):
 
 def demo_prices():
     rng = np.random.default_rng(1)
-    idx = [(datetime(2026, 8, 1) + timedelta(days=i)).strftime("%Y-%m-%d") for i in range(150)]
-    return pd.DataFrame({c: 100 * np.exp(np.cumsum(rng.normal(0.001, 0.04, 150))) for c in COINS}, index=idx)
+    idx = [(datetime(2026, 8, 1) + timedelta(days=i)).strftime("%Y-%m-%d") for i in range(260)]
+    return pd.DataFrame({c: 100 * np.exp(np.cumsum(rng.normal(0.001, 0.04, 260))) for c in COINS}, index=idx)
 
 
 def equity_of(s):
@@ -114,6 +115,12 @@ def step(name, s, day, df, i):
                 buy(s, day, c, equity_of(s) / len(COINS), f"price {row[c]:,.2f} moved above its {MA}-day average {ma[c]:,.2f}")
             elif not above and c in s["shares"]:
                 sell(s, day, c, f"price {row[c]:,.2f} fell below its {MA}-day average {ma[c]:,.2f}")
+    elif name == "btc200" and i >= 200:
+        ma = df["BTC"].iloc[i - 199:i + 1].mean()
+        if row["BTC"] > ma and "BTC" not in s["shares"]:
+            buy(s, day, "BTC", s["cash"], f"Bitcoin {row['BTC']:,.0f} moved above its 200-day average {ma:,.0f}")
+        elif row["BTC"] <= ma and "BTC" in s["shares"]:
+            sell(s, day, "BTC", f"Bitcoin {row['BTC']:,.0f} fell below its 200-day average {ma:,.0f}")
     s["equity"].append([day, round(equity_of(s), 2)])
     s["last_date"] = day
 
@@ -124,8 +131,8 @@ def main():
     ap.add_argument("--demo", action="store_true")
     a = ap.parse_args()
     df = demo_prices() if a.demo else fetch()
-    if len(df) < MA + 1:
-        raise SystemExit(f"Only {len(df)} days of prices; need {MA + 1}.")
+    if len(df) < 201:
+        raise SystemExit(f"Only {len(df)} days of prices; need 201.")
     for name in NAMES:
         path = f"/tmp/state_crypto_{name}.json" if a.demo else f"state_crypto_{name}.json"
         s = json.load(open(path)) if os.path.exists(path) else \
