@@ -1,0 +1,116 @@
+{
+ "cash": 0.020693356814035724,
+ "shares": {
+  "BTC": 0.02122,
+  "ETH": 0.65436,
+  "SOL": 16.859692,
+  "XRP": 1288.664518,
+  "DOGE": 20051.182649,
+  "AVAX": 170.688952,
+  "LINK": 129.452957,
+  "LTC": 23.611571,
+  "DOT": 1784.447647,
+  "BCH": 5.459057
+ },
+ "last_date": "2026-12-23",
+ "trades": [
+  {
+   "date": "2026-12-23",
+   "side": "BUY",
+   "ticker": "BTC",
+   "shares": 0.02122,
+   "price": 47006.8575,
+   "why": "initial purchase; never sells"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "BUY",
+   "ticker": "ETH",
+   "shares": 0.65436,
+   "price": 1524.4,
+   "why": "initial purchase; never sells"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "BUY",
+   "ticker": "SOL",
+   "shares": 16.859692,
+   "price": 59.1651,
+   "why": "initial purchase; never sells"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "BUY",
+   "ticker": "XRP",
+   "shares": 1288.664518,
+   "price": 0.7741,
+   "why": "initial purchase; never sells"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "BUY",
+   "ticker": "DOGE",
+   "shares": 20051.182649,
+   "price": 0.0497,
+   "why": "initial purchase; never sells"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "BUY",
+   "ticker": "AVAX",
+   "shares": 170.688952,
+   "price": 5.844,
+   "why": "initial purchase; never sells"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "BUY",
+   "ticker": "LINK",
+   "shares": 129.452957,
+   "price": 7.7055,
+   "why": "initial purchase; never sells"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "BUY",
+   "ticker": "LTC",
+   "shares": 23.611571,
+   "price": 42.2465,
+   "why": "initial purchase; never sells"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "BUY",
+   "ticker": "DOT",
+   "shares": 1784.447647,
+   "price": 0.559,
+   "why": "initial purchase; never sells"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "BUY",
+   "ticker": "BCH",
+   "shares": 5.459057,
+   "price": 182.725,
+   "why": "initial purchase; never sells"
+  }
+ ],
+ "equity": [
+  [
+   "2026-12-23",
+   9975.06
+  ]
+ ],
+ "prices": {
+  "BTC": 47006.8575,
+  "ETH": 1524.4,
+  "SOL": 59.16515,
+  "XRP": 0.774062,
+  "DOGE": 0.049748,
+  "AVAX": 5.844,
+  "LINK": 7.70555,
+  "LTC": 42.2465,
+  "DOT": 0.559,
+  "BCH": 182.725
+ }
+}
