@@ -1,0 +1,18 @@
+all-in on the top 1 coin by 7-day gain     total    -90%  /yr  -31.9%  worst drop  -99%  halves   339% /   -98%  {'2021': 310, '2022': -82, '2023': 484, '2024': -31, '2025': -73, '2026': -87}
+all-in top 1 by 7-day gain, cash if not rising total    -83%  /yr  -25.6%  worst drop  -99%  halves   420% /   -97%  {'2021': 396, '2022': -80, '2023': 399, '2024': -32, '2025': -81, '2026': -74}
+top 3 by 7-day gain, rising only           total    -43%  /yr   -9.0%  worst drop  -91%  halves   228% /   -83%  {'2021': 207, '2022': -61, '2023': 158, '2024': -6, '2025': -65, '2026': -44}
+all-in on the top 1 coin by 14-day gain    total     10%  /yr    1.6%  worst drop  -95%  halves   208% /   -64%  {'2021': 182, '2022': -73, '2023': 270, '2024': 226, '2025': -39, '2026': -80}
+all-in top 1 by 14-day gain, cash if not rising total     -1%  /yr   -0.2%  worst drop  -95%  halves   174% /   -64%  {'2021': 311, '2022': -83, '2023': 257, '2024': 278, '2025': -69, '2026': -66}
+top 3 by 14-day gain, rising only          total    -28%  /yr   -5.3%  worst drop  -86%  halves    86% /   -61%  {'2021': 213, '2022': -71, '2023': 88, '2024': 54, '2025': -54, '2026': -41}
+all-in on the top 1 coin by 30-day gain    total    968%  /yr   48.6%  worst drop  -96%  halves   763% /    24%  {'2021': 1095, '2022': -84, '2023': 311, '2024': 2365, '2025': -52, '2026': -88}
+all-in top 1 by 30-day gain, cash if not rising total    357%  /yr   28.9%  worst drop  -91%  halves  1021% /   -59%  {'2021': 1196, '2022': -77, '2023': 236, '2024': 226, '2025': -59, '2026': -66}
+top 3 by 30-day gain, rising only          total    250%  /yr   23.3%  worst drop  -78%  halves   794% /   -61%  {'2021': 778, '2022': -62, '2023': 153, '2024': 24, '2025': -38, '2026': -46}
+breakout: 20-day high in, 10-day low out (10 coins, 10% each) total    425%  /yr   32.0%  worst drop  -40%  halves   145% /   114%  {'2021': 104, '2022': -19, '2023': 44, '2024': 162, '2025': -5, '2026': -12}
+breakout, fully invested in the coins that qualify total     60%  /yr    8.1%  worst drop  -83%  halves    77% /   -10%  {'2021': 82, '2022': -52, '2023': 94, '2024': 176, '2025': -63, '2026': -7}
+Bitcoin above 50-day avg, 1x leverage      total    133%  /yr   15.2%  worst drop  -60%  halves    26% /    85%  {'2021': 12, '2022': -53, '2023': 132, '2024': 70, '2025': 1, '2026': 11}
+Bitcoin above 50-day avg, 2x leverage      total     88%  /yr   11.1%  worst drop  -86%  halves   -11% /   110%  {'2021': -4, '2022': -80, '2023': 337, '2024': 123, '2025': -9, '2026': 10}
+Bitcoin above 50-day avg, 3x leverage      total    -29%  /yr   -5.6%  worst drop  -96%  halves   -60% /    77%  {'2021': -33, '2022': -92, '2023': 628, '2024': 144, '2025': -23, '2026': 2}
+Bitcoin above 200-day avg, 1x leverage     total     89%  /yr   11.2%  worst drop  -37%  halves    31% /    44%  {'2021': -34, '2022': 0, '2023': 93, '2024': 79, '2025': -19, '2026': 2}
+Bitcoin above 200-day avg, 2x leverage     total     31%  /yr    4.6%  worst drop  -64%  halves    12% /    17%  {'2021': -63, '2022': 0, '2023': 188, '2024': 134, '2025': -46, '2026': -1}
+Bitcoin above 200-day avg, 3x leverage     total    -54%  /yr  -12.3%  worst drop  -84%  halves   -30% /   -35%  {'2021': -82, '2022': 0, '2023': 265, '2024': 146, '2025': -68, '2026': -8}
+hold Bitcoin 2x leverage (no stop)         total    -82%  /yr  -25.0%  worst drop  -98%  halves   -57% /   -59%  {'2021': 14, '2022': -93, '2023': 385, '2024': 231, '2025': -34, '2026': -80}

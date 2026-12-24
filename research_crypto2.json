@@ -1,0 +1,272 @@
+{
+ "all-in on the top 1 coin by 7-day gain": {
+  "total_pct": -90,
+  "per_year_pct": -31.9,
+  "worst_drop_pct": -99,
+  "first_half_pct": 339,
+  "second_half_pct": -98,
+  "by_year_pct": {
+   "2021": 310,
+   "2022": -82,
+   "2023": 484,
+   "2024": -31,
+   "2025": -73,
+   "2026": -87
+  }
+ },
+ "all-in top 1 by 7-day gain, cash if not rising": {
+  "total_pct": -83,
+  "per_year_pct": -25.6,
+  "worst_drop_pct": -99,
+  "first_half_pct": 420,
+  "second_half_pct": -97,
+  "by_year_pct": {
+   "2021": 396,
+   "2022": -80,
+   "2023": 399,
+   "2024": -32,
+   "2025": -81,
+   "2026": -74
+  }
+ },
+ "top 3 by 7-day gain, rising only": {
+  "total_pct": -43,
+  "per_year_pct": -9.0,
+  "worst_drop_pct": -91,
+  "first_half_pct": 228,
+  "second_half_pct": -83,
+  "by_year_pct": {
+   "2021": 207,
+   "2022": -61,
+   "2023": 158,
+   "2024": -6,
+   "2025": -65,
+   "2026": -44
+  }
+ },
+ "all-in on the top 1 coin by 14-day gain": {
+  "total_pct": 10,
+  "per_year_pct": 1.6,
+  "worst_drop_pct": -95,
+  "first_half_pct": 208,
+  "second_half_pct": -64,
+  "by_year_pct": {
+   "2021": 182,
+   "2022": -73,
+   "2023": 270,
+   "2024": 226,
+   "2025": -39,
+   "2026": -80
+  }
+ },
+ "all-in top 1 by 14-day gain, cash if not rising": {
+  "total_pct": -1,
+  "per_year_pct": -0.2,
+  "worst_drop_pct": -95,
+  "first_half_pct": 174,
+  "second_half_pct": -64,
+  "by_year_pct": {
+   "2021": 311,
+   "2022": -83,
+   "2023": 257,
+   "2024": 278,
+   "2025": -69,
+   "2026": -66
+  }
+ },
+ "top 3 by 14-day gain, rising only": {
+  "total_pct": -28,
+  "per_year_pct": -5.3,
+  "worst_drop_pct": -86,
+  "first_half_pct": 86,
+  "second_half_pct": -61,
+  "by_year_pct": {
+   "2021": 213,
+   "2022": -71,
+   "2023": 88,
+   "2024": 54,
+   "2025": -54,
+   "2026": -41
+  }
+ },
+ "all-in on the top 1 coin by 30-day gain": {
+  "total_pct": 968,
+  "per_year_pct": 48.6,
+  "worst_drop_pct": -96,
+  "first_half_pct": 763,
+  "second_half_pct": 24,
+  "by_year_pct": {
+   "2021": 1095,
+   "2022": -84,
+   "2023": 311,
+   "2024": 2365,
+   "2025": -52,
+   "2026": -88
+  }
+ },
+ "all-in top 1 by 30-day gain, cash if not rising": {
+  "total_pct": 357,
+  "per_year_pct": 28.9,
+  "worst_drop_pct": -91,
+  "first_half_pct": 1021,
+  "second_half_pct": -59,
+  "by_year_pct": {
+   "2021": 1196,
+   "2022": -77,
+   "2023": 236,
+   "2024": 226,
+   "2025": -59,
+   "2026": -66
+  }
+ },
+ "top 3 by 30-day gain, rising only": {
+  "total_pct": 250,
+  "per_year_pct": 23.3,
+  "worst_drop_pct": -78,
+  "first_half_pct": 794,
+  "second_half_pct": -61,
+  "by_year_pct": {
+   "2021": 778,
+   "2022": -62,
+   "2023": 153,
+   "2024": 24,
+   "2025": -38,
+   "2026": -46
+  }
+ },
+ "breakout: 20-day high in, 10-day low out (10 coins, 10% each)": {
+  "total_pct": 425,
+  "per_year_pct": 32.0,
+  "worst_drop_pct": -40,
+  "first_half_pct": 145,
+  "second_half_pct": 114,
+  "by_year_pct": {
+   "2021": 104,
+   "2022": -19,
+   "2023": 44,
+   "2024": 162,
+   "2025": -5,
+   "2026": -12
+  }
+ },
+ "breakout, fully invested in the coins that qualify": {
+  "total_pct": 60,
+  "per_year_pct": 8.1,
+  "worst_drop_pct": -83,
+  "first_half_pct": 77,
+  "second_half_pct": -10,
+  "by_year_pct": {
+   "2021": 82,
+   "2022": -52,
+   "2023": 94,
+   "2024": 176,
+   "2025": -63,
+   "2026": -7
+  }
+ },
+ "Bitcoin above 50-day avg, 1x leverage": {
+  "total_pct": 133,
+  "per_year_pct": 15.2,
+  "worst_drop_pct": -60,
+  "first_half_pct": 26,
+  "second_half_pct": 85,
+  "by_year_pct": {
+   "2021": 12,
+   "2022": -53,
+   "2023": 132,
+   "2024": 70,
+   "2025": 1,
+   "2026": 11
+  }
+ },
+ "Bitcoin above 50-day avg, 2x leverage": {
+  "total_pct": 88,
+  "per_year_pct": 11.1,
+  "worst_drop_pct": -86,
+  "first_half_pct": -11,
+  "second_half_pct": 110,
+  "by_year_pct": {
+   "2021": -4,
+   "2022": -80,
+   "2023": 337,
+   "2024": 123,
+   "2025": -9,
+   "2026": 10
+  }
+ },
+ "Bitcoin above 50-day avg, 3x leverage": {
+  "total_pct": -29,
+  "per_year_pct": -5.6,
+  "worst_drop_pct": -96,
+  "first_half_pct": -60,
+  "second_half_pct": 77,
+  "by_year_pct": {
+   "2021": -33,
+   "2022": -92,
+   "2023": 628,
+   "2024": 144,
+   "2025": -23,
+   "2026": 2
+  }
+ },
+ "Bitcoin above 200-day avg, 1x leverage": {
+  "total_pct": 89,
+  "per_year_pct": 11.2,
+  "worst_drop_pct": -37,
+  "first_half_pct": 31,
+  "second_half_pct": 44,
+  "by_year_pct": {
+   "2021": -34,
+   "2022": 0,
+   "2023": 93,
+   "2024": 79,
+   "2025": -19,
+   "2026": 2
+  }
+ },
+ "Bitcoin above 200-day avg, 2x leverage": {
+  "total_pct": 31,
+  "per_year_pct": 4.6,
+  "worst_drop_pct": -64,
+  "first_half_pct": 12,
+  "second_half_pct": 17,
+  "by_year_pct": {
+   "2021": -63,
+   "2022": 0,
+   "2023": 188,
+   "2024": 134,
+   "2025": -46,
+   "2026": -1
+  }
+ },
+ "Bitcoin above 200-day avg, 3x leverage": {
+  "total_pct": -54,
+  "per_year_pct": -12.3,
+  "worst_drop_pct": -84,
+  "first_half_pct": -30,
+  "second_half_pct": -35,
+  "by_year_pct": {
+   "2021": -82,
+   "2022": 0,
+   "2023": 265,
+   "2024": 146,
+   "2025": -68,
+   "2026": -8
+  }
+ },
+ "hold Bitcoin 2x leverage (no stop)": {
+  "total_pct": -82,
+  "per_year_pct": -25.0,
+  "worst_drop_pct": -98,
+  "first_half_pct": -57,
+  "second_half_pct": -59,
+  "by_year_pct": {
+   "2021": 14,
+   "2022": -93,
+   "2023": 385,
+   "2024": 231,
+   "2025": -34,
+   "2026": -80
+  }
+ }
+}
