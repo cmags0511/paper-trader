@@ -101,3 +101,7 @@ If a daily run happens before the market closes, the bots use the previous day's
 ## Earnings-jump portfolio (fake money)
 
 `earnings_bot.py` buys an S&P 500 stock that jumps 6% or more at the open on its earnings report and closes up that day, holds it 20 trading days, then sells. 5% of the account per position, up to 20 at once, 0.05% cost each way. Earnings times come from SEC EDGAR; prices from Alpaca. Past-price tests (`research_events.py`) showed a small edge, but many variations were tried, so this live run is the real test. It starts empty and only trades new jumps from Dec 22, 2026 on.
+
+## Crypto tab (fake money)
+
+`crypto_bot.py` runs four fake-money crypto portfolios on Alpaca daily prices (10 big coins): hold Bitcoin, hold Solana, hold 10 coins equally, and a trend follower that owns a coin only while its price is above its 50-day average. 0.25% cost per trade. They started Dec 24, 2026. The trend rule has not been tested on past prices yet.

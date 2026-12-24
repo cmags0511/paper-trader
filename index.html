@@ -95,11 +95,31 @@ footer { color: var(--muted); font-size: 12px; }
   <header>
     <div>
       <h1>Paper Trader</h1>
-      <p class="sub">Six practice portfolios with fake money, each using different rules.</p>
+      <p class="sub">Practice portfolios with fake money, each using different rules.</p>
     </div>
     <div class="asof" id="asof"></div>
   </header>
   <p class="notice">Practice only. These portfolios use fake money and are not connected to any broker.</p>
+
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tabStocks" aria-selected="true">Stocks</button>
+    <button class="tab" role="tab" id="tabCrypto" aria-selected="false">Crypto</button>
+  </div>
+
+  <section id="crypto" class="stack" hidden>
+    <p class="notice">Crypto is much riskier than stocks: coins can lose most of their value, and many small coins are scams. These four portfolios use fake money and only the biggest coins (Bitcoin, Ethereum, Solana and 7 others). Each trade costs 0.25%. They started Dec 24, 2026, so results will take months to mean anything.</p>
+    <div class="cards" id="cryCards"><p class="empty">Loading portfolios…</p></div>
+    <div class="card">
+      <h2>Portfolio value since the first day</h2>
+      <div class="legend"><span><i class="dot c1"></i>Hold Bitcoin</span><span><i class="dot c2"></i>Hold Solana</span><span><i class="dot c3"></i>Hold 10 coins</span><span><i class="dot c4"></i>Trend follower</span></div>
+      <div class="chart" id="cryChart"></div>
+      <p class="note" id="cryNote"></p>
+    </div>
+    <div class="card">
+      <h2>Recent crypto trades</h2>
+      <div class="scroll" id="cryTrades"></div>
+    </div>
+  </section>
 
   <section id="live" class="stack" aria-labelledby="t-live">
     <div class="cards" id="liveCards"><p class="empty">Loading portfolios…</p></div>
@@ -315,7 +335,70 @@ footer { color: var(--muted); font-size: 12px; }
     if (b && b.getAttribute('data-tip')) { var r = b.getBoundingClientRect(); showTip(b.getAttribute('data-tip'), ev.clientX, r.top); }
     else if (!(ev.target.closest && ev.target.closest('.chart'))) hideTip();
   });
-  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { drawLiveChart(); }, 120); });
+  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { drawLiveChart(); drawCryptoChart(); }, 120); });
+
+
+  /* ---------- CRYPTO tab ---------- */
+  var CK = ['btc', 'sol', 'hold10', 'trend'];
+  var CNAMES = { btc: 'Hold Bitcoin', sol: 'Hold Solana', hold10: 'Hold 10 coins', trend: 'Trend follower' };
+  var CRULES = { btc: 'Bought Bitcoin once with all the money and never sells.', sol: 'Bought Solana once with all the money and never sells.', hold10: 'Bought 10 big coins equally (Bitcoin, Ethereum, Solana, XRP, Dogecoin, Avalanche, Chainlink, Litecoin, Polkadot, Bitcoin Cash) and never sells.', trend: 'Owns a coin only while its price is above its own 50-day average, and sells it when the price falls below. Puts 10% of the account in each coin that qualifies. Not tested on past prices yet.' };
+  var CCLS = { btc: 'c1', sol: 'c2', hold10: 'c3', trend: 'c4' };
+  var CVAR = { btc: 'var(--s1)', sol: 'var(--s2)', hold10: 'var(--s3)', trend: 'var(--s4)' };
+  state.cry = {};
+  function renderCrypto() {
+    var docs = CK.map(function (k) { return state.cry[k]; });
+    if (docs.some(function (d) { return !d; })) return;
+    $('cryCards').innerHTML = CK.map(function (k, i) {
+      var d = docs[i], v = liveValue(d), ch = v - d.startCash, cp = ch / d.startCash * 100;
+      var cls = Math.abs(ch) < 0.005 ? 'flat' : ch > 0 ? 'up' : 'down', arrow = cls === 'up' ? '▲ ' : cls === 'down' ? '▼ ' : '';
+      var invested = v ? (1 - d.cash / v) * 100 : 0;
+      var own = d.holdings.map(function (h) { return h.t; }).join(', ') || 'nothing (all cash)';
+      return '<div class="card"><div class="card-head"><i class="dot ' + CCLS[k] + '"></i><span class="name">' + CNAMES[k] + '</span></div>' +
+        '<p class="rule">' + CRULES[k] + '</p><div class="big">' + money(v, 2) + '</div>' +
+        '<div class="delta ' + cls + '">' + arrow + (ch >= 0 ? '+' : '−') + money(Math.abs(ch), 2) + ' (' + pct(cp, 2) + ') since the start</div>' +
+        '<dl class="facts"><div class="fact"><dt>Invested</dt><dd>' + invested.toFixed(0) + '%</dd></div>' +
+        '<div class="fact"><dt>Owns</dt><dd>' + esc(own) + '</dd></div>' +
+        '<div class="fact"><dt>Days tracked</dt><dd>' + d.equity.length + '</dd></div>' +
+        '<div class="fact"><dt>Trades so far</dt><dd>' + d.tradeCount + '</dd></div></dl></div>';
+    }).join('');
+    drawCryptoChart();
+    var rows = [];
+    CK.forEach(function (k, i) { docs[i].trades.forEach(function (t) { rows.push({ k: k, t: t }); }); });
+    rows.sort(function (a, b) { return a.t.date < b.t.date ? 1 : a.t.date > b.t.date ? -1 : (a.t.ticker < b.t.ticker ? -1 : 1); });
+    $('cryTrades').innerHTML = !rows.length ? '<p class="empty">No trades yet.</p>' :
+      '<table><thead><tr><th>Date</th><th>Portfolio</th><th>Action</th><th>Coin</th><th class="r">Amount</th><th class="r">Price</th><th>Why</th></tr></thead><tbody>' +
+      rows.slice(0, 40).map(function (r) {
+        return '<tr><td>' + esc(r.t.date) + '</td><td><i class="sw ' + CCLS[r.k] + '"></i>' + CNAMES[r.k] + '</td><td>' + (r.t.side === 'BUY' ? 'Bought' : 'Sold') + '</td><td>' + esc(r.t.ticker) + '</td><td class="r">' + esc(r.t.shares) + '</td><td class="r">' + money(+r.t.price, 2) + '</td><td>' + esc(r.t.why || '') + '</td></tr>';
+      }).join('') + '</tbody></table>';
+  }
+  function drawCryptoChart() {
+    var docs = CK.map(function (k) { return state.cry[k]; });
+    if (docs.some(function (d) { return !d; }) || $('crypto').hidden) return;
+    var base = docs.reduce(function (a, d) { return d.equity.length > a.equity.length ? d : a; }, docs[0]);
+    function align(d) { var m = {}, last = d.startCash; d.equity.forEach(function (r) { m[r[0]] = r[1]; }); return base.equity.map(function (r) { if (m[r[0]] != null) last = m[r[0]]; return last; }); }
+    lineChart($('cryChart'), {
+      x: base.equity.map(function (r) { return r[0]; }), height: 260, include: 10000, includeLabel: 'Start ' + money(10000),
+      label: 'Crypto portfolio value by day',
+      series: CK.map(function (k, i) { return { name: CNAMES[k], color: CVAR[k], y: align(docs[i]) }; }),
+      yTick: function (t) { return money(t); }, tipVal: function (val) { return money(val, 2); }
+    });
+    $('cryNote').textContent = base.equity.length < 3 ? 'Day ' + base.equity.length + ' of tracking. Crypto trades every day of the year, so a new point appears each day. The dashed line is the starting $10,000.' : 'The dashed line is the starting $10,000.';
+  }
+  function showTab(which) {
+    var c = which === 'crypto';
+    $('crypto').hidden = !c; $('live').hidden = c;
+    $('tabCrypto').setAttribute('aria-selected', c); $('tabStocks').setAttribute('aria-selected', !c);
+    if (c) { drawCryptoChart(); if (state.cry.btc && state.cry.btc.lastDate) $('asof').textContent = 'As of ' + dlong(state.cry.btc.lastDate) + ' (UTC day)'; }
+    else if (state.live.hold && state.live.hold.lastDate) renderLive();
+  }
+  $('tabStocks').addEventListener('click', function () { showTab('stocks'); });
+  $('tabCrypto').addEventListener('click', function () { showTab('crypto'); });
+  function loadCrypto() {
+    var empty = { cash: 10000, shares: {}, trades: [], equity: [], prices: {}, last_date: '' };
+    Promise.all(CK.map(function (k) { return get('state_crypto_' + k + '.json').catch(function () { return empty; }); })).then(function (r) {
+      CK.forEach(function (k, i) { state.cry[k] = toLive(r[i]); }); renderCrypto();
+    });
+  }
 
   /* ---------- data: read the bot's saved files from this same site ---------- */
   function fail(msg) { if (!state.live.hold) $('liveCards').innerHTML = '<p class="empty">' + esc(msg) + '</p>'; }
@@ -335,8 +418,8 @@ footer { color: var(--muted); font-size: 12px; }
       if (!r[1].equity.length) $('scanNote').textContent = 'The picker has not run yet. It starts after the first daily run (Actions tab, Run workflow).';
     }).catch(function () { fail('No portfolio data yet. The first daily run has not finished.'); });
   }
-  load();
-  setInterval(load, 5 * 60 * 1000);
+  load(); loadCrypto();
+  setInterval(function () { load(); loadCrypto(); }, 5 * 60 * 1000);
   document.addEventListener('visibilitychange', function () { if (!document.hidden) load(); });
 })();
 </script>

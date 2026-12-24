@@ -49,6 +49,12 @@ jobs:
           APCA_API_KEY_ID: ${{ secrets.APCA_API_KEY_ID }}
           APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
         run: python earnings_bot.py daily --state state_earnings.json
+      - name: Run the crypto bots (fake money)
+        continue-on-error: true
+        env:
+          APCA_API_KEY_ID: ${{ secrets.APCA_API_KEY_ID }}
+          APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
+        run: python crypto_bot.py daily
       - name: Run the buy-and-hold bot for 30 stocks
         run: python paper_trader.py daily --tickers AAPL AMGN AMZN AXP BA CAT CRM CSCO CVX DIS GS HD HON IBM JNJ JPM KO MCD MMM MRK MSFT NKE NVDA PG SHW TRV UNH V VZ WMT --strategy hold --state state_hold30.json
       - name: Run the buy-and-hold bot (the original 10 stocks)
@@ -77,7 +83,7 @@ jobs:
         run: |
           mkdir site
           cp index.html site/
-          cp state_hold.json state_picker.json state_pickerb.json state_finrl.json state_hold30.json state_daytrade.json state_earnings.json finrl_eval.json review.json site/ || true
+          cp state_hold.json state_picker.json state_pickerb.json state_finrl.json state_hold30.json state_daytrade.json state_earnings.json state_crypto_btc.json state_crypto_sol.json state_crypto_hold10.json state_crypto_trend.json finrl_eval.json review.json site/ || true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
