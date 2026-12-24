@@ -2,6 +2,14 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2026-12-24 (prices through Tue Dec 22; Dec 23 had not landed when this was written): A quiet day. On Dec 22: A +0.1%, B +0.3%, original 10 +0.3%, 30-stock hold +0.1%. Since each started: A -17.3% ($8,266), B -9.8% ($9,022), original 10 -7.4% ($9,258), 30-stock hold -1.8% ($9,818 since Dec 4). A is about 10 points behind just holding the original 10, B about 2.
+  - A: no new swaps (still 20 closed, 3 made money, average -14.4%). Open: best OKTA +18.3%, CRWD +11.5%, IQV +5.4%; worst MPC -22.7%, VEEV -14.2%, BBY -12.0%, SN -10.8%, ZBRA -10.7%.
+  - B: no new trades (15 closed, 4 made money).
+  - No new test result: `experiments/result.json` is still the margin 0.5 test from Dec 14, which failed (`passes_bar` false).
+  - Learned: nothing new. A's gap against holding is real, but 20 closed trades is below the 30 the review waits for, and the only past-price test of a slower A failed. I have no new idea with real evidence behind it.
+  - Still needs a human: the AI agent portfolio still gets no prices (`finrl_agent.py` asks Yahoo for "1.5y").
+  - Decision: no rule change.
+
 - 2026-12-23 (latest prices are still Mon Dec 21; the Dec 22 and Dec 23 price runs had not landed when this was written): Nothing new to measure since yesterday. Since each started: A -17.4% ($8,261), B -10.1% ($8,991), original 10 -7.7% ($9,232), 30-stock hold -1.9% ($9,812 since Dec 4). A is about 10 points behind just holding the original 10, B about 2.
   - A: still 20 closed swaps, 3 made money, average -14.4%. B: still 15 closed, 4 made money. No new trades on file.
   - No new test result: `experiments/result.json` is still the margin 0.5 test from Dec 14, which failed (`passes_bar` false).
