@@ -1,0 +1,17 @@
+prices: 2021-01-01 to 2026-12-23 coins: ['BTC', 'ETH', 'SOL', 'XRP', 'DOGE', 'AVAX', 'LINK', 'LTC', 'DOT', 'BCH'] first dates: {'BTC': '2021-01-01', 'ETH': '2021-01-01', 'SOL': '2021-01-01', 'XRP': '2024-01-01', 'DOGE': '2021-01-01', 'AVAX': '2021-11-18', 'LINK': '2021-01-01', 'LTC': '2021-01-01', 'DOT': '2023-08-18', 'BCH': '2021-01-01'}
+hold Bitcoin                               total     59%  /yr    8.1%  worst drop  -77%  halves    47% /     8%  {'2021': 57, '2022': -64, '2023': 156, '2024': 121, '2025': -6, '2026': -46}
+hold Solana (from its start)               total   3085%  /yr   78.4%  worst drop  -96%  halves   986% /   193%  {'2021': 9052, '2022': -94, '2023': 103, '2024': 837, '2025': -34, '2026': -52}
+hold all 10 equally                        total    314%  /yr   26.8%  worst drop  -78%  halves   323% /    -2%  {'2021': 436, '2022': -64, '2023': 109, '2024': 210, '2025': -31, '2026': -52}
+trend 20-day, 10 coins, 10% each (the live bot at 50) total    124%  /yr   14.4%  worst drop  -63%  halves   151% /   -11%  {'2021': 133, '2022': -32, '2023': 53, '2024': 85, '2025': -42, '2026': -14}
+trend 20-day, fully invested in qualifiers total    -87%  /yr  -29.2%  worst drop  -98%  halves   -21% /   -84%  {'2021': 70, '2022': -77, '2023': 91, '2024': 26, '2025': -67, '2026': -59}
+trend 20-day, Bitcoin only                 total    -20%  /yr   -3.7%  worst drop  -71%  halves   -33% /    19%  {'2021': -9, '2022': -48, '2023': 37, '2024': 52, '2025': -21, '2026': 2}
+trend 50-day, 10 coins, 10% each (the live bot at 50) total     80%  /yr   10.3%  worst drop  -54%  halves    59% /    13%  {'2021': 56, '2022': -37, '2023': 56, '2024': 52, '2025': -15, '2026': -9}
+trend 50-day, fully invested in qualifiers total    -69%  /yr  -17.9%  worst drop  -92%  halves   -38% /   -51%  {'2021': 41, '2022': -83, '2023': 143, '2024': 1, '2025': -34, '2026': -22}
+trend 50-day, Bitcoin only                 total    133%  /yr   15.2%  worst drop  -60%  halves    26% /    85%  {'2021': 12, '2022': -53, '2023': 132, '2024': 70, '2025': 1, '2026': 11}
+trend 100-day, 10 coins, 10% each (the live bot at 50) total     11%  /yr    1.8%  worst drop  -64%  halves    -7% /    19%  {'2021': 17, '2022': -36, '2023': 19, '2024': 55, '2025': -13, '2026': -8}
+trend 100-day, fully invested in qualifiers total    -81%  /yr  -24.2%  worst drop  -92%  halves   -56% /   -57%  {'2021': -37, '2022': -65, '2023': 89, '2024': 32, '2025': -40, '2026': -43}
+trend 100-day, Bitcoin only                total     88%  /yr   11.2%  worst drop  -40%  halves    19% /    58%  {'2021': -16, '2022': -22, '2023': 77, '2024': 62, '2025': 1, '2026': 0}
+trend 200-day, 10 coins, 10% each (the live bot at 50) total      7%  /yr    1.2%  worst drop  -55%  halves    22% /   -12%  {'2021': 9, '2022': -10, '2023': 20, '2024': 55, '2025': -31, '2026': -14}
+trend 200-day, fully invested in qualifiers total     50%  /yr    7.0%  worst drop  -70%  halves   150% /   -40%  {'2021': 66, '2022': -36, '2023': 125, '2024': 58, '2025': -43, '2026': -30}
+trend 200-day, Bitcoin only                total     89%  /yr   11.2%  worst drop  -37%  halves    31% /    44%  {'2021': -34, '2022': 0, '2023': 93, '2024': 79, '2025': -19, '2026': 2}
+momentum: top 3 of 30-day winners above 50-day avg total     37%  /yr    5.4%  worst drop  -82%  halves   197% /   -54%  {'2021': 259, '2022': -70, '2023': 156, '2024': 23, '2025': -27, '2026': -45}
