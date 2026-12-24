@@ -1,7 +1,7 @@
 {
- "cash": 9974.859093942501,
+ "cash": 10000.6996064107,
  "shares": {},
- "last_date": "2026-12-22",
+ "last_date": "2026-12-23",
  "trades": [
   {
    "date": "2026-12-22",
@@ -162,12 +162,176 @@
    "shares": 2.28,
    "price": 219.28,
    "why": "relative volume 1.6x; closed out at 220.12 (+32 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "LONG",
+   "ticker": "PCAR",
+   "shares": 4.72,
+   "price": 105.71,
+   "why": "relative volume 2.8x; closed out at 106.30 (+49 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "SHORT",
+   "ticker": "PNW",
+   "shares": 5.05,
+   "price": 98.82,
+   "why": "relative volume 2.5x; closed out at 98.79 (-3 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "SHORT",
+   "ticker": "BAX",
+   "shares": 18.91,
+   "price": 26.38,
+   "why": "relative volume 2.0x; closed out at 26.38 (-4 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "SHORT",
+   "ticker": "CDNS",
+   "shares": 1.82,
+   "price": 273.9,
+   "why": "relative volume 1.7x; closed out at 278.70 (-181 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "LONG",
+   "ticker": "BKR",
+   "shares": 10.51,
+   "price": 47.44,
+   "why": "relative volume 1.7x; closed out at 48.28 (+171 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "SHORT",
+   "ticker": "PLTR",
+   "shares": 2.43,
+   "price": 204.95,
+   "why": "relative volume 1.5x; closed out at 207.82 (-146 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "SHORT",
+   "ticker": "HPQ",
+   "shares": 15.66,
+   "price": 31.85,
+   "why": "relative volume 1.5x; closed out at 32.03 (-61 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "LONG",
+   "ticker": "SN",
+   "shares": 2.11,
+   "price": 236.23,
+   "why": "relative volume 1.4x; closed out at 244.66 (+351 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "SHORT",
+   "ticker": "WYNN",
+   "shares": 6.32,
+   "price": 78.95,
+   "why": "relative volume 1.4x; closed out at 78.89 (+2 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "LONG",
+   "ticker": "QCOM",
+   "shares": 3.09,
+   "price": 161.3,
+   "why": "relative volume 1.2x; closed out at 164.16 (+172 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "LONG",
+   "ticker": "CCI",
+   "shares": 5.51,
+   "price": 90.49,
+   "why": "relative volume 1.1x; closed out at 90.52 (-3 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "LONG",
+   "ticker": "DIS",
+   "shares": 3.72,
+   "price": 133.92,
+   "why": "relative volume 1.1x; closed out at 134.94 (+70 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "SHORT",
+   "ticker": "MA",
+   "shares": 0.74,
+   "price": 672.54,
+   "why": "relative volume 1.0x; closed out at 673.26 (-17 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "LONG",
+   "ticker": "MAA",
+   "shares": 4.14,
+   "price": 120.4,
+   "why": "relative volume 1.0x; closed out at 121.38 (+75 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "LONG",
+   "ticker": "TROW",
+   "shares": 5.32,
+   "price": 93.72,
+   "why": "relative volume 1.0x; closed out at 93.95 (+19 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "SHORT",
+   "ticker": "UAL",
+   "shares": 4.73,
+   "price": 105.53,
+   "why": "relative volume 1.0x; closed out at 107.32 (-176 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "SHORT",
+   "ticker": "GPN",
+   "shares": 5.59,
+   "price": 89.23,
+   "why": "relative volume 0.9x; closed out at 89.45 (-30 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "LONG",
+   "ticker": "SNPS",
+   "shares": 1.18,
+   "price": 421.06,
+   "why": "relative volume 0.9x; closed out at 422.37 (+25 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "LONG",
+   "ticker": "AVGO",
+   "shares": 1.28,
+   "price": 388.57,
+   "why": "relative volume 0.9x; closed out at 399.36 (+272 bps after costs)"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "SHORT",
+   "ticker": "DAL",
+   "shares": 6.0,
+   "price": 83.11,
+   "why": "relative volume 0.9x; closed out at 83.61 (-67 bps after costs)"
   }
  ],
  "equity": [
   [
    "2026-12-22",
    9974.86
+  ],
+  [
+   "2026-12-23",
+   10000.7
   ]
  ],
  "prices": {},
@@ -177,6 +341,12 @@
    "trades": 20,
    "return_pct": -0.251,
    "win_rate": 0.45
+  },
+  {
+   "date": "2026-12-23",
+   "trades": 20,
+   "return_pct": 0.259,
+   "win_rate": 0.5
   }
  ]
 }
