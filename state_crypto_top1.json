@@ -1,0 +1,35 @@
+{
+ "cash": 1.6287140169879422e-06,
+ "shares": {
+  "LTC": 236.11571
+ },
+ "last_date": "2026-12-23",
+ "trades": [
+  {
+   "date": "2026-12-23",
+   "side": "BUY",
+   "ticker": "LTC",
+   "shares": 236.11571,
+   "price": 42.2465,
+   "why": "biggest 30-day winner of the 10 coins (+2%); everything goes in this one coin"
+  }
+ ],
+ "equity": [
+  [
+   "2026-12-23",
+   9975.06
+  ]
+ ],
+ "prices": {
+  "BTC": 47006.8575,
+  "ETH": 1524.4,
+  "SOL": 59.16515,
+  "XRP": 0.774062,
+  "DOGE": 0.049748,
+  "AVAX": 5.844,
+  "LINK": 7.70555,
+  "LTC": 42.2465,
+  "DOT": 0.559,
+  "BCH": 182.725
+ }
+}
