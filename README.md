@@ -104,4 +104,4 @@ If a daily run happens before the market closes, the bots use the previous day's
 
 ## Crypto tab (fake money)
 
-`crypto_bot.py` runs four fake-money crypto portfolios on Alpaca daily prices (10 big coins): hold Bitcoin, hold Solana, hold 10 coins equally, and a trend follower that owns a coin only while its price is above its 50-day average. 0.25% cost per trade. They started Dec 24, 2026. The trend rule has not been tested on past prices yet.
+`crypto_bot.py` runs four fake-money crypto portfolios on Alpaca daily prices (10 big coins): hold Bitcoin, hold Solana, hold 10 coins equally, and a trend follower that owns a coin only while its price is above its 50-day average. 0.25% cost per trade. They started Dec 23, 2026. The trend rule has not been tested on past prices yet.
