@@ -2,6 +2,14 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2026-12-28 (prices through Thu Dec 24; Dec 25 was a holiday and Dec 26-27 a weekend, so nothing newer exists): Another small up day. On Dec 24: A +0.7%, B +0.7%, original 10 +0.8%, 30-stock hold +0.9%. Since each started: A -16.2% ($8,375), B -8.4% ($9,159), original 10 -6.3% ($9,368), 30-stock hold -0.2% ($9,978 since Dec 4). A is about 10 points behind just holding the original 10, B about 2.
+  - A: no new swaps on Dec 24 (still 21 closed, 4 made money, average -13.1%). Open: best OKTA +20.6%, IQV +7.3%, REGN +4.8%; worst MPC -22.9%, VEEV -13.8%, BBY -11.9%, ACN -9.6%, ZBRA -9.7%.
+  - B: no trades on Dec 24.
+  - No new test result: `experiments/result.json` is still the margin 0.5 test (data through Dec 14), which failed (`passes_bar` false: it did not beat today's setting by 3+ points a year overall).
+  - Learned: nothing new. A's gap against just holding is real, but 21 closed trades is below the 30 the review waits for, and the only past-price test of a slower A failed. Live results can justify testing an idea, not adopting one. I have no new idea with real evidence behind it.
+  - Still needs a human: the AI agent portfolio still gets no prices (`finrl_agent.py` asks Yahoo for "1.5y").
+  - Decision: no rule change.
+
 - 2026-12-25 (prices through Wed Dec 23): A good day for the pickers. On Dec 23: A +0.6%, B +0.8%, original 10 +0.4%, 30-stock hold +0.7%. Since each started: A -16.9% ($8,314), B -9.0% ($9,096), original 10 -7.0% ($9,296), 30-stock hold -1.0% ($9,889 since Dec 4). A is about 10 points behind just holding the original 10, B about 2.
   - A: one new swap, sold CRWD (about +8% from A's buy price) for CTSH, which had a 6-month gain of +51% vs +23%. Now 21 closed swaps, 4 made money, average -13.1%. Open: best OKTA +20.9%, IQV +5.6%, MRNA +4.1%; worst MPC -23.2%, VEEV -14.4%, BBY -12.1%, ACN -10.3%, ZBRA -10.1%.
   - B: no new trades (15 closed, 4 made money).
