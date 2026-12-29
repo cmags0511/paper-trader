@@ -6,17 +6,41 @@
 2024: 451 periodic transaction reports
 2025: 515 periodic transaction reports
 2026: 536 periodic transaction reports
-40 filings to read
-NO TRADES PARSED, text starts: 'Filing ID #20033910\nP\x00\x00\x00\x00\x00\x00\x00 T\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00 R\x00\x00\x00\x00\x00\nClerk of the House of Representatives • Legislative Resource Center • B81 Cannon Building • Washington, DC 20515\nF\x00\x00\x00\x00 I\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\nName: Hon. Shri Thanedar\nStatus: Member\nState/District: MI13\nT\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\nID Owner Asset Transaction Date Notification Amount Cap.\nType Date Gains >\n$200?\nApple Inc. - Common Stock (AAPL) S (partial) 01/09/2026 01/09/2026 $100,001 -\n[ST] $250,000\nF\x00\x00\x00\x00\x00 S\x00\x00\x00\x00\x00: New\nStrategy Inc - Class A Common Stock S 10/21/2025 10/21/'
-NO TRADES PARSED, text starts: 'Filing ID #20022577\nP\x00\x00\x00\x00\x00\x00\x00 T\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00 R\x00\x00\x00\x00\x00\nClerk of the House of Representatives • Legislative Resource Center • B81 Cannon Building • Washington, DC 20515\nF\x00\x00\x00\x00 I\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\nName: Hon. William R. Timmons IV\nStatus: Member\nState/District: SC04\nT\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\nID Owner Asset Transaction Date Notification Amount Cap.\nType Date Gains >\n$200?\nSpaceX (SPCX) [OT] P 06/15/2026 06/17/2026 $50,001 -\n$100,000\nF\x00\x00\x00\x00\x00 S\x00\x00\x00\x00\x00: New\nS\x00\x00\x00\x00\x00\x00\x00\x00\x00 O\x00: SCH Invest\nL\x00\x00\x00\x00\x00\x00\x00: US\nD\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00: Stock Ticker not availabl'
-NO TRADES PARSED, text starts: 'Filing ID #20035042\nP\x00\x00\x00\x00\x00\x00\x00 T\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00 R\x00\x00\x00\x00\x00\nClerk of the House of Representatives • Legislative Resource Center • B81 Cannon Building • Washington, DC 20515\nF\x00\x00\x00\x00 I\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\nName: Hon. William R. Timmons IV\nStatus: Member\nState/District: SC04\nT\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\nID Owner Asset Transaction Date Notification Amount Cap.\nType Date Gains >\n$200?\n2000164887 SpaceX (SPCX) [OT] P 06/15/2026 06/22/2026 $50,001 -\n$100,000\nF\x00\x00\x00\x00\x00 S\x00\x00\x00\x00\x00: Amended\nS\x00\x00\x00\x00\x00\x00\x00\x00\x00 O\x00: SCH Invest\nL\x00\x00\x00\x00\x00\x00\x00: US\nD\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00: Stock Tick'
-parsed 78 stock trades from 15 filings; 25 filings gave no rows; 0 skipped for time
-{'P': 39, 'S': 39} | sample:
-    year     docid      filed           member state ticker side     traded    lo     hi
-0  2026  20034780 2026-06-12  David J. Taylor  OH02  GOOGL    S 2026-06-05  1001  15000
-1  2026  20034780 2026-06-12  David J. Taylor  OH02   AMZN    P 2026-06-05  1001  15000
-2  2026  20034780 2026-06-12  David J. Taylor  OH02    AEP    P 2026-06-05  1001  15000
-3  2026  20034780 2026-06-12  David J. Taylor  OH02      T    P 2026-06-05  1001  15000
-4  2026  20034780 2026-06-12  David J. Taylor  OH02     KR    P 2026-06-05  1001  15000
-purchases: 39 median days from trade to filing: 10.0
-prices for 22 of 21 tickers
+4682 filings to read
+NO TRADES PARSED, text starts: 'Filing ID #20011679\nP t r\nerioDic ranSaction ePort\nClerk of the House of Representatives • Legislative Resource Center • 135 Cannon building • Washington, DC 20515\nfiler information\nname: Hon. Justin Amash\nStatus: Member\nState/District: MI03\ntranSactionS\niD owner asset transaction Date notification amount cap.\ntype Date gains >\n$200?\nDC Nintendo Co Ltd ADR (NTDoY) P 05/01/2019 05/01/2019 $1,001 - $15,000 gfedc\n[ST]\nFILINg STATUS: New\nSUbHoLDINg oF: Charles Schwab Investment Account - DC3\n* For t'
+NO TRADES PARSED, text starts: '\n'
+NO TRADES PARSED, text starts: 'Filing ID #20012722\nP T r\nerIODIC rANSACTION ePOrT\nClerk of the House of Representatives • Legislative Resource Center • 135 Cannon Building • Washington, DC 20515\nfIler INfOrmATION\nName: Hon. Donald Sternoff Beyer Jr\nStatus: Member\nState/District: VA08\nTrANSACTIONS\nID Owner Asset Transaction Date Notification Amount Cap.\nType Date Gains >\n$200?\nJT Don Beyer Motors Inc. [oI] S 10/07/2019 10/07/2019 $1,000,001 - gfedcb\n$5,000,000\nFILING STATUS: New\nSUBHoLDING oF: Dealerships, Auto Repair, and Dem'
+parsed 26896 stock trades from 2362 filings; 2320 filings gave no rows; 0 skipped for time
+{'E': 116, 'P': 13339, 'S': 13441} | sample:
+    year     docid      filed                 member state ticker side     traded    lo     hi
+0  2019  20011070 2019-01-29           Justin Amash  MI03   AMZN    P 2019-01-02  1001  15000
+1  2019  20011070 2019-01-29           Justin Amash  MI03   AAPL    P 2019-01-02  1001  15000
+2  2019  20011070 2019-01-29           Justin Amash  MI03    DIS    P 2019-01-02  1001  15000
+3  2019  20011070 2019-01-29           Justin Amash  MI03    DIS    P 2019-01-02  1001  15000
+4  2019  20012723 2019-12-14  Donald Sternoff Beyer  VA08    ACN    P 2019-11-22  1001  15000
+purchases: 13339 median days from trade to filing: 31.0
+prices for 1678 of 1901 tickers
+all purchases, from filing date                hold  20d n= 6799 avg    -20bps median    -57 t=-1.60 beat SPY 46% {'2019': -60, '2020': 59, '2021': -123, '2022': 58, '2023': -90, '2024': -107, '2025': 31, '2026': -17}
+all purchases, from filing date                hold  60d n= 6786 avg    -46bps median   -155 t=-1.97 beat SPY 45% {'2019': -140, '2020': 209, '2021': -316, '2022': 116, '2023': -229, '2024': -137, '2025': 37, '2026': -64}
+all purchases, from filing date                hold 120d n= 6752 avg   -135bps median   -315 t=-3.86 beat SPY 43% {'2019': -401, '2020': 423, '2021': -608, '2022': 40, '2023': -470, '2024': -327, '2025': 43, '2026': -140}
+purchases of $50k+ , from filing date          hold  20d n=  527 avg    -28bps median    -46 t=-0.46 beat SPY 46% {'2019': -28, '2020': -85, '2021': -270, '2022': 19, '2023': 93, '2024': -95, '2025': 311, '2026': -181}
+purchases of $50k+ , from filing date          hold  60d n=  525 avg     28bps median   -106 t= 0.29 beat SPY 46% {'2019': -11, '2020': 247, '2021': -377, '2022': 307, '2023': -169, '2024': 190, '2025': 288, '2026': 216}
+purchases of $50k+ , from filing date          hold 120d n=  522 avg   -202bps median   -251 t=-1.87 beat SPY 41% {'2019': -416, '2020': 664, '2021': -612, '2022': 75, '2023': -420, '2024': -113, '2025': -55, '2026': -216}
+purchases of $100k+, from filing date          hold  20d n=  277 avg     29bps median    -89 t= 0.27 beat SPY 46% {'2019': -8, '2020': -99, '2021': -264, '2022': 269, '2023': -63, '2024': -30, '2025': 669, '2026': -224}
+purchases of $100k+, from filing date          hold  60d n=  277 avg    166bps median    -39 t= 1.15 beat SPY 49% {'2019': 195, '2020': 357, '2021': -456, '2022': 795, '2023': -133, '2024': 580, '2025': 835, '2026': -156}
+purchases of $100k+, from filing date          hold 120d n=  275 avg    -37bps median   -170 t=-0.24 beat SPY 44% {'2019': -330, '2020': 793, '2021': -658, '2022': 859, '2023': -62, '2024': 142, '2025': 579, '2026': -648}
+purchases of $250k+, from filing date          hold  20d n=  109 avg     31bps median     14 t= 0.46 beat SPY 50% {'2019': -79, '2020': 296, '2021': -118, '2022': 312, '2023': -54, '2024': -156, '2025': 373, '2026': -138}
+purchases of $250k+, from filing date          hold  60d n=  109 avg     71bps median     71 t= 0.57 beat SPY 51% {'2019': 112, '2020': 537, '2021': -138, '2022': 312, '2023': -151, '2024': 283, '2025': 242, '2026': -288}
+purchases of $250k+, from filing date          hold 120d n=  108 avg    245bps median     -6 t= 1.36 beat SPY 49% {'2019': 840, '2020': 2, '2021': -54, '2022': 654, '2023': -125, '2024': -110, '2025': 820, '2026': -517}
+filed within 15 days, from filing date         hold  20d n= 1655 avg      4bps median    -26 t= 0.19 beat SPY 48% {'2019': -70, '2020': 169, '2021': -106, '2022': 61, '2023': -131, '2024': -138, '2025': 99, '2026': -50}
+filed within 15 days, from filing date         hold  60d n= 1650 avg     54bps median    -70 t= 1.16 beat SPY 47% {'2019': -166, '2020': 518, '2021': -127, '2022': 128, '2023': -302, '2024': -137, '2025': 118, '2026': 27}
+filed within 15 days, from filing date         hold 120d n= 1641 avg     81bps median   -136 t= 1.15 beat SPY 46% {'2019': -58, '2020': 854, '2021': -256, '2022': 22, '2023': -64, '2024': -186, '2025': 119, '2026': -97}
+filed after 40+ days, from filing date         hold  20d n= 1959 avg    -23bps median    -48 t=-1.11 beat SPY 47% {'2019': 74, '2020': 71, '2021': -74, '2022': -13, '2023': -96, '2024': -52, '2025': -45, '2026': 77}
+filed after 40+ days, from filing date         hold  60d n= 1959 avg   -143bps median   -226 t=-3.84 beat SPY 44% {'2019': 53, '2020': 129, '2021': -382, '2022': -141, '2023': -173, '2024': -206, '2025': -185, '2026': -30}
+filed after 40+ days, from filing date         hold 120d n= 1953 avg   -196bps median   -315 t=-3.40 beat SPY 42% {'2019': -291, '2020': 201, '2021': -824, '2022': -195, '2023': -354, '2024': -386, '2025': 116, '2026': -124}
+all purchases, from TRADE date (not tradable)  hold  20d n= 7919 avg    -50bps median    -77 t=-4.33 beat SPY 45% {'2018': 120, '2019': -67, '2020': 19, '2021': -66, '2022': -30, '2023': -145, '2024': -26, '2025': -37, '2026': -84}
+all purchases, from TRADE date (not tradable)  hold  60d n= 7900 avg    -62bps median   -195 t=-2.97 beat SPY 44% {'2018': 53, '2019': -161, '2020': 250, '2021': -280, '2022': 30, '2023': -298, '2024': -90, '2025': -21, '2026': 21}
+all purchases, from TRADE date (not tradable)  hold 120d n= 7872 avg   -107bps median   -338 t=-3.27 beat SPY 43% {'2018': -201, '2019': -363, '2020': 385, '2021': -523, '2022': 10, '2023': -376, '2024': 16, '2025': -33, '2026': -56}
+frequent buyers (20+ purchases), from filing   hold  20d n= 6544 avg    -18bps median    -56 t=-1.41 beat SPY 46% {'2019': -44, '2020': 52, '2021': -125, '2022': 64, '2023': -93, '2024': -99, '2025': 34, '2026': -22}
+frequent buyers (20+ purchases), from filing   hold  60d n= 6532 avg    -40bps median   -157 t=-1.69 beat SPY 45% {'2019': -118, '2020': 184, '2021': -305, '2022': 147, '2023': -226, '2024': -125, '2025': 36, '2026': -59}
+frequent buyers (20+ purchases), from filing   hold 120d n= 6499 avg   -135bps median   -323 t=-3.82 beat SPY 43% {'2019': -397, '2020': 367, '2021': -592, '2022': 66, '2023': -477, '2024': -319, '2025': 41, '2026': -131}
