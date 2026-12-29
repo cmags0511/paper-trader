@@ -34,7 +34,7 @@ COST = 0.0005
 HOLDS = (20, 60, 120)
 BUDGET = 70 * 60
 T0 = time.time()
-ROW = re.compile(r"\(([A-Z][A-Z0-9.\-]{0,5})\)\s*\[(ST)\](.{0,260}?)\b(P|S|E)(?:\s*\(partial\))?\s+(\d{2}/\d{2}/\d{4})\s+(\d{2}/\d{2}/\d{4})\s+\$([\d,]+)\s*-?\s*\$?([\d,]*)", re.S)
+ROW = re.compile(r"\(([A-Z][A-Z0-9.\-]{0,5})\)\s*(?:\[([A-Z]{2})\])?(.{0,260}?)\b(P|S|E)(?:\s*\(partial\))?\s+(\d{2}/\d{2}/\d{4})\s+(\d{2}/\d{2}/\d{4})\s+\$([\d,]+)\s*-?\s*\$?([\d,]*)", re.S)
 
 
 def get(url, tries=3):
@@ -83,7 +83,9 @@ def parse_doc(d):
         return d, []
     rows = []
     for m in ROW.finditer(text.replace("\u0000", " ")):
-        tk, _, _, side, td, nd, lo, hi = m.groups()
+        tk, kind, _, side, td, nd, lo, hi = m.groups()
+        if kind not in (None, "ST"):
+            continue
         rows.append({"ticker": tk, "side": side, "traded": pd.to_datetime(td, format="%m/%d/%Y", errors="coerce"),
                      "lo": int(lo.replace(",", "") or 0), "hi": int((hi or "0").replace(",", "") or 0)})
     d["_sample"] = text[:600] if not rows else ""
