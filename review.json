@@ -1,87 +1,83 @@
 {
- "date": "2026-12-24",
- "closed": 21,
- "wins": 4,
+ "date": "2026-12-28",
+ "closed": 22,
+ "wins": 5,
  "rules": [
   {
    "rule": "swapped for a stronger stock",
-   "count": 21,
-   "avg_pnl_pct": -13.1
+   "count": 22,
+   "avg_pnl_pct": -12.3
   }
  ],
  "whipsaws": [],
  "open": [
   {
    "ticker": "MRNA",
-   "pnl_pct": 3.6
+   "pnl_pct": -3.0
   },
   {
    "ticker": "MPC",
-   "pnl_pct": -22.9
+   "pnl_pct": -23.1
   },
   {
    "ticker": "RVTY",
-   "pnl_pct": -0.1
+   "pnl_pct": -0.4
   },
   {
    "ticker": "VEEV",
-   "pnl_pct": -13.8
+   "pnl_pct": -12.7
   },
   {
    "ticker": "CRL",
-   "pnl_pct": -3.7
+   "pnl_pct": -3.4
   },
   {
    "ticker": "ZBRA",
-   "pnl_pct": -9.7
+   "pnl_pct": -7.4
   },
   {
    "ticker": "OKTA",
-   "pnl_pct": 20.6
-  },
-  {
-   "ticker": "VLO",
-   "pnl_pct": 4.1
+   "pnl_pct": 20.9
   },
   {
    "ticker": "PSX",
-   "pnl_pct": 2.3
+   "pnl_pct": 2.8
   },
   {
    "ticker": "BBY",
-   "pnl_pct": -11.9
+   "pnl_pct": -9.7
   },
   {
    "ticker": "WDAY",
-   "pnl_pct": -5.9
+   "pnl_pct": -6.3
   },
   {
    "ticker": "IQV",
-   "pnl_pct": 7.3
+   "pnl_pct": 6.8
   },
   {
    "ticker": "MTD",
-   "pnl_pct": 0.7
+   "pnl_pct": 0.4
   },
   {
    "ticker": "REGN",
-   "pnl_pct": 4.8
+   "pnl_pct": 3.9
   },
   {
    "ticker": "ALLE",
-   "pnl_pct": -5.2
-  },
-  {
-   "ticker": "GPN",
    "pnl_pct": -5.5
   },
   {
+   "ticker": "GPN",
+   "pnl_pct": -5.9
+  },
+  {
    "ticker": "ACN",
-   "pnl_pct": -9.6
+   "pnl_pct": -8.9
   },
   {
    "ticker": "SN",
-   "pnl_pct": -6.9
+   "pnl_pct": -5.9
   },
   {
    "ticker": "PTC",
@@ -89,15 +85,19 @@
   },
   {
    "ticker": "CTSH",
-   "pnl_pct": 1.5
+   "pnl_pct": 2.2
+  },
+  {
+   "ticker": "CBOE",
+   "pnl_pct": 0.0
   }
  ],
  "lines": [
-  "Since the start: picker A -16.2%, original 10 -6.3%, picker B -8.4%.",
-  "21 trades closed so far, 4 made money.",
-  "Sells for \"swapped for a stronger stock\": 21 so far, average -13.1%.",
-  "Open positions down 10% or more: MPC -22.9%, VEEV -13.8%, BBY -11.9%.",
-  "Only 21 closed trades, so this is too little to change rules on. The review waits for 30."
+  "Since the start: picker A -16.3%, original 10 -6.6%, picker B -8.9%.",
+  "22 trades closed so far, 5 made money.",
+  "Sells for \"swapped for a stronger stock\": 22 so far, average -12.3%.",
+  "Open positions down 10% or more: MPC -23.1%, VEEV -12.7%.",
+  "Only 22 closed trades, so this is too little to change rules on. The review waits for 30."
  ],
  "enough_data": false
 }
