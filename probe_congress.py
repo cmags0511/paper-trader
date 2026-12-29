@@ -1,18 +1,10 @@
-import requests
+import requests, re
 UA={"User-Agent":"Mozilla/5.0 (paper-trader research) research@example.com"}
-urls=["https://senate-stock-watcher-data.s3-us-west-2.amazonaws.com/aggregate/all_transactions.json",
-"https://house-stock-watcher-data.s3-us-west-2.amazonaws.com/data/all_transactions.json",
-"https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025FD.zip",
-"https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025FD.xml",
-"https://raw.githubusercontent.com/LuxAlgo/market-trackers-data/main/README.md",
-"https://api.github.com/repos/LuxAlgo/market-trackers-data/contents",
-"https://www.bargo.ai/free-apis/congress",
-"https://quotelinks.com",
-"https://www.capitoltrades.com/trades",
-"https://efdsearch.senate.gov/search/home/"]
-for u in urls:
-    try:
-        r=requests.get(u,headers=UA,timeout=40)
-        print(r.status_code,len(r.content),u,r.headers.get("content-type"),r.text[:160].replace("\n"," ") if "zip" not in u else "")
-    except Exception as e:
-        print("ERR",u,str(e)[:100])
+r=requests.get("https://raw.githubusercontent.com/LuxAlgo/market-trackers-data/main/README.md",headers=UA,timeout=40); print("README\n"+r.text[:3500])
+r=requests.get("https://api.github.com/repos/LuxAlgo/market-trackers-data/contents",headers=UA,timeout=40)
+for x in r.json(): print("ENTRY",x["name"],x["type"],x["size"])
+for d in [x["name"] for x in r.json() if x["type"]=="dir"][:6]:
+    rr=requests.get(f"https://api.github.com/repos/LuxAlgo/market-trackers-data/contents/{d}",headers=UA,timeout=40).json()
+    print("DIR",d,[(y["name"],y["size"]) for y in rr][:12])
+r=requests.get("https://www.bargo.ai/free-apis/congress",headers=UA,timeout=40)
+t=re.sub(r"<[^>]+>"," ",r.text); t=re.sub(r"\s+"," ",t); print("BARGO",t[:1800])
