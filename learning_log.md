@@ -2,6 +2,14 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2026-12-29 (prices through Mon Dec 28): A flat-to-down day for the pickers. On Dec 28: A -0.1%, B -0.6%, original 10 -0.3%, 30-stock hold 0.0%. Since each started: A -16.3% ($8,365), B -8.9% ($9,106), original 10 -6.6% ($9,345), 30-stock hold -0.2% ($9,976 since Dec 4). A is about 10 points behind just holding the original 10, B about 2.
+  - A: one new swap, sold VLO (about +4% from A's Nov 5 buy price) for CBOE, which had a 6-month gain of +52% vs +22%. Now 22 closed swaps, 5 made money, average -12.3%. Open: best OKTA +20.9%, IQV +6.8%, REGN +3.9%; worst MPC -23.1%, VEEV -12.7%, BBY -9.7%, ACN -8.9%, ZBRA -7.4%.
+  - B: no new trades (15 closed, 4 made money).
+  - No new test result: `experiments/result.json` is still the margin 0.5 test (data through Dec 14), which failed (`passes_bar` false).
+  - Learned: nothing new. A's gap against just holding is real, but 22 closed trades is below the 30 the review waits for, and the only past-price tests of a slower A (margin 0.5, 12-month look) both failed. Live results can justify testing an idea, not adopting one, and I have no new idea with real evidence behind it.
+  - Still needs a human: the AI agent portfolio still gets no prices (`finrl_agent.py` asks Yahoo for "1.5y").
+  - Decision: no rule change.
+
 - 2026-12-28 (prices through Thu Dec 24; Dec 25 was a holiday and Dec 26-27 a weekend, so nothing newer exists): Another small up day. On Dec 24: A +0.7%, B +0.7%, original 10 +0.8%, 30-stock hold +0.9%. Since each started: A -16.2% ($8,375), B -8.4% ($9,159), original 10 -6.3% ($9,368), 30-stock hold -0.2% ($9,978 since Dec 4). A is about 10 points behind just holding the original 10, B about 2.
   - A: no new swaps on Dec 24 (still 21 closed, 4 made money, average -13.1%). Open: best OKTA +20.6%, IQV +7.3%, REGN +4.8%; worst MPC -22.9%, VEEV -13.8%, BBY -11.9%, ACN -9.6%, ZBRA -9.7%.
   - B: no trades on Dec 24.
