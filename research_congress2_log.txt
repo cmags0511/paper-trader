@@ -1,0 +1,12 @@
+2+ different members bought within 30 days       hold  20d n= 1108 avg      1bps t= 0.02 beat 47% {'2019': -11, '2020': 48, '2021': -79, '2022': -30, '2023': -60, '2024': 39, '2025': 3, '2026': 121}
+2+ different members bought within 30 days       hold  60d n= 1108 avg     18bps t= 0.36 beat 46% {'2019': 85, '2020': 31, '2021': -44, '2022': 164, '2023': -139, '2024': -162, '2025': 28, '2026': 219}
+2+ different members bought within 30 days       hold 120d n= 1105 avg     69bps t= 0.90 beat 44% {'2019': 234, '2020': 124, '2021': -130, '2022': 123, '2023': -147, '2024': -208, '2025': 173, '2026': 201}
+3+ different members bought within 30 days       hold  20d n=  252 avg    -38bps t=-0.72 beat 46% {'2019': 16, '2020': 144, '2021': -235, '2022': -20, '2023': 530, '2024': -130, '2025': 7, '2026': -536}
+3+ different members bought within 30 days       hold  60d n=  252 avg     -7bps t=-0.07 beat 47% {'2019': 439, '2020': -13, '2021': -128, '2022': 124, '2023': 646, '2024': -415, '2025': 81, '2026': -588}
+3+ different members bought within 30 days       hold 120d n=  252 avg     19bps t= 0.14 beat 50% {'2019': 932, '2020': -315, '2021': -227, '2022': -130, '2023': 943, '2024': -492, '2025': 208, '2026': -494}
+members SELLING (result = stock minus SPY; negative is 'lags') hold  20d n= 7267 avg    -17bps t=-1.40 beat 46% {'2019': -12, '2020': 104, '2021': -105, '2022': 88, '2023': -102, '2024': -62, '2025': -28, '2026': 4}
+members SELLING (result = stock minus SPY; negative is 'lags') hold  60d n= 7239 avg    -62bps t=-2.91 beat 44% {'2019': -102, '2020': 275, '2021': -324, '2022': 71, '2023': -212, '2024': -155, '2025': -28, '2026': -134}
+members SELLING (result = stock minus SPY; negative is 'lags') hold 120d n= 7201 avg   -137bps t=-4.07 beat 43% {'2019': -233, '2020': 454, '2021': -490, '2022': -66, '2023': -482, '2024': -283, '2025': -39, '2026': -145}
+SHORTING what members sold (sign flipped, no borrow fee) hold  20d n= 7267 avg     -3bps t=-0.28 beat 52% {'2019': -8, '2020': -124, '2021': 85, '2022': -108, '2023': 82, '2024': 42, '2025': 8, '2026': -24}
+SHORTING what members sold (sign flipped, no borrow fee) hold  60d n= 7239 avg     42bps t= 1.97 beat 55% {'2019': 82, '2020': -295, '2021': 304, '2022': -91, '2023': 192, '2024': 135, '2025': 8, '2026': 114}
+SHORTING what members sold (sign flipped, no borrow fee) hold 120d n= 7201 avg    117bps t= 3.48 beat 57% {'2019': 213, '2020': -474, '2021': 470, '2022': 46, '2023': 462, '2024': 263, '2025': 19, '2026': 125}
