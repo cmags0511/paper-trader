@@ -1,7 +1,7 @@
 {
- "cash": 10019.10337895509,
+ "cash": 10027.968929059349,
  "shares": {},
- "last_date": "2026-12-28",
+ "last_date": "2026-12-29",
  "trades": [
   {
    "date": "2026-12-22",
@@ -642,6 +642,166 @@
    "shares": 12.85,
    "price": 38.81,
    "why": "relative volume 1.0x; closed out at 38.72 (-29 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "LONG",
+   "ticker": "MAS",
+   "shares": 6.5,
+   "price": 77.09,
+   "why": "relative volume 4.2x; closed out at 77.05 (-11 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "SHORT",
+   "ticker": "FTV",
+   "shares": 7.73,
+   "price": 64.84,
+   "why": "relative volume 2.9x; closed out at 64.97 (-26 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "LONG",
+   "ticker": "BKR",
+   "shares": 10.24,
+   "price": 48.94,
+   "why": "relative volume 1.4x; closed out at 49.13 (+34 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "LONG",
+   "ticker": "DHI",
+   "shares": 3.85,
+   "price": 130.15,
+   "why": "relative volume 1.2x; closed out at 130.49 (+20 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "SHORT",
+   "ticker": "SYK",
+   "shares": 1.68,
+   "price": 298.03,
+   "why": "relative volume 1.2x; closed out at 295.61 (+75 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "LONG",
+   "ticker": "TSCO",
+   "shares": 13.58,
+   "price": 36.89,
+   "why": "relative volume 1.1x; closed out at 36.67 (-64 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "SHORT",
+   "ticker": "FSLR",
+   "shares": 3.34,
+   "price": 150.21,
+   "why": "relative volume 1.1x; closed out at 149.57 (+37 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "LONG",
+   "ticker": "EXE",
+   "shares": 6.02,
+   "price": 83.25,
+   "why": "relative volume 1.1x; closed out at 84.14 (+101 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "LONG",
+   "ticker": "OKTA",
+   "shares": 2.14,
+   "price": 234.43,
+   "why": "relative volume 1.0x; closed out at 242.62 (+343 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "LONG",
+   "ticker": "FANG",
+   "shares": 2.84,
+   "price": 176.56,
+   "why": "relative volume 1.0x; closed out at 176.59 (-4 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "SHORT",
+   "ticker": "WELL",
+   "shares": 1.89,
+   "price": 264.86,
+   "why": "relative volume 1.0x; closed out at 263.10 (+60 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "SHORT",
+   "ticker": "CRWD",
+   "shares": 1.91,
+   "price": 262.11,
+   "why": "relative volume 0.8x; closed out at 263.13 (-45 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "SHORT",
+   "ticker": "HCA",
+   "shares": 0.99,
+   "price": 507.88,
+   "why": "relative volume 0.8x; closed out at 514.14 (-129 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "LONG",
+   "ticker": "DVN",
+   "shares": 11.4,
+   "price": 43.93,
+   "why": "relative volume 0.8x; closed out at 44.12 (+36 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "SHORT",
+   "ticker": "UAL",
+   "shares": 4.68,
+   "price": 106.95,
+   "why": "relative volume 0.8x; closed out at 107.86 (-91 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "LONG",
+   "ticker": "FISV",
+   "shares": 9.83,
+   "price": 50.96,
+   "why": "relative volume 0.8x; closed out at 50.10 (-174 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "SHORT",
+   "ticker": "KO",
+   "shares": 5.3,
+   "price": 94.43,
+   "why": "relative volume 0.8x; closed out at 94.71 (-35 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "LONG",
+   "ticker": "DOW",
+   "shares": 18.64,
+   "price": 26.87,
+   "why": "relative volume 0.8x; closed out at 26.92 (+13 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "LONG",
+   "ticker": "INTC",
+   "shares": 8.63,
+   "price": 58.03,
+   "why": "relative volume 0.8x; closed out at 57.53 (-93 bps after costs)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "LONG",
+   "ticker": "FFIV",
+   "shares": 1.11,
+   "price": 450.8,
+   "why": "relative volume 0.7x; closed out at 456.95 (+130 bps after costs)"
   }
  ],
  "equity": [
@@ -660,6 +820,10 @@
   [
    "2026-12-28",
    10019.1
+  ],
+  [
+   "2026-12-29",
+   10027.97
   ]
  ],
  "prices": {},
@@ -687,6 +851,12 @@
    "trades": 20,
    "return_pct": 0.436,
    "win_rate": 0.45
+  },
+  {
+   "date": "2026-12-29",
+   "trades": 20,
+   "return_pct": 0.088,
+   "win_rate": 0.5
   }
  ]
 }
