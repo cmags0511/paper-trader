@@ -2,6 +2,14 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2026-12-31 (prices through Tue Dec 29; the Dec 30 picker prices had not landed when this was written): A good day for the pickers. On Dec 29: A +1.2%, B +1.8%, original 10 -0.3%, 30-stock hold +0.1%. Since each started: A -15.3% ($8,465), B -7.2% ($9,273), original 10 -6.7% ($9,317), 30-stock hold -0.1% ($9,985 since Dec 4). A is about 9 points behind just holding the original 10; B is about 0.5 points behind, so roughly level.
+  - A: no new swaps (still 22 closed, 5 made money, average -12.3%). Open: best OKTA +26.9%, IQV +7.2%, PSX +6.0%; worst MPC -20.7%, VEEV -12.9%, BBY -9.5%, ZBRA -8.0%.
+  - B: no new trades. Open: best MRNA +27.5%, OKTA +26.9%, CRL +15.0%; worst ACN -7.0%, SN -6.5%.
+  - No new test result: `experiments/result.json` is still the margin 0.5 test (data through Dec 14), which failed (`passes_bar` false).
+  - Learned: nothing new. One good day for the pickers does not change the picture: A still trails just holding, and 22 closed trades is below the 30 the review waits for. Both past-price tests of a slower A failed, and live losses can justify a test, not an adoption. This is also the last day of the year, so these are about 2.5 months of results, too short to trust either way.
+  - Still needs a human: the AI agent portfolio still gets no prices (`finrl_agent.py` asks Yahoo for "1.5y").
+  - Decision: no rule change.
+
 - 2026-12-30 (prices still through Mon Dec 28; the Dec 29 price run had not landed when this was written): Nothing new in the numbers since yesterday's entry. Since each started: A -16.3% ($8,365), B -8.9% ($9,106), original 10 -6.6% ($9,345), 30-stock hold -0.2% ($9,976 since Dec 4). A is about 10 points behind just holding the original 10, B about 2.
   - A: no new swaps (22 closed, 5 made money, average -12.3%). B: no new trades (15 closed, 4 made money).
   - No new test result: `experiments/result.json` is still the margin 0.5 test, which failed (`passes_bar` false), and `experiments/candidate.json` is that same test.
