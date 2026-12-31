@@ -52,8 +52,12 @@ def get(url, tries=3):
 
 
 def index_rows():
+    return index_rows_years(YEARS)
+
+
+def index_rows_years(years):
     out = []
-    for y in YEARS:
+    for y in sorted(set(years)):
         r = get(f"https://disclosures-clerk.house.gov/public_disc/financial-pdfs/{y}FD.xml")
         if r is None:
             print("no index for", y)

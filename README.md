@@ -107,3 +107,7 @@ If a daily run happens before the market closes, the bots use the previous day's
 `crypto_bot.py` runs seven fake-money crypto portfolios on Alpaca daily prices (10 big coins): hold Bitcoin, hold Solana, hold 10 coins equally, and a trend follower that owns a coin only while its price is above its 50-day average. 0.25% cost per trade. They started Dec 23, 2026. Past-price results are in `research_crypto.py`: trend rules on all 10 coins did worse than holding them, but Bitcoin held only above its 200-day average beat holding Bitcoin with a smaller drop (one asset, one cycle, so treat it as a test). That rule is the fifth portfolio.
 
 Higher-risk past-price tests (`research_crypto2.py`): a breakout rule on 10 coins (about +32%/yr, worst drop 40%) was the best; leverage lost money; all-in on the 30-day winner made about +49%/yr but with a 96% worst drop. The breakout and all-in portfolios were added as live fake-money tests.
+
+## Copy Congress portfolio and S&P 500 benchmark (fake money)
+
+`congress_bot.py` buys a stock at the close after a House member's filing shows a purchase of $50,000 or more, holds it 60 trading days, 3% per position. Past-price tests (`research_congress.py`, `research_congress2.py`: 13,000+ purchases, 2019 to 2026) found this does not reliably beat the S&P 500, so it is expected to lag; it is here as a live check. `state_spy.json` is a plain buy-and-hold S&P 500 index fund, the fair yardstick for every other portfolio. House only (Senate filings need a click-through).
