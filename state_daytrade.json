@@ -1,7 +1,7 @@
 {
- "cash": 10027.968929059349,
+ "cash": 10019.536656209455,
  "shares": {},
- "last_date": "2026-12-29",
+ "last_date": "2026-12-30",
  "trades": [
   {
    "date": "2026-12-22",
@@ -802,6 +802,166 @@
    "shares": 1.11,
    "price": 450.8,
    "why": "relative volume 0.7x; closed out at 456.95 (+130 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "LONG",
+   "ticker": "OKTA",
+   "shares": 1.96,
+   "price": 256.0,
+   "why": "relative volume 3.7x; closed out at 254.00 (-84 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "LONG",
+   "ticker": "NRG",
+   "shares": 4.5,
+   "price": 111.49,
+   "why": "relative volume 3.7x; closed out at 109.67 (-170 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "LONG",
+   "ticker": "ABT",
+   "shares": 4.43,
+   "price": 113.07,
+   "why": "relative volume 3.0x; closed out at 112.04 (-98 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "LONG",
+   "ticker": "GEN",
+   "shares": 14.63,
+   "price": 34.27,
+   "why": "relative volume 2.5x; closed out at 34.87 (+169 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "LONG",
+   "ticker": "AKAM",
+   "shares": 3.94,
+   "price": 127.4,
+   "why": "relative volume 2.2x; closed out at 125.12 (-185 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "LONG",
+   "ticker": "AIG",
+   "shares": 6.45,
+   "price": 77.77,
+   "why": "relative volume 1.8x; closed out at 77.16 (-85 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "SHORT",
+   "ticker": "DLTR",
+   "shares": 3.31,
+   "price": 151.45,
+   "why": "relative volume 1.7x; closed out at 149.35 (+133 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "LONG",
+   "ticker": "UAL",
+   "shares": 4.51,
+   "price": 111.1,
+   "why": "relative volume 1.6x; closed out at 109.92 (-112 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "LONG",
+   "ticker": "FTNT",
+   "shares": 2.35,
+   "price": 213.42,
+   "why": "relative volume 1.6x; closed out at 214.79 (+58 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "LONG",
+   "ticker": "FFIV",
+   "shares": 1.06,
+   "price": 471.19,
+   "why": "relative volume 1.4x; closed out at 465.80 (-120 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "SHORT",
+   "ticker": "LOW",
+   "shares": 2.28,
+   "price": 219.66,
+   "why": "relative volume 1.4x; closed out at 215.45 (+186 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "LONG",
+   "ticker": "PANW",
+   "shares": 0.95,
+   "price": 526.72,
+   "why": "relative volume 1.2x; closed out at 522.90 (-79 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "LONG",
+   "ticker": "CRWD",
+   "shares": 1.82,
+   "price": 275.5,
+   "why": "relative volume 1.2x; closed out at 269.96 (-207 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "LONG",
+   "ticker": "MAA",
+   "shares": 4.13,
+   "price": 121.35,
+   "why": "relative volume 1.2x; closed out at 120.38 (-86 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "SHORT",
+   "ticker": "CDNS",
+   "shares": 1.83,
+   "price": 274.09,
+   "why": "relative volume 1.2x; closed out at 272.04 (+69 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "SHORT",
+   "ticker": "GOOGL",
+   "shares": 1.77,
+   "price": 283.03,
+   "why": "relative volume 1.1x; closed out at 281.82 (+37 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "SHORT",
+   "ticker": "UBER",
+   "shares": 8.55,
+   "price": 58.65,
+   "why": "relative volume 1.1x; closed out at 58.26 (+60 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "SHORT",
+   "ticker": "GPN",
+   "shares": 5.7,
+   "price": 87.98,
+   "why": "relative volume 1.0x; closed out at 87.19 (+84 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "SHORT",
+   "ticker": "LVS",
+   "shares": 13.72,
+   "price": 36.55,
+   "why": "relative volume 1.0x; closed out at 35.84 (+188 bps after costs)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "LONG",
+   "ticker": "PLTR",
+   "shares": 2.37,
+   "price": 211.13,
+   "why": "relative volume 1.0x; closed out at 212.81 (+73 bps after costs)"
   }
  ],
  "equity": [
@@ -824,6 +984,10 @@
   [
    "2026-12-29",
    10027.97
+  ],
+  [
+   "2026-12-30",
+   10019.54
   ]
  ],
  "prices": {},
@@ -856,6 +1020,12 @@
    "date": "2026-12-29",
    "trades": 20,
    "return_pct": 0.088,
+   "win_rate": 0.5
+  },
+  {
+   "date": "2026-12-30",
+   "trades": 20,
+   "return_pct": -0.084,
    "win_rate": 0.5
   }
  ]

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "closed": 22,
  "wins": 5,
  "rules": [
@@ -13,11 +13,11 @@
  "open": [
   {
    "ticker": "MRNA",
-   "pnl_pct": -3.0
+   "pnl_pct": 3.7
   },
   {
    "ticker": "MPC",
-   "pnl_pct": -23.1
+   "pnl_pct": -20.7
   },
   {
    "ticker": "RVTY",
@@ -25,35 +25,35 @@
   },
   {
    "ticker": "VEEV",
-   "pnl_pct": -12.7
+   "pnl_pct": -12.9
   },
   {
    "ticker": "CRL",
-   "pnl_pct": -3.4
+   "pnl_pct": -3.3
   },
   {
    "ticker": "ZBRA",
-   "pnl_pct": -7.4
+   "pnl_pct": -8.0
   },
   {
    "ticker": "OKTA",
-   "pnl_pct": 20.9
+   "pnl_pct": 26.9
   },
   {
    "ticker": "PSX",
-   "pnl_pct": 2.8
+   "pnl_pct": 6.0
   },
   {
    "ticker": "BBY",
-   "pnl_pct": -9.7
+   "pnl_pct": -9.5
   },
   {
    "ticker": "WDAY",
-   "pnl_pct": -6.3
+   "pnl_pct": -5.5
   },
   {
    "ticker": "IQV",
-   "pnl_pct": 6.8
+   "pnl_pct": 7.2
   },
   {
    "ticker": "MTD",
@@ -61,42 +61,42 @@
   },
   {
    "ticker": "REGN",
-   "pnl_pct": 3.9
+   "pnl_pct": 4.7
   },
   {
    "ticker": "ALLE",
-   "pnl_pct": -5.5
+   "pnl_pct": -4.7
   },
   {
    "ticker": "GPN",
-   "pnl_pct": -5.9
+   "pnl_pct": -6.7
   },
   {
    "ticker": "ACN",
-   "pnl_pct": -8.9
+   "pnl_pct": -7.6
   },
   {
    "ticker": "SN",
-   "pnl_pct": -5.9
+   "pnl_pct": -6.5
   },
   {
    "ticker": "PTC",
-   "pnl_pct": 0.4
+   "pnl_pct": 0.5
   },
   {
    "ticker": "CTSH",
-   "pnl_pct": 2.2
+   "pnl_pct": 2.8
   },
   {
    "ticker": "CBOE",
-   "pnl_pct": 0.0
+   "pnl_pct": 1.2
   }
  ],
  "lines": [
-  "Since the start: picker A -16.3%, original 10 -6.6%, picker B -8.9%.",
+  "Since the start: picker A -15.4%, original 10 -6.8%, picker B -7.3%.",
   "22 trades closed so far, 5 made money.",
   "Sells for \"swapped for a stronger stock\": 22 so far, average -12.3%.",
-  "Open positions down 10% or more: MPC -23.1%, VEEV -12.7%.",
+  "Open positions down 10% or more: MPC -20.7%, VEEV -12.9%.",
   "Only 22 closed trades, so this is too little to change rules on. The review waits for 30."
  ],
  "enough_data": false
