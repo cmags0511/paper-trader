@@ -1,0 +1,28 @@
+{
+ "cash": 0.0,
+ "shares": {
+  "SPY": 13.699102943696804
+ },
+ "last_date": "2026-12-30",
+ "trades": [
+  {
+   "date": "2026-12-30",
+   "side": "BUY",
+   "ticker": "SPY",
+   "shares": 13.6991,
+   "price": 729.61,
+   "why": "bought the S&P 500 index fund once for comparison; never sells"
+  }
+ ],
+ "equity": [
+  [
+   "2026-12-30",
+   9995.0
+  ]
+ ],
+ "prices": {
+  "SPY": 729.61
+ },
+ "entries": {},
+ "seen": []
+}
