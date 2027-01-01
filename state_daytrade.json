@@ -1,7 +1,7 @@
 {
- "cash": 10019.536656209455,
+ "cash": 9988.539512941838,
  "shares": {},
- "last_date": "2026-12-30",
+ "last_date": "2026-12-31",
  "trades": [
   {
    "date": "2026-12-22",
@@ -962,6 +962,166 @@
    "shares": 2.37,
    "price": 211.13,
    "why": "relative volume 1.0x; closed out at 212.81 (+73 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "LONG",
+   "ticker": "FCX",
+   "shares": 8.73,
+   "price": 57.39,
+   "why": "relative volume 12.8x; closed out at 56.59 (-145 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "LONG",
+   "ticker": "CHRW",
+   "shares": 3.32,
+   "price": 151.09,
+   "why": "relative volume 2.7x; closed out at 148.84 (-155 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "LONG",
+   "ticker": "XEL",
+   "shares": 6.28,
+   "price": 79.81,
+   "why": "relative volume 1.6x; closed out at 79.23 (-79 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "TWLO",
+   "shares": 2.83,
+   "price": 176.76,
+   "why": "relative volume 1.6x; closed out at 174.38 (+129 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "UAL",
+   "shares": 4.76,
+   "price": 105.15,
+   "why": "relative volume 1.6x; closed out at 105.28 (-18 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "SWK",
+   "shares": 5.14,
+   "price": 97.49,
+   "why": "relative volume 1.5x; closed out at 96.90 (+55 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "GEN",
+   "shares": 14.47,
+   "price": 34.63,
+   "why": "relative volume 1.5x; closed out at 34.60 (+4 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "OKTA",
+   "shares": 1.99,
+   "price": 252.22,
+   "why": "relative volume 1.4x; closed out at 248.90 (+125 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "LONG",
+   "ticker": "COIN",
+   "shares": 5.11,
+   "price": 98.01,
+   "why": "relative volume 1.3x; closed out at 95.39 (-273 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "FLEX",
+   "shares": 5.89,
+   "price": 85.02,
+   "why": "relative volume 1.3x; closed out at 85.96 (-117 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "CVNA",
+   "shares": 6.57,
+   "price": 76.29,
+   "why": "relative volume 1.2x; closed out at 77.49 (-164 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "PLTR",
+   "shares": 2.35,
+   "price": 213.3,
+   "why": "relative volume 1.1x; closed out at 210.44 (+128 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "RKT",
+   "shares": 35.32,
+   "price": 14.19,
+   "why": "relative volume 1.0x; closed out at 14.39 (-147 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "LONG",
+   "ticker": "UBER",
+   "shares": 8.61,
+   "price": 58.16,
+   "why": "relative volume 1.0x; closed out at 58.37 (+30 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "NCLH",
+   "shares": 28.97,
+   "price": 17.29,
+   "why": "relative volume 1.0x; closed out at 17.06 (+127 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "FFIV",
+   "shares": 1.08,
+   "price": 462.42,
+   "why": "relative volume 1.0x; closed out at 471.94 (-212 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "DVN",
+   "shares": 11.27,
+   "price": 44.44,
+   "why": "relative volume 0.9x; closed out at 44.04 (+84 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "MGM",
+   "shares": 15.69,
+   "price": 31.93,
+   "why": "relative volume 0.9x; closed out at 31.80 (+36 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "DAL",
+   "shares": 6.15,
+   "price": 81.52,
+   "why": "relative volume 0.9x; closed out at 81.68 (-26 bps after costs)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "SHORT",
+   "ticker": "TFC",
+   "shares": 12.0,
+   "price": 41.76,
+   "why": "relative volume 0.9x; closed out at 41.75 (-2 bps after costs)"
   }
  ],
  "equity": [
@@ -988,6 +1148,10 @@
   [
    "2026-12-30",
    10019.54
+  ],
+  [
+   "2026-12-31",
+   9988.54
   ]
  ],
  "prices": {},
@@ -1027,6 +1191,12 @@
    "trades": 20,
    "return_pct": -0.084,
    "win_rate": 0.5
+  },
+  {
+   "date": "2026-12-31",
+   "trades": 20,
+   "return_pct": -0.309,
+   "win_rate": 0.45
   }
  ]
 }
