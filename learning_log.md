@@ -2,6 +2,14 @@
 
 Newest entry first. Written by Claude each weekday evening.
 
+- 2027-01-01 (prices through Wed Dec 30; Dec 31 had not landed when this was written): A flat day for A, a small gain for B, a down day for the holds. On Dec 30: A 0.0%, B +0.8%, original 10 -1.0%, 30-stock hold -0.9%. Since each started: A -15.3% ($8,463), B -6.4% ($9,348), original 10 -7.7% ($9,221), 30-stock hold -1.0% ($9,894 since Dec 4). A is about 7.6 points behind just holding the original 10 (the gap narrowed because the holds fell); B is now about 1.3 points ahead of it.
+  - A: one new swap, sold ZBRA (about -8% from A's buy price) for APA, which had a 6-month gain of +49% vs +23%. Now 23 closed swaps, 5 made money, average -12.2%. Open: best OKTA +33.0%, MRNA +7.4%, IQV +6.3%; worst MPC -20.8%, VEEV -12.6%, BBY -10.5%.
+  - B: no new trades.
+  - No new test result: `experiments/result.json` is still the margin 0.5 test (data through Dec 14), which failed (`passes_bar` false: 50.0 vs 55.6 a year overall).
+  - Learned: nothing new. Swapping out ZBRA, a stock that had fallen, is A's normal "replace with a stronger stock" rule, not a sell because it turned bad. 23 closed trades is below the 30 the review waits for, and live results (about 2.5 months) are too short to trust either way. Live losses can justify testing an idea, not adopting one, and I have no new idea with real evidence behind it.
+  - Still needs a human: the AI agent portfolio still gets no prices (`finrl_agent.py` asks Yahoo for "1.5y").
+  - Decision: no rule change.
+
 - 2026-12-31 (prices through Tue Dec 29; the Dec 30 picker prices had not landed when this was written): A good day for the pickers. On Dec 29: A +1.2%, B +1.8%, original 10 -0.3%, 30-stock hold +0.1%. Since each started: A -15.3% ($8,465), B -7.2% ($9,273), original 10 -6.7% ($9,317), 30-stock hold -0.1% ($9,985 since Dec 4). A is about 9 points behind just holding the original 10; B is about 0.5 points behind, so roughly level.
   - A: no new swaps (still 22 closed, 5 made money, average -12.3%). Open: best OKTA +26.9%, IQV +7.2%, PSX +6.0%; worst MPC -20.7%, VEEV -12.9%, BBY -9.5%, ZBRA -8.0%.
   - B: no new trades. Open: best MRNA +27.5%, OKTA +26.9%, CRL +15.0%; worst ACN -7.0%, SN -6.5%.
