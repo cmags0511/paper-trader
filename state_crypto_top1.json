@@ -1,9 +1,9 @@
 {
- "cash": 0.0005164244703337317,
+ "cash": 1.909454476844985e-05,
  "shares": {
-  "ETH": 6.229204
+  "LTC": 244.722954
  },
- "last_date": "2026-12-31",
+ "last_date": "2027-01-01",
  "trades": [
   {
    "date": "2026-12-23",
@@ -28,6 +28,22 @@
    "shares": 6.229204,
    "price": 1577.69,
    "why": "biggest 30-day winner of the 10 coins (-5%); everything goes in this one coin"
+  },
+  {
+   "date": "2027-01-01",
+   "side": "SELL",
+   "ticker": "ETH",
+   "shares": 6.229204,
+   "price": 1548.2,
+   "why": "LTC became the biggest 30-day winner (-6%)"
+  },
+  {
+   "date": "2027-01-01",
+   "side": "BUY",
+   "ticker": "LTC",
+   "shares": 244.722954,
+   "price": 39.2115,
+   "why": "biggest 30-day winner of the 10 coins (-6%); everything goes in this one coin"
   }
  ],
  "equity": [
@@ -66,18 +82,22 @@
   [
    "2026-12-31",
    9951.86
+  ],
+  [
+   "2027-01-01",
+   9595.95
   ]
  ],
  "prices": {
-  "BTC": 49316.7,
-  "ETH": 1597.614,
-  "SOL": 59.7215,
-  "XRP": 0.738958,
-  "DOGE": 0.046086,
-  "AVAX": 5.505,
-  "LINK": 7.396235,
-  "LTC": 39.9473,
-  "DOT": 0.52165,
-  "BCH": 183.626
+  "BTC": 47315.5,
+  "ETH": 1548.2,
+  "SOL": 58.5536,
+  "XRP": 0.72923,
+  "DOGE": 0.043946,
+  "AVAX": 5.4087,
+  "LINK": 7.205885,
+  "LTC": 39.2115,
+  "DOT": 0.511227,
+  "BCH": 180.301
  }
 }
